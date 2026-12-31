@@ -240,7 +240,7 @@
     <string name="gui_s_242">Шаблон сетки</string>
     <string name="gui_s_243">Скрытые приложения</string>
     <string name="gui_s_244">Скрыть все значки (только текст)</string>
-    <string name="gui_s_245">Скрывать панель клавиш в покое</string>
+    <string name="gui_s_245">Полностью скрывать нижнюю панель на главном экране</string>
     <string name="gui_s_246">Главная</string>
     <string name="gui_s_247">Наборы, форма и размер значков</string>
     <string name="gui_s_248">Тень значков</string>

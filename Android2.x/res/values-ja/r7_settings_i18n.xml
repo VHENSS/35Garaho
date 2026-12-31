@@ -163,7 +163,8 @@
 <string name="r7_show_numeric_badges" formatted="false">数字バッジを表示</string>
 
 <string name="r7_softkey_bar_mode" formatted="false">ソフトキーバーモード</string>
-<string name="r7_softkey_auto_hide_idle" formatted="false">無操作時に下バーを自動で隠す</string>
+<string name="r7_softkey_auto_hide_idle" formatted="false">ホームで下バーを隠す（必要なときに表示）</string>
+<string name="r7_softkey_hide_on_home" formatted="false">ホームで下バーを完全に隠す</string>
 
 <string name="r7_sorting" formatted="false">並び順</string>
 

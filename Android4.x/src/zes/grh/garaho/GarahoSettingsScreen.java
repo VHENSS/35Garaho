@@ -436,6 +436,15 @@ public final class GarahoSettingsScreen {
                     new IntStep() { @Override public void step(int dir) {
                         Compat.apply(prefs.edit().putBoolean("softkey.autoHideIdle", !prefs.getBoolean("softkey.autoHideIdle", false)));
                     }}));
+            addRow(new Row("sk_hide", tr(R.string.r7_softkey_hide_on_home), null,
+                    new StrGet() { @Override public String get() {
+                        return onOff(prefs.getBoolean("softkey.hideInDefault", prefs.getBoolean("softkey.hideDefault", false)));
+                    } },
+                    null,
+                    new IntStep() { @Override public void step(int dir) {
+                        boolean next = !prefs.getBoolean("softkey.hideInDefault", prefs.getBoolean("softkey.hideDefault", false));
+                        Compat.apply(prefs.edit().putBoolean("softkey.hideInDefault", next).putBoolean("softkey.hideDefault", next));
+                    }}));
             addRow(new Row("kt", tr(R.string.r7_open_live_key_tester), null, null, new Runnable() { @Override public void run() { new KeyTesterDialog(activity, keyConfig, surfaceColor, inkColor, accentColor, null, null).show(); } }, null));
             addRow(new Row("kl", tr(R.string.r7_learn_left_bottom_softkey), null, null, new Runnable() { @Override public void run() { new KeyTesterDialog(activity, keyConfig, surfaceColor, inkColor, accentColor, GarahoKey.SOFT_LEFT_BOTTOM, null).show(); } }, null));
             addRow(new Row("kr", tr(R.string.r7_learn_right_bottom_softkey), null, null, new Runnable() { @Override public void run() { new KeyTesterDialog(activity, keyConfig, surfaceColor, inkColor, accentColor, GarahoKey.SOFT_RIGHT_BOTTOM, null).show(); } }, null));

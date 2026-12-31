@@ -285,7 +285,7 @@
     <string name="settings_v2_theme_home_polarity">Mode de l\'écran d\'accueil</string>
     <string name="settings_v2_theme_app_polarity">Mode de l\'interface interne</string>
     <string name="settings_v2_sec_appearance_focus">Apparence et animation du focus</string>
-    <string name="settings_v2_softkey_auto_hide_idle">Masquer la barre si inactif</string>
+    <string name="settings_v2_softkey_auto_hide_idle">Masquer la barre inférieure sur l’accueil (affichage si nécessaire)</string>
     <string name="settings_v2_num_badge_style">Style des badges numériques</string>
     <string name="settings_v2_badge_style_blue">Bleu clair</string>
     <string name="settings_v2_badge_style_grey">Gris translucide</string>

@@ -48,8 +48,8 @@ package zes.grh;
 public final class BuildConfig {
     public static final boolean DEBUG = false;
     public static final String APPLICATION_ID = "zes.grh";
-    public static final int VERSION_CODE = 1;
-    public static final String VERSION_NAME = "0.2.0-android4";
+    public static final int VERSION_CODE = 3;
+    public static final String VERSION_NAME = "0.1.1-android4";
     public static final String REPOSITORY_URL = "https://github.com/VHENSS/35Garaho";
 }
 EOF

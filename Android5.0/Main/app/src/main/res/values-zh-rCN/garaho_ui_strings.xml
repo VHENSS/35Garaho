@@ -240,7 +240,7 @@
     <string name="gui_s_242">快捷网格预设</string>
     <string name="gui_s_243">隐藏应用管理</string>
     <string name="gui_s_244">全局隐藏桌面应用图标（纯文字）</string>
-    <string name="gui_s_245">默认态隐藏软键栏（保留占位）</string>
+    <string name="gui_s_245">在桌面上完全隐藏底栏</string>
     <string name="gui_s_246">主屏</string>
     <string name="gui_s_247">图标样式</string>
     <string name="gui_s_248">图标投影</string>

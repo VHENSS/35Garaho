@@ -163,7 +163,8 @@
 <string name="r7_show_numeric_badges" formatted="false">Show Numeric Badges</string>
 
 <string name="r7_softkey_bar_mode" formatted="false">Modo de barra de teclas</string>
-<string name="r7_softkey_auto_hide_idle" formatted="false">Ocultar barra inferior al estar inactivo</string>
+<string name="r7_softkey_auto_hide_idle" formatted="false">Ocultar la barra inferior en inicio (mostrar si es necesario)</string>
+<string name="r7_softkey_hide_on_home" formatted="false">Ocultar por completo la barra inferior en inicio</string>
 
 <string name="r7_sorting" formatted="false">Ordenar</string>
 

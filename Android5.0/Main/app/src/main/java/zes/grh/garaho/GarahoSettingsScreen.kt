@@ -2251,9 +2251,9 @@ internal class GarahoSettingsScreen(
             { softkeyConfig.dividerWidthDp }, { softkeyConfig.dividerWidthDp = it }, 0, 3, unit = "dp",
             after = softkeyAfter)
         toggle("softkey_hide_def", activity.getString(R.string.gui_s_245),
-            { softkeyConfig.hideInDefaultState }, { softkeyConfig.hideInDefaultState = it; softkeyConfig.save() })
+            { softkeyConfig.hideOnHomeCompletely }, { softkeyConfig.hideOnHomeCompletely = it; softkeyConfig.save() })
         toggle("softkey_auto_hide_idle", s("settings_v2_softkey_auto_hide_idle"),
-            { softkeyConfig.autoHideWhenIdle }, { softkeyConfig.autoHideWhenIdle = it; softkeyConfig.save() })
+            { softkeyConfig.hideOnHomeByDefault }, { softkeyConfig.hideOnHomeByDefault = it; softkeyConfig.save() })
 
         add("oem_profile") {
             SettingRow("oem_profile", activity.getString(R.string.gui_s_274),
@@ -3273,7 +3273,8 @@ internal class GarahoSettingsScreen(
                 softkeyConfig.fontSizeSp = 12
                 softkeyConfig.boldCenter = true
                 softkeyConfig.dividerWidthDp = 1
-                softkeyConfig.hideInDefaultState = false
+                softkeyConfig.hideOnHomeCompletely = false
+                softkeyConfig.hideOnHomeByDefault = false
                 softkeyConfig.save()
                 SettingsModel.setNotifPanelMode(prefs, SettingsModel.NOTIF_MODE_DEFAULT)
                 dialog.applyChrome()

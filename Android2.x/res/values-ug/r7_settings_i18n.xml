@@ -163,7 +163,8 @@
 <string name="r7_show_numeric_badges" formatted="false">Show Numeric Badges</string>
 
 <string name="r7_softkey_bar_mode" formatted="false">ئاستى يۇمشاق كۇنۇپكا بالداق ھالىتى</string>
-<string name="r7_softkey_auto_hide_idle" formatted="false">ئاستى بالداقنى يوشۇرۇش</string>
+<string name="r7_softkey_auto_hide_idle" formatted="false">باش بەتتە ئاستى بالداقنى يوشۇرۇش (زۆرۈر بولغاندا كۆرسىتىش)</string>
+<string name="r7_softkey_hide_on_home" formatted="false">باش بەتتە ئاستى بالداقنى پۈتۈنلەي يوشۇرۇش</string>
 
 <string name="r7_sorting" formatted="false">تەرتىپ</string>
 

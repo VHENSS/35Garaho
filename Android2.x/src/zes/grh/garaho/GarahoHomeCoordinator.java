@@ -3,8 +3,6 @@ package zes.grh.garaho;
 import android.content.Intent;
 import android.graphics.RectF;
 import android.net.Uri;
-import android.os.Handler;
-import android.os.Looper;
 import android.provider.Settings;
 import android.view.Gravity;
 import android.view.KeyEvent;
@@ -40,15 +38,8 @@ public final class GarahoHomeCoordinator implements HardwareKeyController.Listen
     public final HardwareKeyController keyController;
     public final SoftkeyBarView softkeyBar;
 
-    private static final long IDLE_HIDE_DELAY_MS = 2800L;
-
     private GarahoDrawerView garahoDrawer;
     private LivePreviewOverlay livePreview;
-    private final Handler idleHideHandler = new Handler(Looper.getMainLooper());
-    private boolean idleBarHidden = false;
-    private final Runnable idleHideRunnable = new Runnable() {
-        @Override public void run() { applyIdleHideBottomBar(); }
-    };
 
     public GarahoHomeCoordinator(Home home, FrameLayout root) {
         this.home = home;
@@ -68,10 +59,6 @@ public final class GarahoHomeCoordinator implements HardwareKeyController.Listen
 
     public void syncThemeAndInsets() {
         softkeyBar.reloadConfig();
-        if (!softkeyBar.isAutoHideWhenIdle() && idleBarHidden) {
-            idleBarHidden = false;
-            idleHideHandler.removeCallbacks(idleHideRunnable);
-        }
         softkeyBar.applyTheme(home.visuals.getSurface(), home.getInk(), home.getAccent());
         int reserved = softkeyBar.reservedHeightPx();
         if (home.board.extraBottomInsetPx != reserved) {
@@ -83,55 +70,16 @@ public final class GarahoHomeCoordinator implements HardwareKeyController.Listen
 
     public void onResume() {
         keyController.barrier();
-        idleBarHidden = false;
         syncThemeAndInsets();
-        scheduleIdleBottomBarHide();
         if (SetupWizardDialog.shouldRun(home.p)) {
             home.board.post(new Runnable() { @Override public void run() { openSetupWizard(); } });
         }
     }
 
     public void onPause() {
-        idleHideHandler.removeCallbacks(idleHideRunnable);
         keyController.barrier();
     }
     public void onBarrier() { keyController.barrier(); }
-
-    private boolean isIdleAutoHideEligible() {
-        return softkeyBar.isAutoHideWhenIdle()
-            && softkeyBar.getMode() != SoftkeyBarView.MODE_HIDDEN
-            && !home.isLockShowing()
-            && !isGarahoDrawerOpen()
-            && !isLivePreviewActive()
-            && !home.board.isEditing()
-            && !home.board.isKeypadMoving()
-            && !home.board.isKeypadResizing()
-            && keyController.getTwoLayerGroup() == 0
-            && !home.isFinishing();
-    }
-
-    public void onUserActivity() {
-        idleHideHandler.removeCallbacks(idleHideRunnable);
-        if (idleBarHidden) {
-            idleBarHidden = false;
-            syncSoftkeys();
-        }
-        scheduleIdleBottomBarHide();
-    }
-
-    private void scheduleIdleBottomBarHide() {
-        idleHideHandler.removeCallbacks(idleHideRunnable);
-        if (isIdleAutoHideEligible()) {
-            idleHideHandler.postDelayed(idleHideRunnable, IDLE_HIDE_DELAY_MS);
-        }
-    }
-
-    private void applyIdleHideBottomBar() {
-        if (!isIdleAutoHideEligible()) return;
-        idleBarHidden = true;
-        // Keep INVISIBLE (not GONE) so reserved bottom inset stays stable and tiles never jump.
-        softkeyBar.setVisibility(View.INVISIBLE);
-    }
 
     public boolean isLivePreviewActive() { return livePreview != null && livePreview.isActive(); }
 
@@ -152,7 +100,6 @@ public final class GarahoHomeCoordinator implements HardwareKeyController.Listen
     }
 
     public boolean dispatchKeyEvent(KeyEvent event, LockScreen lockScreen) {
-        onUserActivity();
         if (lockScreen != null) return lockScreen.handleKeypadEvent(event, keyConfig);
         if (livePreview != null && livePreview.isActive()) {
             if (event.getAction() == KeyEvent.ACTION_DOWN) {
@@ -556,26 +503,12 @@ public final class GarahoHomeCoordinator implements HardwareKeyController.Listen
     public void syncSoftkeys() {
         // The lock page handles its own unlock keys; hide the Home softkey bar while locked.
         if (home.isLockShowing()) {
-            idleHideHandler.removeCallbacks(idleHideRunnable);
-            idleBarHidden = false;
             softkeyBar.setVisibility(View.GONE);
             return;
         }
         if (isGarahoDrawerOpen()) {
-            idleHideHandler.removeCallbacks(idleHideRunnable);
-            idleBarHidden = false;
             softkeyBar.setVisibility(View.GONE);
             return;
-        }
-        if (idleBarHidden && !isIdleAutoHideEligible()) {
-            idleBarHidden = false;
-        }
-        if (softkeyBar.getMode() == SoftkeyBarView.MODE_HIDDEN) {
-            softkeyBar.setVisibility(View.GONE);
-        } else if (idleBarHidden) {
-            softkeyBar.setVisibility(View.INVISIBLE);
-        } else {
-            softkeyBar.setVisibility(View.VISIBLE);
         }
         int scene;
         if (livePreview != null && livePreview.isActive()) scene = SoftkeyBarView.SCENE_PREVIEW;
@@ -588,6 +521,13 @@ public final class GarahoHomeCoordinator implements HardwareKeyController.Listen
         else if (keyConfig.showF1F3StripInDefault) scene = SoftkeyBarView.SCENE_F_STRIP;
         else scene = SoftkeyBarView.SCENE_HOME_DEFAULT;
         softkeyBar.applyDefaultScene(scene, keyConfig);
-        scheduleIdleBottomBarHide();
+        if (softkeyBar.getMode() == SoftkeyBarView.MODE_HIDDEN) {
+            softkeyBar.setVisibility(View.GONE);
+        } else if (softkeyBar.isHiddenForScene(scene)) {
+            // Keep INVISIBLE (not GONE) so the reserved bottom inset stays stable and tiles never jump.
+            softkeyBar.setVisibility(View.INVISIBLE);
+        } else {
+            softkeyBar.setVisibility(View.VISIBLE);
+        }
     }
 }

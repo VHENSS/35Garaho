@@ -2381,7 +2381,6 @@ class Home:AppCompatActivity() {
         playNonHomeReturn()
     }
     override fun dispatchTouchEvent(ev:MotionEvent):Boolean {
-        if(::board.isInitialized) garaho.onUserActivity()
         // Any new touch interaction is a "slide": it cancels a pending QWERTY long-press.
         if(::board.isInitialized && ev.actionMasked==MotionEvent.ACTION_DOWN) garaho.cancelQwertyPending()
         if(::board.isInitialized && motion.isTransitioning) return true
@@ -2389,7 +2388,6 @@ class Home:AppCompatActivity() {
         return super.dispatchTouchEvent(ev)
     }
     override fun dispatchKeyEvent(event:KeyEvent):Boolean {
-        if(::board.isInitialized) garaho.onUserActivity()
         // Physical Call/Dial key on Home → configurable Call Log / Dialer (fresh press only).
         if (lockScreen==null && event.keyCode==KeyEvent.KEYCODE_CALL && ::board.isInitialized) {
             if (event.action==KeyEvent.ACTION_DOWN) { callKeyDown=true; return true }

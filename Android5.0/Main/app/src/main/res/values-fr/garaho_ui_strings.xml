@@ -240,7 +240,7 @@
     <string name="gui_s_242">Préréglage de grille</string>
     <string name="gui_s_243">Gestion des applis masquées</string>
     <string name="gui_s_244">Masquer les icônes (texte seul)</string>
-    <string name="gui_s_245">Masquer la barre de touches</string>
+    <string name="gui_s_245">Masquer entièrement la barre inférieure sur l’accueil</string>
     <string name="gui_s_246">Accueil</string>
     <string name="gui_s_247">Packs, forme et taille des icônes</string>
     <string name="gui_s_248">Ombre des icônes</string>

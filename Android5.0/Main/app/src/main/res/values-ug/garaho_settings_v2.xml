@@ -285,7 +285,7 @@
     <string name="settings_v2_theme_home_polarity">ئاساسىي ئېكران يورۇق/قاراڭغۇ</string>
     <string name="settings_v2_theme_app_polarity">ئىچكى كۆرۈنمە يۈز يورۇق/قاراڭغۇ</string>
     <string name="settings_v2_sec_appearance_focus">فوكۇس كۆرۈنۈشى ۋە جانلاندۇرۇم</string>
-    <string name="settings_v2_softkey_auto_hide_idle">ئاستى بالداقنى يوشۇرۇش</string>
+    <string name="settings_v2_softkey_auto_hide_idle">باش بەتتە ئاستى بالداقنى يوشۇرۇش (زۆرۈر بولغاندا كۆرسىتىش)</string>
     <string name="settings_v2_num_badge_style">رەقەم بەلگە ئۇسلۇبى</string>
     <string name="settings_v2_badge_style_blue">سۇس كۆك</string>
     <string name="settings_v2_badge_style_grey">يېرىم سۈزۈك كۈلرەڭ</string>

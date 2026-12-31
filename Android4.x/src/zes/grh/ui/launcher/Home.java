@@ -3877,7 +3877,6 @@ public class Home extends Activity {
 
     @Override
     public boolean dispatchTouchEvent(MotionEvent ev) {
-        if (garaho != null) garaho.onUserActivity();
         if (board != null && motion != null && motion.isTransitioning()) return true;
         return super.dispatchTouchEvent(ev);
     }

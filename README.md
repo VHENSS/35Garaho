@@ -12,7 +12,7 @@ Package: `zes.grh` · Three release tiers (Android 5.0+, Android 4.x, Android 2.
 ![License](https://img.shields.io/badge/license-PolyForm%20Noncommercial%201.0.0-orange) ![Commercial use](https://img.shields.io/badge/commercial%20use-not%20permitted-red) ![AI-generated docs](https://img.shields.io/badge/docs-AI--generated-orange)
 ![No ads or telemetry](https://img.shields.io/badge/ads%20%2F%20analytics-none-brightgreen)
 
-**Quick links:** [Download](https://github.com/VHENSS/35Garaho/releases/latest) · [Screenshots](#screenshots) · [Tested devices](#tested-devices-and-hardware-compatibility) · [Features](#features) · [Build from source](#build-from-source) · [License](LICENSE) · [Third-party notices](THIRD_PARTY_NOTICES.md)
+**Quick links:** [Download](https://github.com/VHENSS/35Garaho/releases/latest) · [Screenshots](#screenshots) · [Tested devices](#tested-devices-and-hardware-compatibility) · [Features](#features) · [Build from source](#build-from-source) · [Changelog](CHANGELOG.md) · [License](LICENSE) · [Third-party notices](THIRD_PARTY_NOTICES.md)
 
 ---
 
@@ -74,11 +74,11 @@ Official binaries are attached to [GitHub Releases](https://github.com/VHENSS/35
 
 | Edition | Android | minSdk / targetSdk | Implementation | Release asset | Size | SHA-256 |
 |---|---|---:|---|---|---:|---|
-| **Android 5.0+ (Main)** | 5.0 and newer | 21 / 35 | Kotlin, AndroidX, Gradle | `35Garaho-Android5.0-release.apk` | 7,827,692 B | `6682c2d37ff17bc8ed0e3560f3442abb8b28b60baad85763185e75d17e8791d7` |
-| **Android 4.x (Legacy)** | 4.0–4.4 | 14 / 19 | Pure Java, SDK build tools | `35Garaho-Android4.x-release.apk` | 2,960,726 B | `0d8b5f0fb3f60b7ddc1e8e8dc19bf45d5b4d579e05803de6f58bc27e32146c07` |
-| **Android 2.x (Ultra-Legacy)** | 2.2–2.3 | 8 / 10 | Pure Java, SDK build tools | `35Garaho-Android2.x-release.apk` | 2,955,439 B | `8d6ff85a3ebacbe6069b065d0287f360b9d29c1e5ba1c762d55d4eea9c2679d3` |
+| **Android 5.0+ (Main)** | 5.0 and newer | 21 / 35 | Kotlin, AndroidX, Gradle | `35Garaho-Android5.0-release.apk` | 7,827,153 B | `5a9a1e35f8171afdfd4f531c047cb23a1ba84d8eeaca64c9f73cbb76d4c0f3b1` |
+| **Android 4.x (Legacy)** | 4.0–4.4 | 14 / 19 | Pure Java, SDK build tools | `35Garaho-Android4.x-release.apk` | 2,964,822 B | `6b244e8a124ebecc253d487c8174604d934a1436fd189fd9a89e2c217df8eafe` |
+| **Android 2.x (Ultra-Legacy)** | 2.2–2.3 | 8 / 10 | Pure Java, SDK build tools | `35Garaho-Android2.x-release.apk` | 2,956,684 B | `6a258395d5f5dbeb2745d87cd96bd7b89828d57bd446104ae797665fc49b279b` |
 
-- Android 5.0+ is the full-featured primary edition (versionName `0.1.0`). Android 4.x and 2.x are compatibility editions with the same package name and feature scope where the platform allows it (versionName `0.2.0-android4` / `0.2.0-android2`).
+- Android 5.0+ is the full-featured primary edition (versionName `0.1.1`). Android 4.x and 2.x are compatibility editions with the same package name and feature scope where the platform allows it (versionName `0.1.1-android4` / `0.1.1-android2`).
 - All three editions use the package name `zes.grh`, so only one can be installed on a device at a time. Uninstall one before installing another, or use `adb install -r -d` only when updating within the same edition.
 - The three files attached to the latest GitHub Release are the current release set; `SHA256SUMS.txt` is the flip-phone-only checksum file (three entries). The Android 5.0+ build is signed with v1 + v2 + v3 schemes, Android 4.x with v1 + v2, and Android 2.x with v1 only.
 - Verify a download before installing:
@@ -102,7 +102,7 @@ The list below describes the Android 5.0+ edition. The Legacy editions implement
 - **Key learning and diagnostics:** first-run setup wizard, plus key-learning, key-recorder and key-tester pages for devices whose OEM keycodes differ. The launcher ships profiles for common Japanese flip-phone key layouts (KYOCERA, FUJITSU, SHARP and generic) and lets you remap dedicated keys.
 - **Numeric keypad:** digits can select tiles by numeric position; T9/phone-keypad input works in search and in text fields through the shared multi-tap model. Optional numeric quick-launch badges can be shown on tiles.
 - **Touch, touchpad and pointer:** touch taps, long-presses and scrolling work on touchscreen models. Optical pads, trackballs and similar pointer input can be mapped to D-pad movement (`TouchpadDpadSettings`).
-- **Softkeys:** the launcher draws a virtual bottom softkey bar whose labels follow the current scene (home default, home selection, drawer, menu, editor, search), or it can follow the device's native softkeys where the OEM exposes them. The bar can be hidden in idle/immersive states.
+- **Softkeys:** the launcher draws a virtual bottom softkey bar whose labels follow the current scene (home default, home selection, drawer, menu, editor, search), or it can follow the device's native softkeys where the OEM exposes them. The bar can be hidden on the home screen until needed (tile selection, status-bar focus or editing flows show it again), or completely hidden on the home screen even during tile selection and status-bar focus; in that mode it is shown only in editing flows and non-Home screens such as the app drawer, Control Center, Settings and editors. The system notification panel is owned by SystemUI. Hiding the bar never disables physical keys or softkey actions.
 - **Hang-up key:** optional behaviour for the phone's end-call key, including returning home, locking, or acting as a dedicated shortcut depending on the key profile.
 
 ### Tile home screen and layout

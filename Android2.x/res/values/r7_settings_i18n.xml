@@ -163,7 +163,8 @@
 <string name="r7_show_numeric_badges" formatted="false">Show Numeric Badges</string>
 
 <string name="r7_softkey_bar_mode" formatted="false">Softkey Bar Mode</string>
-<string name="r7_softkey_auto_hide_idle" formatted="false">Auto-hide bottom bar when idle</string>
+<string name="r7_softkey_auto_hide_idle" formatted="false">Hide bottom bar on home until needed</string>
+<string name="r7_softkey_hide_on_home" formatted="false">Completely hide bottom bar on home</string>
 
 <string name="r7_sorting" formatted="false">Sorting</string>
 

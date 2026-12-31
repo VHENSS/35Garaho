@@ -240,7 +240,7 @@
     <string name="gui_s_242">Preajuste de cuadrícula</string>
     <string name="gui_s_243">Gestor de apps ocultas</string>
     <string name="gui_s_244">Ocultar iconos (solo texto)</string>
-    <string name="gui_s_245">Ocultar barra de funciones en espera</string>
+    <string name="gui_s_245">Ocultar por completo la barra inferior en inicio</string>
     <string name="gui_s_246">Inicio</string>
     <string name="gui_s_247">Paquetes, forma y tamaño de iconos</string>
     <string name="gui_s_248">Sombra de iconos</string>

@@ -285,7 +285,7 @@
     <string name="settings_v2_theme_home_polarity">Startbildschirm-Modus</string>
     <string name="settings_v2_theme_app_polarity">App-Oberflächen-Modus</string>
     <string name="settings_v2_sec_appearance_focus">Fokus-Darstellung &amp; Animation</string>
-    <string name="settings_v2_softkey_auto_hide_idle">Leiste bei Inaktivität ausblenden</string>
+    <string name="settings_v2_softkey_auto_hide_idle">Untere Leiste auf dem Startbildschirm verbergen (bei Bedarf anzeigen)</string>
     <string name="settings_v2_num_badge_style">Ziffern-Badge-Stil</string>
     <string name="settings_v2_badge_style_blue">Hellblau</string>
     <string name="settings_v2_badge_style_grey">Halbtransparentes Grau</string>

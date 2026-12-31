@@ -240,7 +240,7 @@
     <string name="gui_s_242">快捷網格預設</string>
     <string name="gui_s_243">隱藏應用管理</string>
     <string name="gui_s_244">全域隱藏桌面應用程式圖示（純文字）</string>
-    <string name="gui_s_245">預設狀態隱藏軟鍵欄（保留佔位）</string>
+    <string name="gui_s_245">在桌面上完全隱藏底欄</string>
     <string name="gui_s_246">主畫面</string>
     <string name="gui_s_247">圖示包、形狀與大小設定</string>
     <string name="gui_s_248">圖示投影</string>

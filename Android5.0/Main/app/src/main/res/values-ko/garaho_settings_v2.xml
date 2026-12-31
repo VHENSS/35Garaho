@@ -283,7 +283,7 @@
     <string name="settings_v2_theme_home_polarity">홈 화면 밝기 모드</string>
     <string name="settings_v2_theme_app_polarity">앱 UI 밝기 모드</string>
     <string name="settings_v2_sec_appearance_focus">포커스 모양 및 애니메이션</string>
-    <string name="settings_v2_softkey_auto_hide_idle">홈 유휴 시 하단 바 자동 숨김</string>
+    <string name="settings_v2_softkey_auto_hide_idle">홈에서 하단 바 숨김(필요할 때 표시)</string>
     <string name="settings_v2_num_badge_style">숫자 배지 스타일</string>
     <string name="settings_v2_badge_style_blue">연한 파란색</string>
     <string name="settings_v2_badge_style_grey">반투명 회색</string>

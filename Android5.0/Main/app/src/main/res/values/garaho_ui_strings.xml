@@ -240,7 +240,7 @@
     <string name="gui_s_242">Grid Preset</string>
     <string name="gui_s_243">Hidden Apps Manager</string>
     <string name="gui_s_244">Hide All App Icons (Text Only)</string>
-    <string name="gui_s_245">Hide Softkeys in Default State</string>
+    <string name="gui_s_245">Completely hide bottom bar on home</string>
     <string name="gui_s_246">Home</string>
     <string name="gui_s_247">Icon Packs, Shapes &amp; Size</string>
     <string name="gui_s_248">Icon Shadow</string>

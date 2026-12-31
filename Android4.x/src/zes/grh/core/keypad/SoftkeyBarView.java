@@ -14,7 +14,7 @@ import zes.grh.core.theme.FontManager;
 /**
  * Pure-Java API 4+ Dynamic Garaho Bottom Softkey Bar.
  * Zero allocations inside onDraw(), DUAL / QUAD (KYF42) / HIDDEN modes,
- * authentic Japanese Garaho terminology, and reserved height when hidden in default state.
+ * authentic Japanese Garaho terminology, and reserved height while hidden on Home.
  */
 public final class SoftkeyBarView extends View {
     public static final int MODE_DUAL = 0;
@@ -43,8 +43,8 @@ public final class SoftkeyBarView extends View {
     private final TextPaint textPaint = new TextPaint(Paint.ANTI_ALIAS_FLAG);
 
     private int mode = MODE_QUAD;
-    private boolean hideInDefault = false;
-    private boolean autoHideWhenIdle = false;
+    private boolean hideOnHomeCompletely = false;
+    private boolean hideOnHomeByDefault = false;
     private int scene = SCENE_HOME_DEFAULT;
     private int surfaceColor = 0xFF1A1D24;
     private int inkColor = 0xFFFFFFFF;
@@ -65,15 +65,38 @@ public final class SoftkeyBarView extends View {
 
     public void reloadConfig() {
         mode = prefs.getInt("softkey.mode", MODE_QUAD);
-        hideInDefault = prefs.getBoolean("softkey.hideInDefault", prefs.getBoolean("softkey.hideDefault", false));
-        autoHideWhenIdle = prefs.getBoolean("softkey.autoHideIdle", false);
+        hideOnHomeCompletely = prefs.getBoolean("softkey.hideInDefault", prefs.getBoolean("softkey.hideDefault", false));
+        hideOnHomeByDefault = prefs.getBoolean("softkey.autoHideIdle", false);
         requestLayout();
         invalidate();
     }
 
     public int getMode() { return mode; }
 
-    public boolean isAutoHideWhenIdle() { return autoHideWhenIdle; }
+    /** On-demand mode: hide only Home's untouched default state; selection/editing shows the bar. */
+    public boolean isHideOnHomeByDefault() { return hideOnHomeByDefault; }
+
+    /** Complete mode: hide all normal Home scenes; editing flows and non-Home screens keep the bar. */
+    public boolean isHideOnHomeCompletely() { return hideOnHomeCompletely; }
+
+    /** True when this scene should keep the bottom bar hidden on Home. */
+    public boolean isHiddenForScene(int nextScene) {
+        if (hideOnHomeByDefault && (nextScene == SCENE_HOME_DEFAULT || nextScene == SCENE_F_STRIP)) return true;
+        if (hideOnHomeCompletely) {
+            switch (nextScene) {
+                case SCENE_HOME_DEFAULT:
+                case SCENE_HOME_SELECTED:
+                case SCENE_HOME_STATUS_BAR:
+                case SCENE_TWO_LAYER_1:
+                case SCENE_TWO_LAYER_2:
+                case SCENE_F_STRIP:
+                    return true;
+                default:
+                    return false;
+            }
+        }
+        return false;
+    }
 
     public int reservedHeightPx() {
         if (mode == MODE_HIDDEN) return 0;
@@ -181,7 +204,7 @@ public final class SoftkeyBarView extends View {
     @Override
     protected void onDraw(Canvas c) {
         if (mode == MODE_HIDDEN) return;
-        if (hideInDefault && scene == SCENE_HOME_DEFAULT) return;
+        if (isHiddenForScene(scene)) return;
         int w = getWidth();
         int h = getHeight();
         if (w <= 0 || h <= 0) return;

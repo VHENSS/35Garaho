@@ -12,7 +12,7 @@ import org.junit.Test
 import zes.grh.core.grid.FocusAndLayerConfig
 import zes.grh.core.grid.GarahoGrid
 import zes.grh.core.grid.ShortcutBadgeStyle
-import zes.grh.core.keypad.IdleBottomBarPolicy
+import zes.grh.core.keypad.HomeBottomBarPolicy
 import zes.grh.core.keypad.SoftkeyConfig
 import zes.grh.core.keypad.SoftkeyMode
 import zes.grh.core.keypad.SoftkeyScene
@@ -83,40 +83,58 @@ class LauncherFeatureContractTest {
         assertEquals(1 to 1, GarahoGrid.defaultPinSize("weather", 3))
     }
 
-    @Test fun idleBottomBarAutoHidePolicyAndPersistence() {
+    @Test fun homeBottomBarVisibilityModesAndPersistence() {
         val p = MemPrefs()
         val cfg = SoftkeyConfig(p)
-        assertFalse("defaults OFF", cfg.autoHideWhenIdle)
-        cfg.autoHideWhenIdle = true
+        assertFalse("defaults OFF", cfg.hideOnHomeByDefault)
+        assertFalse("defaults OFF", cfg.hideOnHomeCompletely)
+        cfg.hideOnHomeByDefault = true
         cfg.save()
-        assertTrue(SoftkeyConfig(p).autoHideWhenIdle)
+        assertTrue(SoftkeyConfig(p).hideOnHomeByDefault)
+        assertFalse(SoftkeyConfig(p).hideOnHomeCompletely)
 
-        val eligible = IdleBottomBarPolicy.Snapshot(featureEnabled = true)
-        assertTrue(eligible.eligible)
-        assertFalse(IdleBottomBarPolicy.shouldAutoHide(eligible, 1000L))
-        assertTrue(IdleBottomBarPolicy.shouldAutoHide(eligible, IdleBottomBarPolicy.IDLE_DELAY_MS))
+        // On-demand mode: hidden only while Home is in its untouched default state.
+        assertTrue(HomeBottomBarPolicy.shouldHideOnHome(SoftkeyScene.HOME_DEFAULT, hideByDefault = true, hideCompletely = false))
+        assertFalse(HomeBottomBarPolicy.shouldHideOnHome(SoftkeyScene.HOME_SELECTED, hideByDefault = true, hideCompletely = false))
+        assertFalse(HomeBottomBarPolicy.shouldHideOnHome(SoftkeyScene.HOME_STATUS_BAR, hideByDefault = true, hideCompletely = false))
+        assertFalse(HomeBottomBarPolicy.shouldHideOnHome(SoftkeyScene.TWO_LAYER_GROUP1, hideByDefault = true, hideCompletely = false))
+        assertFalse(HomeBottomBarPolicy.shouldHideOnHome(SoftkeyScene.TILE_MOVE, hideByDefault = true, hideCompletely = false))
+        assertFalse(HomeBottomBarPolicy.shouldHideOnHome(SoftkeyScene.EDITOR, hideByDefault = true, hideCompletely = false))
 
-        assertFalse(IdleBottomBarPolicy.Snapshot(featureEnabled = false).eligible)
-        assertFalse(IdleBottomBarPolicy.Snapshot(featureEnabled = true, drawerOpen = true).eligible)
-        assertFalse(IdleBottomBarPolicy.Snapshot(featureEnabled = true, dialogOpen = true).eligible)
-        assertFalse(IdleBottomBarPolicy.Snapshot(featureEnabled = true, editingOrMoving = true).eligible)
-        assertFalse(IdleBottomBarPolicy.Snapshot(featureEnabled = true, livePreview = true).eligible)
-        assertFalse(IdleBottomBarPolicy.Snapshot(featureEnabled = true, lockShowing = true).eligible)
+        // Complete-hide mode: desktop selection / status-bar focus / two-layer prompts stay hidden too.
+        assertTrue(HomeBottomBarPolicy.shouldHideOnHome(SoftkeyScene.HOME_DEFAULT, hideByDefault = false, hideCompletely = true))
+        assertTrue(HomeBottomBarPolicy.shouldHideOnHome(SoftkeyScene.HOME_SELECTED, hideByDefault = false, hideCompletely = true))
+        assertTrue(HomeBottomBarPolicy.shouldHideOnHome(SoftkeyScene.HOME_STATUS_BAR, hideByDefault = false, hideCompletely = true))
+        assertTrue(HomeBottomBarPolicy.shouldHideOnHome(SoftkeyScene.TWO_LAYER_GROUP1, hideByDefault = false, hideCompletely = true))
+        assertTrue(HomeBottomBarPolicy.shouldHideOnHome(SoftkeyScene.TWO_LAYER_GROUP2, hideByDefault = false, hideCompletely = true))
+        // Editing flows and every non-Home screen keep the bottom bar.
+        for (scene in listOf(
+            SoftkeyScene.TILE_MOVE, SoftkeyScene.TILE_RESIZE, SoftkeyScene.EDITOR,
+            SoftkeyScene.MENU, SoftkeyScene.PREVIEW, SoftkeyScene.DRAWER_GRID,
+            SoftkeyScene.DRAWER_LIST, SoftkeyScene.DRAWER_SEARCH, SoftkeyScene.SETTINGS,
+            SoftkeyScene.CONTROL_CENTER
+        )) {
+            assertFalse(
+                "complete hide must keep the bar visible for $scene",
+                HomeBottomBarPolicy.shouldHideOnHome(scene, hideByDefault = false, hideCompletely = true)
+            )
+        }
+
+        // Overall Home bar visibility policy (both APP_CUSTOM and OEM_NATIVE engines).
+        assertFalse(HomeBottomBarPolicy.isHomeBarHidden(SoftkeyMode.QUAD, false, false, SoftkeyScene.HOME_DEFAULT, false))
+        assertTrue(HomeBottomBarPolicy.isHomeBarHidden(SoftkeyMode.QUAD, true, false, SoftkeyScene.HOME_DEFAULT, false))
+        assertTrue(HomeBottomBarPolicy.isHomeBarHidden(SoftkeyMode.QUAD, false, true, SoftkeyScene.HOME_SELECTED, false))
+        assertFalse(HomeBottomBarPolicy.isHomeBarHidden(SoftkeyMode.QUAD, true, false, SoftkeyScene.HOME_SELECTED, false))
+        assertTrue(HomeBottomBarPolicy.isHomeBarHidden(SoftkeyMode.HIDDEN, false, false, SoftkeyScene.HOME_SELECTED, false))
+        assertFalse(HomeBottomBarPolicy.isHomeBarHidden(SoftkeyMode.QUAD, true, true, SoftkeyScene.HOME_DEFAULT, true))
+        assertFalse(HomeBottomBarPolicy.isHomeBarHidden(SoftkeyMode.QUAD, false, true, SoftkeyScene.TILE_MOVE, true))
 
         // Reload picks up external preference writes (e.g. backup restore / preset / reset).
-        p.edit().putBoolean(SoftkeyConfig.KEY_AUTO_HIDE_IDLE, false)
-            .putBoolean(SoftkeyConfig.KEY_HIDE_DEFAULT, true).apply()
+        p.edit().putBoolean(SoftkeyConfig.KEY_HIDE_ON_HOME_BY_DEFAULT, false)
+            .putBoolean(SoftkeyConfig.KEY_HIDE_ON_HOME_COMPLETELY, true).apply()
         cfg.reload()
-        assertFalse(cfg.autoHideWhenIdle)
-        assertTrue(cfg.hideInDefaultState)
-
-        // Home bar visibility policy drives both APP_CUSTOM and OEM_NATIVE hide/restore.
-        assertFalse(IdleBottomBarPolicy.isHomeBarHidden(SoftkeyMode.QUAD, false, SoftkeyScene.HOME_DEFAULT, false, false))
-        assertTrue(IdleBottomBarPolicy.isHomeBarHidden(SoftkeyMode.QUAD, false, SoftkeyScene.HOME_DEFAULT, true, false))
-        assertTrue(IdleBottomBarPolicy.isHomeBarHidden(SoftkeyMode.QUAD, true, SoftkeyScene.HOME_DEFAULT, false, false))
-        assertFalse(IdleBottomBarPolicy.isHomeBarHidden(SoftkeyMode.QUAD, true, SoftkeyScene.HOME_SELECTED, false, false))
-        assertTrue(IdleBottomBarPolicy.isHomeBarHidden(SoftkeyMode.HIDDEN, false, SoftkeyScene.HOME_SELECTED, false, false))
-        assertFalse(IdleBottomBarPolicy.isHomeBarHidden(SoftkeyMode.QUAD, true, SoftkeyScene.HOME_DEFAULT, true, true))
+        assertFalse(cfg.hideOnHomeByDefault)
+        assertTrue(cfg.hideOnHomeCompletely)
     }
 
     @Test fun subGrid4xPrecisionLegacyMigrationAndSteplessMode() {

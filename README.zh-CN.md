@@ -12,7 +12,7 @@
 ![许可](https://img.shields.io/badge/许可-PolyForm%20Noncommercial%201.0.0-orange) ![商用](https://img.shields.io/badge/商用-不允许-red) ![AI 生成文档](https://img.shields.io/badge/文档-AI%20生成-orange)
 ![无广告与统计](https://img.shields.io/badge/广告%20%2F%20统计-无-brightgreen)
 
-**快速链接：** [下载](https://github.com/VHENSS/35Garaho/releases/latest) · [软件截图](#软件截图) · [实测设备](#实测设备与兼容性) · [功能](#功能) · [从源码构建](#从源码构建) · [许可协议](LICENSE) · [第三方组件与数据源](THIRD_PARTY_NOTICES.md)
+**快速链接：** [下载](https://github.com/VHENSS/35Garaho/releases/latest) · [软件截图](#软件截图) · [实测设备](#实测设备与兼容性) · [功能](#功能) · [从源码构建](#从源码构建) · [更新日志](CHANGELOG.md) · [许可协议](LICENSE) · [第三方组件与数据源](THIRD_PARTY_NOTICES.md)
 
 ---
 
@@ -74,11 +74,11 @@
 
 | 版本 | 适配系统 | minSdk / targetSdk | 实现方式 | 发布文件 | 大小 | SHA-256 |
 |---|---|---:|---|---|---:|---|
-| **Android 5.0+（主线）** | Android 5.0 及以上 | 21 / 35 | Kotlin、AndroidX、Gradle | `35Garaho-Android5.0-release.apk` | 7,827,692 B | `6682c2d37ff17bc8ed0e3560f3442abb8b28b60baad85763185e75d17e8791d7` |
-| **Android 4.x（Legacy）** | Android 4.0–4.4 | 14 / 19 | 纯 Java，SDK 构建工具 | `35Garaho-Android4.x-release.apk` | 2,960,726 B | `0d8b5f0fb3f60b7ddc1e8e8dc19bf45d5b4d579e05803de6f58bc27e32146c07` |
-| **Android 2.x（Ultra-Legacy）** | Android 2.2–2.3 | 8 / 10 | 纯 Java，SDK 构建工具 | `35Garaho-Android2.x-release.apk` | 2,955,439 B | `8d6ff85a3ebacbe6069b065d0287f360b9d29c1e5ba1c762d55d4eea9c2679d3` |
+| **Android 5.0+（主线）** | Android 5.0 及以上 | 21 / 35 | Kotlin、AndroidX、Gradle | `35Garaho-Android5.0-release.apk` | 7,827,153 B | `5a9a1e35f8171afdfd4f531c047cb23a1ba84d8eeaca64c9f73cbb76d4c0f3b1` |
+| **Android 4.x（Legacy）** | Android 4.0–4.4 | 14 / 19 | 纯 Java，SDK 构建工具 | `35Garaho-Android4.x-release.apk` | 2,964,822 B | `6b244e8a124ebecc253d487c8174604d934a1436fd189fd9a89e2c217df8eafe` |
+| **Android 2.x（Ultra-Legacy）** | Android 2.2–2.3 | 8 / 10 | 纯 Java，SDK 构建工具 | `35Garaho-Android2.x-release.apk` | 2,956,684 B | `6a258395d5f5dbeb2745d87cd96bd7b89828d57bd446104ae797665fc49b279b` |
 
-- Android 5.0+ 是功能完整的主线版本（versionName `0.1.0`）。Android 4.x / 2.x 是兼容版本，在旧系统允许的范围内保留同样的桌面、按键、设置、天气、备份和多语言模型（versionName 分别为 `0.2.0-android4` / `0.2.0-android2`）。
+- Android 5.0+ 是功能完整的主线版本（versionName `0.1.1`）。Android 4.x / 2.x 是兼容版本，在旧系统允许的范围内保留同样的桌面、按键、设置、天气、备份和多语言模型（versionName 分别为 `0.1.1-android4` / `0.1.1-android2`）。
 - 三个版本的包名都是 `zes.grh`，同一台手机同一时间只能安装一个。换档位前请先卸载旧档位；同档升级可用 `adb install -r -d`。
 - 最新 Release 附带的三个 APK 就是当前正式发布集，`SHA256SUMS.txt` 只列出翻盖机这三个文件。5.0+ 使用 v1 + v2 + v3 签名，4.x 使用 v1 + v2，2.x 仅 v1。
 - 安装前可先校验：
@@ -102,7 +102,7 @@ shasum -a 256 -c SHA256SUMS.txt
 - **按键学习与诊断**：首次启动有设置向导，设置里还提供按键学习、按键录制和按键测试页面，用来适配不同 OEM 的键码。内置 KYOCERA、FUJITSU、SHARP 和通用按键配置，专用键也可以重新映射。
 - **数字键**：数字键可按数字位置选中磁贴；搜索和文本输入使用共享的多击输入模型，支持 T9 / 电话键盘式输入。磁贴上可以显示可选的数字快捷角标。
 - **触摸、触控板与指针**：触摸屏机型支持点击、长按和滚动；光学触控板、轨迹球等指针输入可以映射为方向键移动（`TouchpadDpadSettings`）。
-- **软键栏**：应用自绘的底部软键栏会随场景切换标签（首页默认态、首页选中态、抽屉、菜单、编辑器、搜索等），在 OEM 提供原生软键的设备上也可以跟随系统软键；支持在空闲或沉浸状态下隐藏。
+- **软键栏**：应用自绘的底部软键栏会随场景切换标签（首页默认态、首页选中态、抽屉、菜单、编辑器、搜索等），在 OEM 提供原生软键的设备上也可以跟随系统软键。底栏可以在桌面默认隐藏，进入磁贴选择、状态栏焦点、编辑、移动/缩放、菜单、抽屉、控制中心、设置等操作时再显示；也可以在桌面完全隐藏，连磁贴选择和状态栏焦点时也不显示，只在编辑流程及抽屉、控制中心、设置、编辑器等非桌面界面显示。通知面板由系统 SystemUI 接管。隐藏底栏不会影响实体按键和软键操作。
 - **挂机键**：挂机/结束通话键可以按配置执行返回桌面、锁定或专用快捷键等动作，具体行为取决于按键配置。
 
 ### 磁贴桌面与布局

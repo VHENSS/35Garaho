@@ -240,7 +240,7 @@
     <string name="gui_s_242">グリッドプリセット</string>
     <string name="gui_s_243">非表示アプリ管理</string>
     <string name="gui_s_244">アイコン非表示 (文字のみ)</string>
-    <string name="gui_s_245">待機時ソフトキー非表示</string>
+    <string name="gui_s_245">ホームで下バーを完全に隠す</string>
     <string name="gui_s_246">ホーム</string>
     <string name="gui_s_247">アイコンパック・形状・サイズ</string>
     <string name="gui_s_248">アプリアイコンの影</string>

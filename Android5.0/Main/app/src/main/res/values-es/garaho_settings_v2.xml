@@ -285,7 +285,7 @@
     <string name="settings_v2_theme_home_polarity">Modo de pantalla de inicio</string>
     <string name="settings_v2_theme_app_polarity">Modo de interfaz de la app</string>
     <string name="settings_v2_sec_appearance_focus">Aspecto y animación del foco</string>
-    <string name="settings_v2_softkey_auto_hide_idle">Ocultar barra inferior al estar inactivo</string>
+    <string name="settings_v2_softkey_auto_hide_idle">Ocultar la barra inferior en inicio (mostrar si es necesario)</string>
     <string name="settings_v2_num_badge_style">Estilo de insignia numérica</string>
     <string name="settings_v2_badge_style_blue">Azul claro</string>
     <string name="settings_v2_badge_style_grey">Gris translúcido</string>

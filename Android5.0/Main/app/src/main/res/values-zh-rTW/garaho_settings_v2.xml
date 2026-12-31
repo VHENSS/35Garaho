@@ -285,7 +285,7 @@
     <string name="settings_v2_theme_home_polarity">桌面明暗模式</string>
     <string name="settings_v2_theme_app_polarity">應用程式介面明暗</string>
     <string name="settings_v2_sec_appearance_focus">焦點外觀與動畫效果</string>
-    <string name="settings_v2_softkey_auto_hide_idle">桌面無操作自動隱藏底欄</string>
+    <string name="settings_v2_softkey_auto_hide_idle">桌面預設隱藏底欄（按需顯示）</string>
     <string name="settings_v2_num_badge_style">數字角標樣式</string>
     <string name="settings_v2_badge_style_blue">淺藍色</string>
     <string name="settings_v2_badge_style_grey">灰色底半透明</string>

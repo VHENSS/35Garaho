@@ -240,7 +240,7 @@
     <string name="gui_s_242">그리드 프리셋</string>
     <string name="gui_s_243">숨긴 앱 관리자</string>
     <string name="gui_s_244">홈 앱 아이콘 모두 숨기기 (텍스트만)</string>
-    <string name="gui_s_245">기본 상태에서 소프트키 바 숨기기</string>
+    <string name="gui_s_245">홈에서 하단 바 완전히 숨기기</string>
     <string name="gui_s_246">홈</string>
     <string name="gui_s_247">아이콘 팩·모양·크기 설정</string>
     <string name="gui_s_248">아이콘 그림자</string>

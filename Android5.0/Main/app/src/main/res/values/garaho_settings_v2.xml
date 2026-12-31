@@ -285,7 +285,7 @@
     <string name="settings_v2_theme_home_polarity">Home screen polarity</string>
     <string name="settings_v2_theme_app_polarity">App UI polarity</string>
     <string name="settings_v2_sec_appearance_focus">Focus appearance &amp; animation</string>
-    <string name="settings_v2_softkey_auto_hide_idle">Auto-hide bottom bar when idle</string>
+    <string name="settings_v2_softkey_auto_hide_idle">Hide bottom bar on home until needed</string>
     <string name="settings_v2_num_badge_style">Shortcut badge style</string>
     <string name="settings_v2_badge_style_blue">Light blue</string>
     <string name="settings_v2_badge_style_grey">Translucent gray</string>

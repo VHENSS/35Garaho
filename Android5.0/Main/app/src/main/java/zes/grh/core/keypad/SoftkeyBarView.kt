@@ -96,9 +96,19 @@ class SoftkeyConfig(private val prefs: SharedPreferences) {
     var fontSizeSp: Int = prefs.getInt(KEY_FONT_SP, 12).coerceIn(9, 18)
     var boldCenter: Boolean = prefs.getBoolean(KEY_BOLD_CENTER, true)
     var dividerWidthDp: Int = prefs.getInt(KEY_DIVIDER_W, 1).coerceIn(0, 3)
-    var hideInDefaultState: Boolean = prefs.getBoolean(KEY_HIDE_DEFAULT, false)
-    /** Optional: auto-hide bottom bar after brief idle on Home screen (restores immediately on any key/touch). */
-    var autoHideWhenIdle: Boolean = prefs.getBoolean(KEY_AUTO_HIDE_IDLE, false)
+    /**
+     * Completely hide the bottom bar on the normal Home scenes (default, tile selection,
+     * status-bar focus and two-layer prompts). Key input is unaffected; editing flows and
+     * every non-Home screen keep their bottom bar.
+     */
+    var hideOnHomeCompletely: Boolean = prefs.getBoolean(KEY_HIDE_ON_HOME_COMPLETELY, false)
+
+    /**
+     * Hide the bottom bar in the untouched Home default state only. It appears as soon as
+     * the user enters tile selection, status-bar focus, a two-layer prompt, tile editing
+     * or any non-Home screen, and disappears again when Home returns to its default state.
+     */
+    var hideOnHomeByDefault: Boolean = prefs.getBoolean(KEY_HIDE_ON_HOME_BY_DEFAULT, false)
 
     /** Re-reads all persisted softkey preferences (e.g. after backup restore, preset or reset). */
     fun reload() {
@@ -112,8 +122,8 @@ class SoftkeyConfig(private val prefs: SharedPreferences) {
         fontSizeSp = prefs.getInt(KEY_FONT_SP, 12).coerceIn(9, 18)
         boldCenter = prefs.getBoolean(KEY_BOLD_CENTER, true)
         dividerWidthDp = prefs.getInt(KEY_DIVIDER_W, 1).coerceIn(0, 3)
-        hideInDefaultState = prefs.getBoolean(KEY_HIDE_DEFAULT, false)
-        autoHideWhenIdle = prefs.getBoolean(KEY_AUTO_HIDE_IDLE, false)
+        hideOnHomeCompletely = prefs.getBoolean(KEY_HIDE_ON_HOME_COMPLETELY, false)
+        hideOnHomeByDefault = prefs.getBoolean(KEY_HIDE_ON_HOME_BY_DEFAULT, false)
     }
 
     fun save() {
@@ -128,8 +138,8 @@ class SoftkeyConfig(private val prefs: SharedPreferences) {
             .putInt(KEY_FONT_SP, fontSizeSp.coerceIn(9, 18))
             .putBoolean(KEY_BOLD_CENTER, boldCenter)
             .putInt(KEY_DIVIDER_W, dividerWidthDp.coerceIn(0, 3))
-            .putBoolean(KEY_HIDE_DEFAULT, hideInDefaultState)
-            .putBoolean(KEY_AUTO_HIDE_IDLE, autoHideWhenIdle)
+            .putBoolean(KEY_HIDE_ON_HOME_COMPLETELY, hideOnHomeCompletely)
+            .putBoolean(KEY_HIDE_ON_HOME_BY_DEFAULT, hideOnHomeByDefault)
             .apply()
     }
 
@@ -137,7 +147,8 @@ class SoftkeyConfig(private val prefs: SharedPreferences) {
         const val KEY_ENGINE = "softkey.engine"
         const val KEY_AUTO_HIDE_SYS_NAV = "softkey.autoHideSysNav"
         const val KEY_MODE = "softkey.mode"
-        const val KEY_AUTO_HIDE_IDLE = "softkey.autoHideIdle"
+        /** Historical pref key, kept so existing backups and upgrades keep their setting. */
+        const val KEY_HIDE_ON_HOME_BY_DEFAULT = "softkey.autoHideIdle"
         const val KEY_STYLE = "softkey.style"
         const val KEY_HEIGHT_DP = "softkey.heightDp"
         const val KEY_BG_COLOR = "softkey.bgColor"
@@ -145,48 +156,59 @@ class SoftkeyConfig(private val prefs: SharedPreferences) {
         const val KEY_FONT_SP = "softkey.fontSp"
         const val KEY_BOLD_CENTER = "softkey.boldCenter"
         const val KEY_DIVIDER_W = "softkey.dividerW"
-        const val KEY_HIDE_DEFAULT = "softkey.hideInDefault"
+        /** Historical pref key, kept so existing backups and upgrades keep their setting. */
+        const val KEY_HIDE_ON_HOME_COMPLETELY = "softkey.hideInDefault"
     }
 }
 
-/** Pure-JVM state machine for optional Home-screen idle bottom-bar auto-hide (2.8s delay). */
-object IdleBottomBarPolicy {
-    const val IDLE_DELAY_MS: Long = 2800L
+/**
+ * Pure-JVM visibility policy for Home's bottom softkey bar (both APP_CUSTOM and OEM_NATIVE).
+ *
+ * Two independent switches:
+ *  - [SoftkeyConfig.hideOnHomeByDefault]: hide only the untouched Home default state. Arrow-key
+ *    selection, status-bar focus, two-layer prompts, tile editing, menus and every non-Home
+ *    screen show the bar again.
+ *  - [SoftkeyConfig.hideOnHomeCompletely]: hide all normal Home interaction scenes (default,
+ *    selection, status-bar focus and two-layer prompts). Only editing flows and non-Home
+ *    screens (drawer, Control Center, Settings, editors, menus) show the bar.
+ *
+ * Hiding only changes drawing/visibility; physical keys and softkeys still dispatch normally.
+ */
+object HomeBottomBarPolicy {
+    private val NORMAL_HOME_SCENES = setOf(
+        SoftkeyScene.HOME_DEFAULT,
+        SoftkeyScene.HOME_SELECTED,
+        SoftkeyScene.HOME_STATUS_BAR
+    )
+    private val COMPLETE_HIDE_SCENES = NORMAL_HOME_SCENES + setOf(
+        SoftkeyScene.TWO_LAYER_GROUP1,
+        SoftkeyScene.TWO_LAYER_GROUP2
+    )
 
-    data class Snapshot(
-        val featureEnabled: Boolean,
-        val drawerOpen: Boolean = false,
-        val dialogOpen: Boolean = false,
-        val editingOrMoving: Boolean = false,
-        val livePreview: Boolean = false,
-        val windowFocused: Boolean = true,
-        val lockShowing: Boolean = false
-    ) {
-        val eligible: Boolean
-            get() = featureEnabled && !drawerOpen && !dialogOpen && !editingOrMoving &&
-                !livePreview && windowFocused && !lockShowing
-    }
-
-    fun shouldAutoHide(snapshot: Snapshot, idleElapsedMs: Long): Boolean =
-        snapshot.eligible && idleElapsedMs >= IDLE_DELAY_MS
+    /** True when Home's own bottom bar must stay hidden for [scene]. */
+    fun shouldHideOnHome(
+        scene: SoftkeyScene,
+        hideByDefault: Boolean,
+        hideCompletely: Boolean
+    ): Boolean =
+        (hideCompletely && scene in COMPLETE_HIDE_SCENES) ||
+            (hideByDefault && scene == SoftkeyScene.HOME_DEFAULT)
 
     /**
-     * Pure-JVM decision for whether the Home window's bottom softkey bar (both APP_CUSTOM and
-     * OEM_NATIVE) should currently be hidden. Used by `Home.applyBarsTo` so OEM_NATIVE hides
-     * `NavigationBar0` + `NfpSoftkeyGuide` while idle or hidden in default state, and restores
-     * them immediately on interaction, drawer, preview, lock, or dialog screens.
+     * Pure-JVM decision used by `Home.applyBarsTo` and the coordinator for both engines.
+     * `overlayOrLockActive` lets a covering screen (drawer, editor dialog, preview, lock)
+     * own the bottom bar instead of Home's home-screen policy.
      */
     fun isHomeBarHidden(
         mode: SoftkeyMode,
-        hideInDefaultState: Boolean,
+        hideByDefault: Boolean,
+        hideCompletely: Boolean,
         scene: SoftkeyScene,
-        idleBarHidden: Boolean,
         overlayOrLockActive: Boolean
     ): Boolean {
         if (overlayOrLockActive) return false
         if (mode == SoftkeyMode.HIDDEN) return true
-        if (idleBarHidden) return true
-        return hideInDefaultState && scene == SoftkeyScene.HOME_DEFAULT
+        return shouldHideOnHome(scene, hideByDefault, hideCompletely)
     }
 }
 
@@ -300,10 +322,12 @@ class SoftkeyBarView(context: Context, private val prefs: SharedPreferences) : V
     fun updateScene(nextScene: SoftkeyScene, nextLabels: SoftkeyLabels) {
         scene = nextScene
         labels = nextLabels
-        val hiddenInDefault = config.hideInDefaultState && nextScene == SoftkeyScene.HOME_DEFAULT
+        val hiddenOnHome = HomeBottomBarPolicy.shouldHideOnHome(
+            nextScene, config.hideOnHomeByDefault, config.hideOnHomeCompletely
+        )
         if (isOemNativeActive()) {
             visibility = GONE
-            if (config.mode == SoftkeyMode.HIDDEN || hiddenInDefault) {
+            if (config.mode == SoftkeyMode.HIDDEN || hiddenOnHome) {
                 OemSoftkeyBridge.hideSystemGuide(context, hostWindow)
                 return
             }
@@ -311,7 +335,7 @@ class SoftkeyBarView(context: Context, private val prefs: SharedPreferences) : V
             if (pushed) return
             // Runtime reflection failure fallback -> cleanly show APP_CUSTOM bar without crashing
         }
-        val hiddenNow = config.mode == SoftkeyMode.HIDDEN || hiddenInDefault
+        val hiddenNow = config.mode == SoftkeyMode.HIDDEN || hiddenOnHome
         visibility = when {
             config.mode == SoftkeyMode.HIDDEN -> GONE
             suppressedByHomeGestures -> GONE
@@ -527,7 +551,10 @@ class SoftkeyBarView(context: Context, private val prefs: SharedPreferences) : V
     override fun onDraw(c: Canvas) {
         if (config.mode == SoftkeyMode.HIDDEN || width <= 0 || height <= 0) return
         if (suppressedByHomeGestures) return
-        if (config.hideInDefaultState && scene == SoftkeyScene.HOME_DEFAULT) return
+        if (HomeBottomBarPolicy.shouldHideOnHome(
+                scene, config.hideOnHomeByDefault, config.hideOnHomeCompletely
+            )
+        ) return
 
         // Softkey labels are drawn by hand: pin the regional text locale on each TextPaint so
         // TW/HK/MO get the matching Han glyph forms on every screen and dialog.

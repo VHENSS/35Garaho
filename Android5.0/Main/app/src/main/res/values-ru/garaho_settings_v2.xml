@@ -285,7 +285,7 @@
     <string name="settings_v2_theme_home_polarity">Режим главного экрана</string>
     <string name="settings_v2_theme_app_polarity">Режим интерфейса меню</string>
     <string name="settings_v2_sec_appearance_focus">Вид и анимация фокуса</string>
-    <string name="settings_v2_softkey_auto_hide_idle">Скрывать панель при простое</string>
+    <string name="settings_v2_softkey_auto_hide_idle">Скрывать нижнюю панель на главном экране (показывать при необходимости)</string>
     <string name="settings_v2_num_badge_style">Стиль цифровых меток</string>
     <string name="settings_v2_badge_style_blue">Голубой</string>
     <string name="settings_v2_badge_style_grey">Полупрозрачный серый</string>

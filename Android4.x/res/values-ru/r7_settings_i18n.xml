@@ -163,7 +163,8 @@
 <string name="r7_show_numeric_badges" formatted="false">Show Numeric Badges</string>
 
 <string name="r7_softkey_bar_mode" formatted="false">Режим нижней панели клавиш</string>
-<string name="r7_softkey_auto_hide_idle" formatted="false">Скрывать панель при простое</string>
+<string name="r7_softkey_auto_hide_idle" formatted="false">Скрывать нижнюю панель на главном экране (показывать при необходимости)</string>
+<string name="r7_softkey_hide_on_home" formatted="false">Полностью скрывать нижнюю панель на главном экране</string>
 
 <string name="r7_sorting" formatted="false">Сорт.</string>
 

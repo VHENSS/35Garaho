@@ -95,10 +95,7 @@ internal class GarahoHomeCoordinator(
     private var livePreview: LivePreviewOverlay? = null
     private var previewBaseTilesSnapshot: String? = null
     private var focusedWidgetView: BoardWidgetView? = null
-    private val idleHideHandler = android.os.Handler(android.os.Looper.getMainLooper())
-    private var idleBarHidden = false
     private var lastOemBarHidden = false
-    private val idleHideRunnable = Runnable { applyIdleHideBottomBar() }
 
     // QWERTY long-press Home shortcuts: live preference store + pure long-press state
     // machine + one Main-Looper tick timer (no polling while idle; nothing runs when OFF).
@@ -153,14 +150,6 @@ internal class GarahoHomeCoordinator(
 
     fun syncThemeAndInsets() {
         softkeyConfig.reload()
-        if (!softkeyConfig.autoHideWhenIdle && idleBarHidden) {
-            idleBarHidden = false
-            idleHideHandler.removeCallbacks(idleHideRunnable)
-            val effNow = OemSoftkeyBridge.effectiveEngine(home, softkeyConfig, home.window)
-            if (effNow == SoftkeyBarEngine.OEM_NATIVE) {
-                OemSoftkeyBridge.showSystemGuide(home, home.window)
-            }
-        }
         softkeyBar.hostWindow = home.window
         softkeyBar.config = softkeyConfig
         softkeyBar.applyTheme(home.visuals.surface, home.ink, home.accent)
@@ -244,10 +233,8 @@ internal class GarahoHomeCoordinator(
     fun onResume() {
         cancelQwertyPending()
         keyController.barrier()
-        idleBarHidden = false
         syncThemeAndInsets()
         home.board.invalidate()
-        scheduleIdleBottomBarHide()
         // Launch 8-step keypad wizard once on very first run
         if (SetupWizardDialog.shouldRunOnFirstStart(home.p)) {
             home.board.post { openSetupWizard() }
@@ -256,7 +243,6 @@ internal class GarahoHomeCoordinator(
 
     fun onPause() {
         cancelQwertyPending()
-        idleHideHandler.removeCallbacks(idleHideRunnable)
         home.board.cancelReturnToTopAnimation()
         keyController.barrier()
         exitWidgetFocus()
@@ -264,63 +250,7 @@ internal class GarahoHomeCoordinator(
 
     fun onDestroy() {
         cancelQwertyPending()
-        idleHideHandler.removeCallbacks(idleHideRunnable)
         home.board.cancelReturnToTopAnimation()
-    }
-
-    private fun idleBarSnapshot(): zes.grh.core.keypad.IdleBottomBarPolicy.Snapshot {
-        val b = home.board
-        return zes.grh.core.keypad.IdleBottomBarPolicy.Snapshot(
-            featureEnabled = softkeyConfig.autoHideWhenIdle,
-            drawerOpen = isGarahoDrawerOpen() || home.isDrawerOpen(),
-            dialogOpen = GlobalHomeNavigator.hasOpenScreens(),
-            editingOrMoving = b.isEditing || b.isKeypadMoving || b.isKeypadResizing ||
-                keyController.twoLayerGroup != 0 || focusedWidgetView?.keypadFocusActive == true,
-            livePreview = livePreview?.isActive == true,
-            windowFocused = !home.isFinishing && !home.isDestroyed,
-            lockShowing = home.isLockShowing()
-        )
-    }
-
-    private fun restoreIdleHiddenBottomBar() {
-        if (!idleBarHidden) return
-        idleBarHidden = false
-        val eff = OemSoftkeyBridge.effectiveEngine(home, softkeyConfig, home.window)
-        if (eff == SoftkeyBarEngine.OEM_NATIVE) {
-            lastOemBarHidden = isHomeBottomBarHidden()
-            home.bars()
-            OemSoftkeyBridge.showSystemGuide(home, home.window)
-        }
-    }
-
-    fun onUserActivity() {
-        idleHideHandler.removeCallbacks(idleHideRunnable)
-        if (idleBarHidden) {
-            restoreIdleHiddenBottomBar()
-            syncSoftkeys()
-        }
-        scheduleIdleBottomBarHide()
-    }
-
-    private fun scheduleIdleBottomBarHide() {
-        idleHideHandler.removeCallbacks(idleHideRunnable)
-        if (idleBarSnapshot().eligible) {
-            idleHideHandler.postDelayed(idleHideRunnable, zes.grh.core.keypad.IdleBottomBarPolicy.IDLE_DELAY_MS)
-        }
-    }
-
-    private fun applyIdleHideBottomBar() {
-        if (softkeyConfig.mode == SoftkeyMode.HIDDEN || !idleBarSnapshot().eligible) return
-        idleBarHidden = true
-        val eff = OemSoftkeyBridge.effectiveEngine(home, softkeyConfig, home.window)
-        if (eff == SoftkeyBarEngine.OEM_NATIVE) {
-            lastOemBarHidden = true
-            OemSoftkeyBridge.hideSystemGuide(home, home.window)
-            home.bars()
-        } else if (!softkeyBar.suppressedByHomeGestures) {
-            // Keep INVISIBLE (not GONE) and preserve board inset so Home tiles never jump.
-            softkeyBar.visibility = View.INVISIBLE
-        }
     }
 
     private fun currentHomeScene(): SoftkeyScene {
@@ -338,11 +268,11 @@ internal class GarahoHomeCoordinator(
     }
 
     /** True when Home's bottom softkey bar (custom or OEM native) should currently be hidden. */
-    fun isHomeBottomBarHidden(): Boolean = zes.grh.core.keypad.IdleBottomBarPolicy.isHomeBarHidden(
+    fun isHomeBottomBarHidden(): Boolean = zes.grh.core.keypad.HomeBottomBarPolicy.isHomeBarHidden(
         mode = softkeyConfig.mode,
-        hideInDefaultState = softkeyConfig.hideInDefaultState,
+        hideByDefault = softkeyConfig.hideOnHomeByDefault,
+        hideCompletely = softkeyConfig.hideOnHomeCompletely,
         scene = currentHomeScene(),
-        idleBarHidden = idleBarHidden,
         overlayOrLockActive = home.isLockShowing() || isGarahoDrawerOpen() || home.isDrawerOpen() ||
             livePreview?.isActive == true || GlobalHomeNavigator.hasOpenScreens() || setupWizardShowing
     )
@@ -2014,17 +1944,11 @@ internal class GarahoHomeCoordinator(
     fun syncSoftkeys() {
         // The lock page handles its own unlock keys; hide the Home softkey bar while locked.
         if (home.isLockShowing()) {
-            idleHideHandler.removeCallbacks(idleHideRunnable)
-            idleBarHidden = false
-        }
-        if (home.isLockShowing()) {
             softkeyBar.visibility = View.GONE
             return
         }
         // Live Preview owns the bottom softkey bar even when previewing over the App Drawer.
         if (livePreview?.isActive == true) {
-            idleHideHandler.removeCallbacks(idleHideRunnable)
-            restoreIdleHiddenBottomBar()
             softkeyBar.hostWindow = home.window
             softkeyBar.config = softkeyConfig
             softkeyBar.suppressedByHomeGestures = false
@@ -2035,8 +1959,6 @@ internal class GarahoHomeCoordinator(
             return
         }
         if (isGarahoDrawerOpen()) {
-            idleHideHandler.removeCallbacks(idleHideRunnable)
-            idleBarHidden = false
             softkeyBar.visibility = View.GONE
             garahoDrawer?.syncChrome()
             return
@@ -2047,19 +1969,13 @@ internal class GarahoHomeCoordinator(
         softkeyBar.hostWindow = home.window
         softkeyBar.config = softkeyConfig
         softkeyBar.keyCues = softkeyKeyCues()
-        if (idleBarHidden && !idleBarSnapshot().eligible) {
-            restoreIdleHiddenBottomBar()
-        }
         val eff = OemSoftkeyBridge.effectiveEngine(home, softkeyConfig, home.window)
         val oemHiddenNow = eff == SoftkeyBarEngine.OEM_NATIVE && isHomeBottomBarHidden()
         if (oemHiddenNow != lastOemBarHidden) {
             lastOemBarHidden = oemHiddenNow
             home.bars()
         }
-        if (!idleBarHidden) {
-            softkeyBar.updateScene(scene, SoftkeyBarView.defaultLabels(home, scene, keyConfig))
-        }
+        softkeyBar.updateScene(scene, SoftkeyBarView.defaultLabels(home, scene, keyConfig))
         syncBottomReservedInset()
-        scheduleIdleBottomBarHide()
     }
 }

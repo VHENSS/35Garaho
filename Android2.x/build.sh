@@ -66,7 +66,7 @@ PKG="zes.grh"
 PKG_PATH="zes/grh"
 MIN_SDK="8"
 TARGET_SDK="10"
-VERSION_NAME="0.2.0-android2"
+VERSION_NAME="0.1.1-android2"
 APK_BASE="35Garaho-Android2.x"
 
 IS_RELEASE=0
@@ -108,7 +108,7 @@ package $PKG;
 public final class BuildConfig {
     public static final boolean DEBUG = $DEBUG_FLAG;
     public static final String APPLICATION_ID = "$PKG";
-    public static final int VERSION_CODE = 1;
+    public static final int VERSION_CODE = 3;
     public static final String VERSION_NAME = "$VERSION_NAME";
     public static final String REPOSITORY_URL = "https://github.com/VHENSS/35Garaho";
 }

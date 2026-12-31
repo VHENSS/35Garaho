@@ -285,7 +285,7 @@
     <string name="settings_v2_theme_home_polarity">ホーム画面の明暗</string>
     <string name="settings_v2_theme_app_polarity">設定・アプリ内の明暗</string>
     <string name="settings_v2_sec_appearance_focus">フォーカスの外観とアニメーション</string>
-    <string name="settings_v2_softkey_auto_hide_idle">無操作時に下バーを自動で隠す</string>
+    <string name="settings_v2_softkey_auto_hide_idle">ホームで下バーを隠す（必要なときに表示）</string>
     <string name="settings_v2_num_badge_style">数字バッジのスタイル</string>
     <string name="settings_v2_badge_style_blue">ライトブルー</string>
     <string name="settings_v2_badge_style_grey">半透明グレー</string>

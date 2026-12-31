@@ -163,7 +163,8 @@
 <string name="r7_show_numeric_badges" formatted="false">Show Numeric Badges</string>
 
 <string name="r7_softkey_bar_mode" formatted="false">하단 소프트키 바 모드</string>
-<string name="r7_softkey_auto_hide_idle" formatted="false">홈 유휴 시 하단 바 자동 숨김</string>
+<string name="r7_softkey_auto_hide_idle" formatted="false">홈에서 하단 바 숨김(필요할 때 표시)</string>
+<string name="r7_softkey_hide_on_home" formatted="false">홈에서 하단 바 완전히 숨기기</string>
 
 <string name="r7_sorting" formatted="false">정렬</string>
 
