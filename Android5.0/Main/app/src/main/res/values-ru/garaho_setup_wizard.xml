@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="wiz2_title_mode">Добро пожаловать в 35Garaho</string>
+    <string name="wiz2_lead_mode">Выберите, как начать. Все параметры можно настроить позже.</string>
+    <string name="wiz2_title_keys">Устройство и клавиши</string>
+    <string name="wiz2_lead_keys">Выберите, как работают клавиши устройства. Стандартные настройки подходят большинству раскладных телефонов.</string>
+    <string name="wiz2_title_home">Макет главного экрана</string>
+    <string name="wiz2_lead_home">Выберите сетку плиток, удобную для вашей клавиатуры.</string>
+    <string name="wiz2_title_tiles">Стиль плиток</string>
+    <string name="wiz2_lead_tiles">Выберите, насколько виден фон плиток.</string>
+    <string name="wiz2_title_launcher">Главный экран по умолчанию</string>
+    <string name="wiz2_title_permissions">Разрешения</string>
+    <string name="wiz2_title_demo">Проверьте клавиши</string>
+    <string name="wiz2_lead_demo">Нажмите крестовину и OK, чтобы увидеть отклик.</string>
+    <string name="wiz2_title_ready">Всё готово</string>
+    <string name="wiz2_lead_ready">Настройка завершена. Это можно изменить позже в настройках.</string>
+    <string name="wiz2_lead_language">Выберите язык 35Garaho. Его можно изменить позже.</string>
+    <string name="wiz2_back">Назад</string>
+    <string name="wiz2_continue">Продолжить</string>
+    <string name="wiz2_start">Начать работу с 35Garaho</string>
+    <string name="wiz2_section_device">Устройство</string>
+    <string name="wiz2_section_keys">Клавиши</string>
+    <string name="wiz2_section_profile">Профиль клавиш</string>
+    <string name="wiz2_softkey_layout">Раскладка софт-клавиш</string>
+    <string name="wiz2_key_learning">Пошаговое изучение клавиш</string>
+    <string name="wiz2_key_learning_detail">Изучите LT, RT, LB, RB и «Очистить» по порядку.</string>
+    <string name="wiz2_continue_home">Далее: макет главного экрана</string>
+    <string name="wiz2_language_keep">Оставить текущий язык</string>
+    <string name="wiz2_language_change">Сменить язык</string>
+    <string name="wiz2_demo_pressed">Нажатые клавиши</string>
+    <string name="wiz2_demo_waiting">Ожидание клавиши…</string>
+    <string name="wiz2_demo_try_ok">Проверить клавишу OK</string>
+</resources>

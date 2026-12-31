@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="device_type_title">手机类型</string>
+    <string name="device_type_summary">将自动应用适合此手机类型的选项。</string>
+    <string name="device_type_custom_summary">已解锁所有选项，现有设置保持不变。</string>
+    <string name="device_type_garaho_flip">日系翻盖机 · 4 软键</string>
+    <string name="device_type_keypad_t9_soft">九键 · 左右软键</string>
+    <string name="device_type_keypad_t9_no_soft">九键 · 无软键（触屏或按键）</string>
+    <string name="device_type_qwerty_dpad">全键盘 · 方向键</string>
+    <string name="device_type_qwerty_no_dpad">全键盘 · 无方向键</string>
+    <string name="device_type_custom">纯自定义 · 解锁所有选项</string>
+    <string name="device_type_section_qwerty">QWERTY 选项</string>
+    <string name="device_type_section_touch">触屏选项</string>
+    <string name="device_type_touchpad">触摸板 → 方向键</string>
+    <string name="device_type_touch_gestures">桌面触控手势</string>
+</resources>

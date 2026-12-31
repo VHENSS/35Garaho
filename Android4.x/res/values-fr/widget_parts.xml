@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="widget_parts_title">Éléments &amp; positions</string>
+    <string name="widget_parts_intro">Chaque élément peut être affiché ou masqué, déplacé et redimensionné indépendamment. Les modifications s\'appliquent en direct sur la tuile. Les blocs d\'horloge utilisent l\'éditeur d\'horloge ; les polices par partie sont sous Polices par partie.</string>
+    <string name="widget_parts_show">Afficher cet élément</string>
+    <string name="widget_parts_dx">Décalage horizontal</string>
+    <string name="widget_parts_dy">Décalage vertical</string>
+    <string name="widget_parts_scale">Taille de l\'élément</string>
+    <string name="widget_parts_hidden">Masqué</string>
+    <string name="widget_parts_reset">Réinitialiser cet élément</string>
+    <string name="widget_parts_reset_all">Réinitialiser tous les éléments</string>
+    <string name="widget_parts_reset_done">Disposition des éléments réinitialisée</string>
+    <string name="widget_parts_icon">Icône</string>
+    <string name="widget_parts_cover">Pochette</string>
+    <string name="widget_parts_prev">Bouton précédent</string>
+    <string name="widget_parts_play">Lecture / pause</string>
+    <string name="widget_parts_next">Bouton suivant</string>
+    <string name="widget_parts_bright_down">Réduire la luminosité</string>
+    <string name="widget_parts_bright_up">Augmenter la luminosité</string>
+    <string name="widget_parts_vol_down">Réduire le volume</string>
+    <string name="widget_parts_vol_up">Augmenter le volume</string>
+    <string name="widget_parts_mute">Couper / rétablir le son</string>
+    <string name="widget_parts_forecast">Prévision</string>
+    <string name="widget_parts_align">Alignement</string>
+    <string name="widget_parts_align_follow">Suivre le préréglage</string>
+    <string name="widget_parts_align_left">Gauche</string>
+    <string name="widget_parts_align_center">Centre</string>
+    <string name="widget_parts_align_right">Droite</string>
+    <string name="widget_parts_line_hint">L\'interligne modifie l\'espacement des lignes ou des parties à plusieurs lignes ; il n\'a aucun effet sur une seule ligne.</string>
+    <string name="widget_parts_line">Interligne</string>
+</resources>

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="softkey_bar_engine">하단 소프트키 바 모드</string>
+    <string name="softkey_engine_custom">앱 자체 바(기본값)</string>
+    <string name="softkey_engine_oem">시스템 기본 소프트키 연동</string>
+    <string name="softkey_auto_hide_sys_nav">시스템 내비게이션 바 자동 숨김</string>
+    <string name="softkey_oem_detected">시스템 연동 감지됨: %1$s</string>
+    <string name="softkey_oem_unsupported">이 기기에서는 시스템 기본 소프트키 연동을 지원하지 않아 앱 자체 바로 전환됩니다.</string>
+    <string name="drawer_icon_size">앱 서랍 아이콘 크기</string>
+    <string name="show_shortcut_indicators">단축키 표시</string>
+</resources>

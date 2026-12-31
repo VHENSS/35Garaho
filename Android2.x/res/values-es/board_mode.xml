@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="board_mode">Modo de escritorio</string>
+    <string name="board_regular">Normal</string>
+    <string name="board_infinite">Espacio infinito</string>
+    <string name="board_regular_hint">Desplazamiento horizontal con rebote solo en los bordes izquierdo y derecho.</string>
+    <string name="board_space_hint">Empieza arriba a la izquierda y crece hacia la derecha y abajo. Ajusta las páginas en ambos ejes o desactiva el ajuste para moverte libremente. Se pausan los gestos de acceso rápido y el relleno automático. Mantén pulsado un espacio vacío para abrir ajustes o elegir el área de inicio. Después podrás extenderla en cuatro direcciones y volver con Inicio.</string>
+    <string name="board_set_space_home">Usar vista actual como inicio</string>
+    <string name="board_reset_space_home">Restaurar inicio original</string>
+    <string name="board_reset_space_confirm">¿Volver a la esquina superior izquierda y restaurar los límites iniciales de desplazamiento?</string>
+    <string name="board_space_home_saved">Área de inicio guardada</string>
+    <string name="board_space_home_reset">Inicio original restaurado</string>
+    <string name="board_choose_space_home">Elegir área de inicio</string>
+    <string name="board_space_home_hint">Arrastra la cuadrícula bajo el marco fijo. Confirma para ampliar en las cuatro direcciones.</string>
+    <string name="board_go_space_home">Volver al inicio</string>
+    <string name="board_space_home_invalid">Incluye al menos un mosaico y mueve la selección para que ningún borde corte un mosaico.</string>
+    <string name="board_custom_home">Área de inicio personalizada</string>
+    <string name="board_home_x">Columna inicial (X)</string>
+    <string name="board_home_y">Fila inicial (Y)</string>
+    <string name="board_space_gestures">En el espacio infinito se pausan los atajos al deslizar hacia arriba, abajo o desde el borde derecho. Toca el mosaico del cajón para ver las aplicaciones y mantén pulsado un espacio vacío para abrir los ajustes. El modo normal recupera los gestos anteriores.</string>
+</resources>

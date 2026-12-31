@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- JMA compliance notices and backup category titles. -->
+<resources>
+    <string name="dsh_backup_orientation">Orientación de pantalla</string>
+    <string name="dsh_wx_jma_only_title">Pronósticos para Japón: solo JMA</string>
+    <string name="dsh_wx_jma_only_notice">Este lugar está en Japón. Según la Ley de Servicios Meteorológicos de Japón, los pronósticos para Japón proceden únicamente de la Agencia Meteorológica de Japón (JMA). Otras fuentes de pronóstico están bloqueadas para este lugar. Pulse «Cambiar a JMA» para usar la oficina de pronóstico oficial de la JMA más cercana.</string>
+    <string name="dsh_wx_jma_switch">Cambiar a JMA</string>
+    <string name="dsh_wx_jma_blocked_tile">Japón: solo JMA. Pulse para cambiar.</string>
+    <string name="dsh_wx_tls_failure">No se pudo establecer una conexión segura. No se mostraron datos. Compruebe la red e inténtelo de nuevo.</string>
+    <string name="dsh_wx_obs_temp">Temperatura</string>
+    <string name="dsh_wx_obs_humidity">Humedad</string>
+    <string name="dsh_wx_obs_high">Máxima de hoy (observada)</string>
+    <string name="dsh_wx_obs_low">Mínima de hoy (observada)</string>
+    <string name="dsh_wx_jma_publishing_office">Oficina emisora</string>
+    <string name="dsh_wx_jma_report_datetime">Publicado el</string>
+    <string name="dsh_wx_jma_target_area">Zona de destino</string>
+    <string name="dsh_wx_jma_overview">Resumen (texto original)</string>
+</resources>

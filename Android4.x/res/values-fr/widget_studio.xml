@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="widget_studio_title">Apparence &amp; interaction</string>
+    <string name="widget_studio_hint">Règle la façon dont ce composant se dessine et ce que fait un toucher. Les ajustements s\'appliquent en direct.</string>
+    <string name="widget_studio_open_app">Ouvrir l\'application</string>
+    <string name="widget_studio_appearance">Transformation du contenu</string>
+    <string name="widget_studio_scale">Échelle du contenu</string>
+    <string name="widget_studio_dx">Décalage horizontal</string>
+    <string name="widget_studio_dy">Décalage vertical</string>
+    <string name="widget_studio_padding">Marge interne…</string>
+    <string name="widget_studio_size">Taille de la tuile</string>
+    <string name="widget_studio_edit_content">Modifier le contenu / les boutons</string>
+    <string name="widget_studio_reset">Réinitialiser l\'échelle, le décalage et la cible de toucher</string>
+    <string name="widget_studio_reset_done">Valeurs par défaut du composant restaurées</string>
+    <string name="widget_studio_chooser_title">Action au toucher · %1$s</string>
+    <string name="widget_studio_chooser_hint">Choisis ce que fait un toucher sur ce composant. Automatique recommande une application installée et se rabat sur une entrée système.</string>
+    <string name="widget_studio_open_none">Aucune action</string>
+    <string name="widget_studio_installed_apps">Applications installées</string>
+    <string name="widget_studio_no_apps">Aucune application installée disponible</string>
+    <string name="widget_studio_open_auto">Automatique · %1$s</string>
+    <string name="widget_studio_open_auto_none">Automatique · aucune application correspondante</string>
+    <string name="widget_studio_system_alarm">Alarme système</string>
+    <string name="widget_studio_system_calendar">Calendrier système</string>
+    <string name="widget_studio_system_weather">Recherche météo sur le web</string>
+    <string name="widget_studio_system_settings">Réglages système</string>
+</resources>

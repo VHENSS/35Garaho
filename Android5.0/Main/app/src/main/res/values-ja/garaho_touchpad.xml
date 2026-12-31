@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="touchpad_section_title">フルキーボードとタッチパッド</string>
+    <string name="touchpad_enabled_title">タッチパッド → 十字キー</string>
+    <string name="touchpad_scope_title">タッチパッドの範囲</string>
+    <string name="touchpad_scope_home">ホームのみ</string>
+    <string name="touchpad_scope_home_drawer">ホームとアプリドロワー</string>
+    <string name="touchpad_scope_global">すべての Garaho 画面</string>
+    <string name="touchpad_sensitivity_title">タッチパッドの感度</string>
+    <string name="touchpad_sensitivity_low">低</string>
+    <string name="touchpad_sensitivity_medium">中</string>
+    <string name="touchpad_sensitivity_high">高</string>
+    <string name="touchpad_invert_vertical_title">縦スワイプを反転</string>
+    <string name="touchpad_invert_horizontal_title">横スワイプを反転</string>
+</resources>

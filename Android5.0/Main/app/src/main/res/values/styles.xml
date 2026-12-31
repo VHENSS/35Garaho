@@ -1,0 +1,97 @@
+<resources>
+    <style name="AppTheme" parent="Theme.AppCompat.Light.NoActionBar">
+        <item name="android:windowBackground">#DDDDDD</item>
+        <item name="android:windowNoTitle">true</item>
+        <item name="colorAccent">#5482B8</item>
+        <item name="android:colorAccent">#5482B8</item>
+        <item name="android:windowActionModeOverlay">true</item>
+    </style>
+
+    <!-- Suppress stock system Home-return window zoom/fade on Android 5.0–15.0 (using a real
+         1ms no-op XML rather than @null so Android 7–9 WindowManagerService never falls back
+         to its default activity/wallpaper transition animation). -->
+    <style name="HomeWindowAnimation" parent="@android:style/Animation.Activity">
+        <item name="android:activityOpenEnterAnimation">@anim/anim_none</item>
+        <item name="android:activityOpenExitAnimation">@anim/anim_none</item>
+        <item name="android:activityCloseEnterAnimation">@anim/anim_none</item>
+        <item name="android:activityCloseExitAnimation">@anim/anim_none</item>
+        <item name="android:taskOpenEnterAnimation">@anim/anim_none</item>
+        <item name="android:taskOpenExitAnimation">@anim/anim_none</item>
+        <item name="android:taskCloseEnterAnimation">@anim/anim_none</item>
+        <item name="android:taskCloseExitAnimation">@anim/anim_none</item>
+        <item name="android:taskToFrontEnterAnimation">@anim/anim_none</item>
+        <item name="android:taskToFrontExitAnimation">@anim/anim_none</item>
+        <item name="android:taskToBackEnterAnimation">@anim/anim_none</item>
+        <item name="android:taskToBackExitAnimation">@anim/anim_none</item>
+        <item name="android:wallpaperOpenEnterAnimation">@anim/anim_none</item>
+        <item name="android:wallpaperOpenExitAnimation">@anim/anim_none</item>
+        <item name="android:wallpaperCloseEnterAnimation">@anim/anim_none</item>
+        <item name="android:wallpaperCloseExitAnimation">@anim/anim_none</item>
+        <item name="android:wallpaperIntraOpenEnterAnimation">@anim/anim_none</item>
+        <item name="android:wallpaperIntraOpenExitAnimation">@anim/anim_none</item>
+        <item name="android:wallpaperIntraCloseEnterAnimation">@anim/anim_none</item>
+        <item name="android:wallpaperIntraCloseExitAnimation">@anim/anim_none</item>
+    </style>
+
+    <style name="HomeTheme" parent="AppTheme">
+        <item name="android:windowAnimationStyle">@style/HomeWindowAnimation</item>
+        <!-- KYF42 hardware ENDCALL is intercepted pre-dispatch by KCfpEndKeyManagerService,
+             which finishes the Home task and starts a NEW Home task. Avoid the opaque
+             grey starting window (the blank light-grey flash) while the new instance builds. -->
+        <item name="android:windowDisablePreview">true</item>
+        <item name="android:windowBackground">@android:color/transparent</item>
+        <item name="android:windowDrawsSystemBarBackgrounds">true</item>
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@android:color/transparent</item>
+    </style>
+
+    <!-- Pure Android system-level window transitions (zero @anim/anim_none suppression). -->
+    <style name="HomeThemeNativeAnim" parent="AppTheme">
+        <item name="android:windowDrawsSystemBarBackgrounds">true</item>
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@android:color/transparent</item>
+    </style>
+
+    <!-- Hybrid Open=System Native + Close=Mask: open transitions inherit system defaults,
+         while close/home-return transitions stay suppressed so Mask Close draws cleanly. -->
+    <style name="HomeWindowAnimationNativeOpen" parent="@android:style/Animation.Activity">
+        <item name="android:activityCloseEnterAnimation">@anim/anim_none</item>
+        <item name="android:activityCloseExitAnimation">@anim/anim_none</item>
+        <item name="android:taskCloseEnterAnimation">@anim/anim_none</item>
+        <item name="android:taskCloseExitAnimation">@anim/anim_none</item>
+        <item name="android:taskToFrontEnterAnimation">@anim/anim_none</item>
+        <item name="android:taskToFrontExitAnimation">@anim/anim_none</item>
+        <item name="android:wallpaperOpenEnterAnimation">@anim/anim_none</item>
+        <item name="android:wallpaperOpenExitAnimation">@anim/anim_none</item>
+    </style>
+
+    <!-- A system window animation, applied by WindowManager to the outgoing app only. -->
+    <style name="NativeCenterReturn" parent="@android:style/Animation.Activity">
+        <!-- KYF31 (API22): Kyocera ENDCALL at Home finishes the task and starts a new Home
+             instance. The inherited default activityOpenEnter caused a ~4-frame brightness fade
+             (wallpaper twitch) even after the starting-window preview was disabled. Keep the
+             close/return animation but make the new-Home open a hard cut. -->
+        <item name="android:activityOpenEnterAnimation">@anim/anim_none</item>
+        <item name="android:activityOpenExitAnimation">@anim/anim_none</item>
+        <item name="android:taskOpenEnterAnimation">@anim/anim_none</item>
+        <item name="android:taskOpenExitAnimation">@anim/anim_none</item>
+        <!-- Home uses FLAG_SHOW_WALLPAPER; inherited wallpaperOpen/intra animations caused a
+             ~2-frame brightness flash after Kyocera's ENDCALL relaunch on KYF31. -->
+        <item name="android:wallpaperOpenEnterAnimation">@anim/anim_none</item>
+        <item name="android:wallpaperOpenExitAnimation">@anim/anim_none</item>
+        <item name="android:wallpaperCloseEnterAnimation">@anim/anim_none</item>
+        <item name="android:wallpaperCloseExitAnimation">@anim/anim_none</item>
+        <item name="android:wallpaperIntraOpenEnterAnimation">@anim/anim_none</item>
+        <item name="android:wallpaperIntraOpenExitAnimation">@anim/anim_none</item>
+        <item name="android:wallpaperIntraCloseEnterAnimation">@anim/anim_none</item>
+        <item name="android:wallpaperIntraCloseExitAnimation">@anim/anim_none</item>
+        <item name="android:taskCloseEnterAnimation">@anim/anim_stay_260</item>
+        <item name="android:taskCloseExitAnimation">@anim/native_center_exit</item>
+        <item name="android:taskToBackEnterAnimation">@anim/anim_stay_260</item>
+        <item name="android:taskToBackExitAnimation">@anim/native_center_exit</item>
+        <item name="android:taskToFrontEnterAnimation">@anim/anim_stay_260</item>
+        <item name="android:taskToFrontExitAnimation">@anim/native_center_exit</item>
+        <item name="android:activityCloseEnterAnimation">@anim/anim_stay_260</item>
+        <item name="android:activityCloseExitAnimation">@anim/native_center_exit</item>
+    </style>
+</resources>

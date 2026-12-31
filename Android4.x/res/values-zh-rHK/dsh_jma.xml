@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- JMA compliance notices and backup category titles. -->
+<resources>
+    <string name="dsh_backup_orientation">螢幕方向</string>
+    <string name="dsh_wx_jma_only_title">日本地區預報僅限氣象廳</string>
+    <string name="dsh_wx_jma_only_notice">該地點位於日本。根據日本《氣象業務法》，日本的預報僅可使用日本氣象廳（JMA）發布的資訊。其他預報來源在此地點已被封鎖。按下「切換至氣象廳」即可改用最近的日本氣象廳官方預報區。</string>
+    <string name="dsh_wx_jma_switch">切換至氣象廳</string>
+    <string name="dsh_wx_jma_blocked_tile">日本：僅限氣象廳。點選切換</string>
+    <string name="dsh_wx_tls_failure">無法建立安全連線，未顯示任何資料。請檢查網絡後重試。</string>
+    <string name="dsh_wx_obs_temp">氣溫</string>
+    <string name="dsh_wx_obs_humidity">濕度</string>
+    <string name="dsh_wx_obs_high">今日最高氣溫（實況）</string>
+    <string name="dsh_wx_obs_low">今日最低氣溫（實況）</string>
+    <string name="dsh_wx_jma_publishing_office">發布機關</string>
+    <string name="dsh_wx_jma_report_datetime">發布時間</string>
+    <string name="dsh_wx_jma_target_area">預報區域</string>
+    <string name="dsh_wx_jma_overview">天氣概況（日語原文）</string>
+</resources>

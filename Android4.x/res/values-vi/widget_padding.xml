@@ -1,0 +1,7 @@
+<resources>
+    <string name="widget_padding_title">Lề trong của tiện ích</string>
+    <string name="widget_padding_hint">Lề thu nội dung tiện ích vào bên trong ô của nó. Chỉnh sửa từng tiện ích riêng, hoặc theo một tiện ích khác chỉ với một lần chạm để cả hai dùng chung lề trực tiếp.</string>
+    <string name="widget_padding_independent">Lề độc lập</string>
+    <string name="widget_padding_follow">Theo: %1$s</string>
+    <string name="widget_padding_following">Đang theo %1$s. Lề của tiện ích đó được dùng trực tiếp; chọn Lề độc lập để chỉnh sửa giá trị riêng của tiện ích này.</string>
+</resources>

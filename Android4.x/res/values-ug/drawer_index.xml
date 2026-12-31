@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="drawer_all_colors">بارلىق رەڭلەر</string>
+    <string name="drawer_color_red">قىزىل</string>
+    <string name="drawer_color_orange">ئاپېلسىن</string>
+    <string name="drawer_color_yellow">سېرىق</string>
+    <string name="drawer_color_lime">يېشىل سېرىق</string>
+    <string name="drawer_color_green">يېشىل</string>
+    <string name="drawer_color_mint">يالپۇز</string>
+    <string name="drawer_color_cyan">كۆك يېشىل</string>
+    <string name="drawer_color_sky">ئاسمان كۆكى</string>
+    <string name="drawer_color_blue">كۆك</string>
+    <string name="drawer_color_violet">سۆسۈن</string>
+    <string name="drawer_color_purple">بىنەپشە</string>
+    <string name="drawer_color_rose">ئەتىرگۈل</string>
+    <string name="drawer_color_dark">قېنىق</string>
+    <string name="drawer_color_gray">كۈلرەڭ</string>
+    <string name="drawer_color_white">ئاق</string>
+    <string name="drawer_color_other">باشقا</string>
+</resources>

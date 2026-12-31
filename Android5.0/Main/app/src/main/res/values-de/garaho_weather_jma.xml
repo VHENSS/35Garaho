@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="garaho_wx_jma_attribution">出典：気象庁ホームページ (https://www.jma.go.jp/)</string>
+    <string name="garaho_wx_jma_verbatim">JMA-Vorhersagen werden unverändert im Originaltext wiedergegeben.</string>
+    <string name="garaho_wx_jma_source_title">Japanische Wetterbehörde (JMA)</string>
+    <string name="garaho_wx_jma_about">Für Orte in Japan ist die Japanische Wetterbehörde (JMA) die einzige zulässige Vorhersagequelle. JMA-Vorhersagen werden unverändert von der offiziellen JMA-Website übernommen; aktuelle Bedingungen werden, wenn angezeigt, als getrennte offizielle AMeDAS-Beobachtungen dargestellt. JMA-Vorhersagen gelten nur für Japan.</string>
+    <string name="garaho_wx_jma_forecast_heading">Amtlicher JMA-Vorhersagetext</string>
+    <string name="garaho_wx_jma_overview_heading">Amtliche JMA-Übersicht</string>
+    <string name="garaho_wx_jma_pop_heading">Niederschlagswahrscheinlichkeit (amtlich)</string>
+    <string name="garaho_wx_jma_observation_heading">Beobachtung · 実況 (AMeDAS)</string>
+    <string name="garaho_wx_jma_issued">Herausgeber · Veröffentlichungszeit</string>
+    <string name="garaho_wx_jma_observation_temp">Temperatur</string>
+    <string name="garaho_wx_jma_title">Vorhersagen für Japan nur von der JMA</string>
+    <string name="garaho_wx_jma_blocked">Für Orte in Japan ist die Japanische Wetterbehörde (JMA) der einzige zulässige Vorhersageanbieter. Dieser Anbieter wird für Japan nicht verwendet. Wechseln Sie zu JMA, um fortzufahren.</string>
+    <string name="garaho_wx_jma_switch">Zu JMA wechseln</string>
+    <string name="garaho_wx_jma_change_location">Anderen Ort wählen</string>
+    <string name="garaho_wx_jma_japan_only">JMA-Vorhersagen gelten nur für Japan. Wählen Sie ein JMA-Vorhersagegebiet.</string>
+    <string name="garaho_wx_jma_required">Ort in Japan · JMA-Vorhersage erforderlich</string>
+    <string name="garaho_wx_jma_rate_limited">Wetterabfragen sind pausiert. Erneut versuchen in %1$d s.</string>
+</resources>

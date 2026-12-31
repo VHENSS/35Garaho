@@ -1,0 +1,31 @@
+<resources>
+    <string name="about_tag">Trình khởi chạy dạng ô, màn hình dọc cho điện thoại nắp gập Garaho dùng phím vật lý.</string>
+    <string name="about_intro">Trình khởi chạy Android dạng ô dành cho điện thoại nắp gập Garaho của Nhật Bản và các điện thoại phím vật lý không màn hình cảm ứng. Hỗ trợ cuộn dọc liên tục, lưới mặc định 3×4, ba lớp trong suốt của ô, thanh phím mềm động, Trung tâm điều khiển và Điều khiển nhạc tích hợp, cùng bản sao lưu .vhlbackup chi tiết biết chọn từng mục.</string>
+    <string name="about_free">Sử dụng miễn phí. Không quảng cáo, không theo dõi, không phân tích chạy nền và không đồng bộ đám mây.</string>
+    <string name="about_permission">Quyền riêng tư &amp; quyền truy cập</string>
+    <string name="about_calendar">Quyền truy cập lịch hiển thị sự kiện trên thiết bị. Ô Báo thức đọc báo thức hệ thống kế tiếp và mở ứng dụng đồng hồ.</string>
+    <string name="about_location">Vị trí một lần (tùy chọn) đặt điểm thời tiết. Open-Meteo nhận nội dung tìm kiếm thành phố. Khi làm mới dự báo, vùng hoặc tọa độ đã chọn được gửi tới nhà cung cấp bạn chọn.</string>
+    <string name="about_private">URL tùy chỉnh, tiêu đề HTTP và khóa API được lưu cục bộ. Bản sao lưu JSON bố cục không chứa các mục này; tệp .vhlbackup chi tiết chỉ gồm chúng khi mục BYOK nhạy cảm được chọn. Thông tin xác thực chỉ được gửi tới dịch vụ thời tiết bạn chọn. Hãy dùng các điểm cuối HTTPS tin cậy.</string>
+    <string name="about_music">Quyền truy cập thông báo (tùy chọn) cho phép ô Nhạc tìm phiên media đang hoạt động, hiển thị ảnh bìa album và điều khiển phát nhạc. Nội dung thông báo không được lưu.</string>
+    <string name="about_controls">Quyền thay đổi cài đặt hệ thống cho phép các nút độ sáng điều chỉnh độ sáng màn hình. Điều khiển âm thanh đổi hoặc tắt tiếng âm lượng media.</string>
+    <string name="about_files">Trình chọn của hệ thống chỉ mở những tệp phông chữ, hình nền, biểu tượng và bố cục bạn chọn. Tên và biểu tượng ứng dụng đã cài được đọc cục bộ.</string>
+    <string name="about_weather">Dữ liệu thời tiết</string>
+    <string name="about_attribution">Dữ liệu Open-Meteo được cung cấp theo CC BY 4.0; API miễn phí dành cho mục đích phi thương mại — hãy xem điều khoản trước khi dùng thương mại. Đối với các địa điểm ở Nhật Bản, Cơ quan Khí tượng Nhật Bản (JMA) là nguồn dự báo duy nhất được phép. Dự báo JMA được truyền nguyên văn từ trang web chính thức, không chỉnh sửa; điều kiện hiện tại, khi được hiển thị, là quan trắc AMeDAS chính thức được tách riêng khỏi dự báo. Dự báo JMA chỉ áp dụng cho Nhật Bản. 出典：気象庁ホームページ (https://www.jma.go.jp/)</string>
+    <string name="about_terms">Điều khoản sử dụng dữ liệu JMA</string>
+    <string name="about_repo">Dự án trên GitHub</string>
+    <string name="about_unpublished">35Garaho là một dự án độc lập. Điều kiện cấp phép và phân phối được nêu trong tệp LICENSE đi kèm và kho dự án.</string>
+    <string name="about_project">Dự án &amp; giấy phép</string>
+    <string name="about_license">Giấy phép &amp; điều kiện phân phối</string>
+    <string name="about_status">35Garaho là phần mềm miễn phí, không quảng cáo, không theo dõi. Điều kiện cấp phép và phân phối được nêu trong tệp LICENSE đi kèm và kho dự án.</string>
+    <string name="about_font">VHENSSans là phông chữ gốc của tác giả. Bản quyền phông chữ được giữ riêng, tách biệt với mã nguồn; việc phân phối lại phông chữ cần sự cho phép riêng.</string>
+    <string name="about_icons">Hỗ trợ các định dạng gói biểu tượng của bên thứ ba. Biểu tượng thuộc về những người sáng tạo tương ứng.</string>
+    <string name="about_third">Giấy phép của bên thứ ba</string>
+    <string name="about_dependencies">Các phụ thuộc thời gian chạy và phiên bản tương ứng. Giấy phép Apache bên dưới áp dụng cho các thành phần được liệt kê.</string>
+    <string name="about_independent">35Garaho là một dự án độc lập. Dự án không có quan hệ liên kết, tài trợ hay bảo chứng với bất kỳ công ty nào.</string>
+    <string name="about_weather_disclaimer">Dữ liệu thời tiết đến từ nguồn công khai của bên thứ ba hoặc nguồn do người dùng cấu hình. Độ chính xác, tính đầy đủ và khả năng cung cấp không được bảo đảm; không nên chỉ dựa vào dữ liệu này cho cảnh báo thời tiết nguy hiểm hoặc quyết định an toàn.</string>
+    <string name="about_licence_apache_title">Giấy phép Apache 2.0</string>
+    <string name="about_licence_unicode_title">Giấy phép Unicode v3</string>
+    <string name="about_licence_unihan_title">Unicode Unihan 18.0 · Giấy phép Unicode v3</string>
+    <string name="about_licence_notice_title">Thông báo đọc Unicode</string>
+    <string name="about_licence_summary_title">Tóm tắt giấy phép</string>
+</resources>

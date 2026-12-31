@@ -1,0 +1,5 @@
+<resources>
+    <string name="z_widget_edit">Widget bearbeiten</string>
+    <string name="z_widget_delete">Widget löschen</string>
+    <string name="z_pinned">Zum Desktop hinzugefügt</string>
+</resources>

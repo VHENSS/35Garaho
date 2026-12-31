@@ -1,0 +1,91 @@
+<resources>
+    <string name="wx_title">Цаг агаар</string>
+    <string name="wx_source">Үйлчилгээ үзүүлэгч</string>
+    <string name="wx_location">Байршил</string>
+    <string name="wx_choose">Хот сонгох</string>
+    <string name="wx_choose_area">Урьдчилсан мэдээний бүс сонгох</string>
+    <string name="wx_tap">Тохируулахын тулд удаан дарна уу</string>
+    <string name="wx_location_hint">Хот эсвэл өргөрөг, уртраг</string>
+    <string name="wx_find">Хайх</string>
+    <string name="wx_gps">Одоогийн байршлыг нэг удаа ашиглах</string>
+    <string name="wx_here">Одоогийн байршил</string>
+    <string name="wx_gps_fail">Байршил олдсонгүй. Зөвшөөрөл, байршлын үйлчилгээг шалгах эсвэл хот сонгоно уу.</string>
+    <string name="wx_info">Хотын хайлт нь Open-Meteo-г ашиглана. Шинэчлэх үед зөвхөн таны сонгосон үйлчилгээ үзүүлэгч хадгалсан координатыг хүлээн авна.</string>
+    <string name="wx_refresh">Шинэчлэх давтамж</string>
+    <string name="wx_preview">Туршиж урьдчилан харах</string>
+    <string name="wx_save">Хадгалах</string>
+    <string name="wx_clear">Локал цаг агаарын өгөгдлийг устгах</string>
+    <string name="wx_clear_confirm">Хадгалсан байршил, байрлалын урьдчилан тохируулга, түлхүүр, кэшийг устгах уу?</string>
+    <string name="wx_now">Шинэчилж байна…</string>
+    <string name="wx_retry">Дахин оролдохыг хүсвэл дарна уу</string>
+    <string name="wx_cached">Сүүлийн шинэчлэлт</string>
+    <string name="wx_missing">Үр дүн байхгүй. Өөр хотоор оролдоно уу.</string>
+    <string name="wx_fail">Шинэчилж чадсангүй. Холболт болон эх сурвалжийг шалгана уу.</string>
+    <string name="wx_bad">Байршил, эх сурвалжийн тохиргоо, хариултын талбаруудыг шалгана уу.</string>
+    <string name="wx_host">QWeather API хост</string>
+    <string name="wx_key">API түлхүүр</string>
+    <string name="wx_secret">Түлхүүрүүд энэ төхөөрөмж дээр хадгалагдах бөгөөд хүсэлтийн үед зөвхөн тохируулсан үйлчилгээ үзүүлэгч рүү илгээгдэнэ. Нарийвчилсан нөөцлөлтөд зөвхөн мэдрэмтгий BYOK зүйлийг сонгосон үед л орно.</string>
+    <string name="wx_url">GET URL · HTTPS</string>
+    <string name="wx_headers">Толгой мөр · мөр бүрт нэг “name: value”</string>
+    <string name="wx_mapping">JSONPath · температур заавал шаардлагатай. $.now.temp эсвэл $[0].value ашиглана уу. Байхгүй талбарыг хоосон орхино уу.</string>
+    <string name="wx_detail">Урьдчилсан мэдээ</string>
+    <string name="wx_humid">Чийгшил</string>
+    <string name="wx_feels">Мэдрэгдэх температур</string>
+    <string name="wx_forecast_only">Зөвхөн урьдчилсан мэдээ</string>
+    <string name="wx_unavailable">Боломжгүй</string>
+    <string name="wx_open">Open-Meteo · CC BY 4.0</string>
+    <string name="wx_jma">出典：気象庁ホームページ (https://www.jma.go.jp/)</string>
+    <string name="wx_area">Урьдчилсан мэдээний бүс</string>
+    <string name="wx_gps_note">Байршлыг нэг удаа тодорхойлоод, хамгийн ойрын газрын нэрийг олно. Нэр байхгүй бол координатыг хадгална.</string>
+    <string name="wx_resolving">Байршлыг тодорхойлж байна…</string>
+    <string name="wx_located">Байршил тогтоогдлоо: %1$s</string>
+    <string name="wx_reverse_fallback">Газрын нэр олдсонгүй. Одоогийн координатыг ашиглаж байна.</string>
+    <string name="wx_jma_auto">Таны байршлыг ашиглан хамгийн ойрын JMA урьдчилсан мэдээний бүсийг автоматаар сонгоно.</string>
+    <string name="wx_jma_far">JMA-ын урьдчилсан мэдээ зөвхөн Японыг хамарна. JMA-ын урьдчилсан мэдээний бүсийг сонгоно уу.</string>
+    <string-array name="wx_sources">
+        <item>Open-Meteo</item>
+        <item>JMA · Япон</item>
+        <item>QWeather</item>
+        <item>OpenWeatherMap</item>
+        <item>Seniverse</item>
+        <item>Өөрийн JSON</item>
+    </string-array>
+    <string-array name="wx_skies">
+        <item>Нартай</item>
+        <item>Цэлмэг</item>
+        <item>Багавтар үүлтэй</item>
+        <item>Багавтар үүлтэй</item>
+        <item>Бүрхэг</item>
+        <item>Бага зэргийн бороо</item>
+        <item>Бороо</item>
+        <item>Аянга цахилгаантай бороо</item>
+        <item>Бага зэргийн цас</item>
+        <item>Цас</item>
+        <item>Бороо цастай холимог</item>
+        <item>Манан эсвэл утаа</item>
+        <item>Салхитай</item>
+        <item>Тодорхойгүй</item>
+    </string-array>
+    <string-array name="wx_intervals">
+        <item>30 минут</item>
+        <item>1 цаг</item>
+        <item>2 цаг</item>
+        <item>4 цаг</item>
+        <item>6 цаг</item>
+    </string-array>
+    <string-array name="wx_fields">
+        <item>Температур · °C</item>
+        <item>Тайлбар эсвэл WMO код</item>
+        <item>Дээд температур</item>
+        <item>Доод температур</item>
+        <item>Чийгшил</item>
+    </string-array>
+    <string name="wx_no_app">Цаг агаарын апп олдсонгүй</string>
+    <string name="wx_location_source_title">Байршил ба цаг агаарын эх сурвалж</string>
+    <string name="wx_unconfigured_prompt">Байршил тохируулаагүй — Дарж тохируулна уу</string>
+    <string name="wx_configure_now">Байршил ба эх сурвалж тохируулах</string>
+    <string name="wx_refresh_now">Одоо шинэчлэх</string>
+    <string name="wx_layout_appearance">Байрлал ба харагдац</string>
+    <string name="wx_jma_obs">Ажиглалт · AMeDAS (Японы цаг уурын агентлаг)</string>
+    <string name="wx_jma_verbatim">Урьдчилсан мэдээ · JMA-ын албан ёсны вэбсайтаас өөрчлөлтгүйгээр</string>
+</resources>

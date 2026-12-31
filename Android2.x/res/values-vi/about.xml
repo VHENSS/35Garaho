@@ -1,0 +1,26 @@
+<resources>
+    <string name="about_tag">100% physical-keypad portrait tile launcher for Garaho flip phones.</string>
+    <string name="about_intro">A pure-tile, 100% physical-keypad Android launcher designed for Japanese Garaho flip phones and non-touchscreen keypad phones. Vertical continuous scrolling, 3x4 default grid, 3-layer tile transparency, dynamic softkey bar, built-in Control Center, Music Control, and fine-grained .vhlbackup with tablet migration.</string>
+    <string name="about_free">Dùng miễn phí. Không quảng cáo, không theo dõi, không phân tích nền hay đồng bộ đám mây.</string>
+    <string name="about_permission">Quyền riêng tư &amp; quyền truy cập</string>
+    <string name="about_calendar">Quyền truy cập lịch hiển thị sự kiện từ thiết bị của bạn. Ô báo thức đọc báo thức hệ thống kế tiếp và mở ứng dụng đồng hồ.</string>
+    <string name="about_location">Vị trí một lần (tùy chọn) đặt điểm thời tiết. Open-Meteo nhận nội dung tìm kiếm thành phố. Yêu cầu dự báo gửi vùng hoặc tọa độ đã chọn tới nhà cung cấp của bạn.</string>
+    <string name="about_private">URL tùy chỉnh, tiêu đề HTTP và khóa API được lưu cục bộ. Bản sao lưu JSON bố cục không chứa chúng; tệp .vhlbackup chi tiết chỉ bao gồm chúng khi mục BYOK nhạy cảm được chọn. Yêu cầu chỉ gửi thông tin xác thực đến dịch vụ thời tiết bạn chọn. Hãy dùng các điểm cuối HTTPS đáng tin cậy.</string>
+    <string name="about_music">Quyền truy cập thông báo (tùy chọn) cho phép ô nhạc tìm các phiên media đang hoạt động, hiển thị ảnh bìa album và điều khiển phát nhạc. Nội dung thông báo không được lưu.</string>
+    <string name="about_controls">Quyền thay đổi cài đặt hệ thống cho phép các nút độ sáng điều chỉnh màn hình. Điều khiển âm thanh thay đổi hoặc tắt tiếng âm lượng media.</string>
+    <string name="about_files">Trình chọn hệ thống chỉ mở những tệp phông chữ, hình nền, biểu tượng và bố cục bạn chọn. Tên và biểu tượng ứng dụng đã cài được đọc cục bộ.</string>
+    <string name="about_weather">Dữ liệu thời tiết</string>
+    <string name="about_attribution">Dữ liệu Open-Meteo được cung cấp theo CC BY 4.0; API miễn phí dành cho mục đích phi thương mại — hãy xem điều khoản trước khi dùng thương mại. Đối với các địa điểm ở Nhật Bản, Cơ quan Khí tượng Nhật Bản (JMA) là nguồn dự báo duy nhất được phép. Dự báo JMA được truyền nguyên văn từ trang web chính thức, không chỉnh sửa; điều kiện hiện tại, khi được hiển thị, là quan trắc AMeDAS chính thức được tách riêng khỏi dự báo. Dự báo JMA chỉ áp dụng cho Nhật Bản. Các giá trị không được nội suy, lấy trung bình hay trộn với nguồn khác; giá trị thiếu được giữ là “—”. 出典：気象庁ホームページ (https://www.jma.go.jp/)</string>
+    <string name="about_terms">Điều khoản sử dụng dữ liệu JMA</string>
+    <string name="about_repo">Dự án trên GitHub</string>
+    <string name="about_unpublished">35Garaho là một dự án độc lập. Điều kiện cấp phép và phân phối được nêu trong tệp LICENSE đi kèm và kho dự án.</string>
+    <string name="about_project">Dự án &amp; giấy phép</string>
+    <string name="about_license">Giấy phép &amp; điều kiện phân phối</string>
+    <string name="about_status">35Garaho là phần mềm miễn phí, không quảng cáo, không theo dõi. Điều kiện cấp phép và phân phối được nêu trong tệp LICENSE đi kèm và kho dự án.</string>
+    <string name="about_font">VHENSSans là phông chữ gốc của tác giả. Bản quyền phông chữ được giữ riêng, tách biệt với mã nguồn; việc phân phối lại phông chữ cần sự cho phép riêng.</string>
+    <string name="about_icons">Hỗ trợ các định dạng gói biểu tượng của bên thứ ba. Biểu tượng thuộc về những người sáng tạo tương ứng.</string>
+    <string name="about_third">Giấy phép của bên thứ ba</string>
+    <string name="about_dependencies">Các phụ thuộc thời gian chạy và phiên bản của chúng. Giấy phép Apache bên dưới áp dụng cho các thành phần được liệt kê.</string>
+    <string name="about_independent">35Garaho là một dự án độc lập. Dự án không có quan hệ liên kết, tài trợ hay bảo chứng với bất kỳ công ty nào.</string>
+    <string name="about_weather_disclaimer">Dữ liệu thời tiết đến từ nguồn công khai của bên thứ ba hoặc nguồn do người dùng cấu hình. Không đảm bảo tính chính xác, đầy đủ hay khả dụng; đừng dùng nó làm căn cứ duy nhất cho cảnh báo thời tiết nguy hiểm hoặc quyết định an toàn.</string>
+</resources>

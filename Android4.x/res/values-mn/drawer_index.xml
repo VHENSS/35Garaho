@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="drawer_all_colors">Бүх өнгө</string>
+    <string name="drawer_color_red">Улаан</string>
+    <string name="drawer_color_orange">Улбар шар</string>
+    <string name="drawer_color_yellow">Шар</string>
+    <string name="drawer_color_lime">Шар ногоон</string>
+    <string name="drawer_color_green">Ногоон</string>
+    <string name="drawer_color_mint">Цайвар ногоон</string>
+    <string name="drawer_color_cyan">Цайвар цэнхэр</string>
+    <string name="drawer_color_sky">Тэнгэрийн цэнхэр</string>
+    <string name="drawer_color_blue">Цэнхэр</string>
+    <string name="drawer_color_violet">Ягаан</string>
+    <string name="drawer_color_purple">Хүрэн ягаан</string>
+    <string name="drawer_color_rose">Сарнайн ягаан</string>
+    <string name="drawer_color_dark">Бараан</string>
+    <string name="drawer_color_gray">Саарал</string>
+    <string name="drawer_color_white">Цагаан</string>
+    <string name="drawer_color_other">Бусад</string>
+</resources>

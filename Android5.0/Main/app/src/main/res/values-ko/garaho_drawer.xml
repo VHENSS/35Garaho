@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="drawer_anim_section">앱 서랍 애니메이션</string>
+    <string name="drawer_hide_hint">앱 서랍 상단 힌트 표시</string>
+    <string name="drawer_open_anim">열기 애니메이션</string>
+    <string name="drawer_open_anim_hint">열 때 앱 서랍을 페이드와 슬라이드로 표시합니다.</string>
+    <string name="drawer_close_anim">닫기 애니메이션</string>
+    <string name="drawer_close_anim_hint">홈으로 돌아가기 전에 앱 서랍을 페이드아웃합니다.</string>
+    <string name="drawer_anim_all_off">모든 움직임 꺼짐</string>
+</resources>

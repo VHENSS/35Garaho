@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Localized 8-step Setup Wizard strings (14 locales, shared key set). -->
+<resources>
+    <string name="wizard_title_welcome">1/8 35Garaho에 오신 것을 환영합니다</string>
+    <string name="wizard_title_keys">2/8 OEM 키 프로필 및 소프트키</string>
+    <string name="wizard_title_grid">3/8 그리드 프리셋(기본 3×4)</string>
+    <string name="wizard_title_tiles">4/8 타일 투명도 스타일</string>
+    <string name="wizard_title_launcher">5/8 기본 홈 런처</string>
+    <string name="wizard_title_permissions">6/8 선택적 권한</string>
+    <string name="wizard_title_guide">7/8 기본 키패드 안내</string>
+    <string name="wizard_title_complete">8/8 설정 완료!</string>
+    <string name="wizard_desc_welcome">Garaho 폴더블폰을 위한 100% 물리 키패드 세로형 타일 런처입니다. 광고 없음, 오프라인 우선.</string>
+    <string name="wizard_desc_keys">감지된 프로필: %1$s. 기기 키맵을 선택하거나 물리 키를 테스트하세요.</string>
+    <string name="wizard_desc_grid">3×4는 키패드 1-9/*/0/#에 1:1로 대응하여 즉시 실행할 수 있습니다.</string>
+    <string name="wizard_desc_tiles">독립된 배경 레이어로 테두리와 그림자 없이 0% 완전 투명 타일을 지원합니다.</string>
+    <string name="wizard_desc_launcher">35Garaho를 기본 홈으로 설정하면 홈 키로 깔끔하게 돌아옵니다.</string>
+    <string name="wizard_desc_permissions">모든 권한은 선택 사항이며, 거부해도 기능이 자연스럽게 축소됩니다.</string>
+    <string name="wizard_desc_guide">홈 기본: OK=앱 서랍, 길게 OK=설정, 아래=타일 선택, 숫자=전화 걸기. 선택 상태: OK=열기, 길게 OK=메뉴.</string>
+    <string name="wizard_desc_complete">35Garaho를 시작하거나 태블릿 .vhlbackup 아카이브를 가져와 자동 마이그레이션하세요!</string>
+    <string name="wizard_profile_kyocera">KYOCERA(GRATINA / KYF42 - 4 소프트키)</string>
+    <string name="wizard_profile_sharp">SHARP(AQUOS Keitai - 2 소프트키)</string>
+    <string name="wizard_profile_fujitsu">FUJITSU / FCNT(2 소프트키 + F1–F3)</string>
+    <string name="wizard_profile_generic">범용 Android 키패드</string>
+    <string name="wizard_choice_continue">계속</string>
+    <string name="wizard_choice_key_tester">키 테스터 열기</string>
+    <string name="wizard_grid_classic">3×4 클래식 Garaho(권장)</string>
+    <string name="wizard_grid_large">3×3 큰 타일</string>
+    <string name="wizard_grid_compact">4×5 컴팩트</string>
+    <string name="wizard_tile_solid">꽉 찬 타일(100%)</string>
+    <string name="wizard_tile_translucent">반투명 카드(55%)</string>
+    <string name="wizard_tile_transparent">완전 투명 0%(테두리 없음)</string>
+    <string name="wizard_choice_open_settings">시스템 설정 열기</string>
+    <string name="wizard_choice_next_step">다음 단계</string>
+    <string name="wizard_choice_permissions">권한 및 진단 확인</string>
+    <string name="wizard_choice_got_it">확인 → 완료</string>
+    <string name="wizard_choice_finish">완료 후 35Garaho 시작</string>
+    <string name="wizard_choice_import">.vhlbackup 가져오기(자동 마이그레이션)</string>
+    <string name="wizard_soft_skip">건너뛰기</string>
+    <string name="wizard_soft_select">선택</string>
+    <string name="wizard_soft_next">다음</string>
+    <string name="wizard_soft_done">완료</string>
+</resources>

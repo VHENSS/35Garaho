@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="detail_month_fmt">‹ %1$s ›   (* / #)</string>
+    <string name="detail_today">Өнөөдөр</string>
+    <string name="detail_tomorrow">Маргааш</string>
+    <string name="detail_yesterday">Өчигдөр</string>
+    <string name="detail_in_days">%1$d хоногийн дараа</string>
+    <string name="detail_days_ago">%1$d хоногийн өмнө</string>
+    <string name="detail_agenda">Хуваарь</string>
+    <string name="detail_view_agenda">Өдрийн хуваарийг харах</string>
+    <string name="detail_refresh">Хуваарийг шинэчлэх</string>
+    <string name="detail_no_events">Энэ өдөр үйл явдалгүй</string>
+    <string name="detail_empty_hint">0 Өнөөдөр · Зүүн товч: Календарь</string>
+    <string name="detail_all_day">Бүтэн өдөр</string>
+    <string name="detail_prev_month">* Өмнөх сар</string>
+    <string name="detail_next_month"># Дараагийн сар</string>
+    <string name="detail_system_calendar">Системийн календарь</string>
+    <string name="detail_back">Буцах</string>
+</resources>

@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="detail_month_fmt">‹ %1$s ›   (* / #)</string>
+    <string name="detail_today">بۈگۈن</string>
+    <string name="detail_tomorrow">ئەتە</string>
+    <string name="detail_yesterday">تۈنۈگۈن</string>
+    <string name="detail_in_days">%1$d كۈندىن كېيىن</string>
+    <string name="detail_days_ago">%1$d كۈن ئىلگىرى</string>
+    <string name="detail_agenda">كۈنتەرتىپ</string>
+    <string name="detail_view_agenda">كۈنلۈك كۈنتەرتىپنى كۆرۈش</string>
+    <string name="detail_refresh">كۈنتەرتىپنى يېڭىلاش</string>
+    <string name="detail_no_events">بۇ كۈندە ۋەقە يوق</string>
+    <string name="detail_empty_hint">0 بۈگۈنغا · سول يۇمشاق كۇنۇپكا: كۈنتەرتىپ</string>
+    <string name="detail_all_day">پۈتۈن كۈن</string>
+    <string name="detail_prev_month">* ئالدىنقى ئاي</string>
+    <string name="detail_next_month"># كېيىنكى ئاي</string>
+    <string name="detail_system_calendar">سىستېما كۈنتەرتىپى</string>
+    <string name="detail_back">قايتىش</string>
+</resources>

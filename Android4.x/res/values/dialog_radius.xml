@@ -1,0 +1,11 @@
+<resources>
+    <string name="dialog_radius_heading">Dialog corner radius</string>
+    <string name="dialog_radius_hint">Sets the outer corners of settings dialogs. Independent uses the slider below; Follow tile uses the active theme\'s tile corner; Follow icon uses the custom icon corner value as dp. Inner cards keep their small corners, and dialogs cap very large values at 96 dp.</string>
+    <string name="dialog_radius_mode_independent">Independent</string>
+    <string name="dialog_radius_mode_tile">Follow tile corner</string>
+    <string name="dialog_radius_mode_icon">Follow icon corner</string>
+    <string name="dialog_radius_slider">Corner radius</string>
+    <string name="dialog_radius_following">Current dialog corner: %1$d dp</string>
+    <string name="dialog_corners_disable">Disable window rounded corners</string>
+    <string name="dialog_corners_disable_hint">Use sharp square corners for dialogs and settings panels</string>
+</resources>

@@ -1,0 +1,7 @@
+<resources>
+    <string name="widget_padding_title">Márgenes internos del widget</string>
+    <string name="widget_padding_hint">Los márgenes insertan el contenido del widget dentro de su mosaico. Edita cada widget por separado, o sigue a otro widget con un toque para que ambos compartan los mismos márgenes en vivo.</string>
+    <string name="widget_padding_independent">Márgenes independientes</string>
+    <string name="widget_padding_follow">Seguir: %1$s</string>
+    <string name="widget_padding_following">Siguiendo %1$s. Sus márgenes se usan en vivo; elige Márgenes independientes para editar los valores propios de este widget.</string>
+</resources>

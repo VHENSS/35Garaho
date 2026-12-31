@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="dsh_v_modern">Moderno</string>
+    <string name="dsh_text_color">Color del texto de inicio</string>
+    <string name="dsh_text_theme_default">Predeterminado del tema</string>
+    <string name="dsh_text_custom">RGB personalizado</string>
+    <string name="dsh_red">Rojo</string>
+    <string name="dsh_green">Verde</string>
+    <string name="dsh_blue">Azul</string>
+    <string name="dsh_text_presets">Preajustes</string>
+    <string name="dsh_drawer_text">Color del texto del cajón</string>
+    <string name="dsh_follow_home">Seguir inicio</string>
+    <string name="dsh_independent">Independiente</string>
+    <string name="dsh_modern_hint">Baldosas transparentes sobre el fondo con un anillo de foco limpio.</string>
+    <string name="dsh_panel_motion">Movimiento de paneles</string>
+    <string name="dsh_panel_open_style">Estilo de apertura</string>
+    <string name="dsh_panel_close_style">Estilo de cierre</string>
+    <string name="dsh_panel_instant">Instantáneo</string>
+    <string name="dsh_panel_slide">Deslizar desde abajo</string>
+    <string name="dsh_panel_fade">Fundido</string>
+    <string name="dsh_panel_duration">Duración</string>
+    <string name="dsh_panel_motion_hint">Solo para paneles principales; las subpáginas y selectores de Ajustes son instantáneos.</string>
+    <string name="dsh_text_hint">Automático conserva el color del tema. Personalizado usa los valores RGB de abajo.</string>
+</resources>

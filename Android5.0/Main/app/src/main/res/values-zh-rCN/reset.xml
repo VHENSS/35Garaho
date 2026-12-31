@@ -1,0 +1,12 @@
+<resources>
+    <string name="reset_default">恢复默认</string>
+    <string name="reset_all">全部桌面设置</string>
+    <string name="reset_shadow">阴影与光泽</string>
+    <string name="reset_grid">仅网格与间距</string>
+    <string name="reset_question">确认将此项恢复为默认值？其他设置保持不变。</string>
+    <string name="neo_shadow">阴影强度</string>
+    <string name="neo_gloss">光泽强度</string>
+    <string name="neo_custom">自定义</string>
+    <string name="reset_theme">恢复主题默认值</string>
+    <string name="reset_lights">恢复默认阴影与光泽</string>
+</resources>

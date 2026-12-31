@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="board_mode">Mode de l’écran d’accueil</string>
+    <string name="board_infinite">Espace infini</string>
+    <string name="board_set_space_home">Définir cette vue comme accueil</string>
+    <string name="board_space_home_saved">Zone d’accueil enregistrée</string>
+    <string name="board_choose_space_home">Choisir la zone d’accueil</string>
+    <string name="board_space_home_hint">Faites glisser la grille sous le cadre fixe. Confirmez pour étendre l’écran d’accueil dans les quatre directions.</string>
+    <string name="board_go_space_home">Revenir à l’accueil</string>
+    <string name="board_space_home_invalid">Incluez au moins une tuile et déplacez la sélection pour qu’aucun bord ne coupe de tuile.</string>
+    <string name="board_custom_home">Zone d’accueil personnalisée</string>
+    <string name="board_home_x">Colonne de départ (X)</string>
+    <string name="board_home_y">Ligne de départ (Y)</string>
+</resources>

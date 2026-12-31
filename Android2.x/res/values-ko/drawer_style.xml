@@ -1,0 +1,5 @@
+<resources>
+    <string name="z_rise_bottom">아래에서 올라오기</string>
+    <string name="z_zoom_tile">서랍 버튼에서 확대</string>
+    <string name="z_drawer_labels">서랍에 앱 이름 표시</string>
+</resources>

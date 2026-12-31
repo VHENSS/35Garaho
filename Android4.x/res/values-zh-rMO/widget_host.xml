@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="widget_host_add">新增第三方小工具</string>
+    <string name="widget_host_experimental">第三方小工具可像一般磁貼一樣移動、調整大小和移除，小工具內部按鈕可操作。部分小工具可能無法正常顯示。</string>
+    <string name="widget_host_failed">無法新增小工具</string>
+    <string name="widget_host_tile">應用小工具 · %1$s</string>
+</resources>

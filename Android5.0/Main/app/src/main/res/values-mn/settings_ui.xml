@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="settings_section_reset">Сэргээх</string>
+    <string name="settings_theme_shape">Хэлбэр ба булан</string>
+    <string name="settings_theme_surface">Гадаргуу</string>
+    <string name="settings_theme_lighting">Товойлт ба гэрэл</string>
+    <string name="settings_theme_frost">Хяруу ба бүдгэрэлт</string>
+</resources>

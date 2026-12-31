@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="softkey_bar_engine">Softkey-Leistenmodus</string>
+    <string name="softkey_engine_custom">Eigene App-Leiste (Standard)</string>
+    <string name="softkey_engine_oem">System-Softkey-Integration</string>
+    <string name="softkey_auto_hide_sys_nav">System-Navigationsleiste aus</string>
+    <string name="softkey_oem_detected">System-Unterstützung erkannt: %1$s</string>
+    <string name="softkey_oem_unsupported">System-Softkey-Integration wird auf diesem Gerät nicht unterstützt; eigene App-Leiste aktiv.</string>
+    <string name="drawer_icon_size">Symbolgröße der App-Liste</string>
+    <string name="show_shortcut_indicators">Tastenkürzel-Anzeige</string>
+</resources>

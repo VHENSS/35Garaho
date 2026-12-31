@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="v_dark_mode">Chế độ tối</string>
+    <string name="v_dark_hint">Theo hệ thống hoặc buộc sáng/tối cho mọi chủ đề, nền, hộp thoại và tiện ích. Chế độ tối dùng bảng màu bề mặt tối riêng; các lựa chọn màu ở chế độ sáng được giữ nguyên.</string>
+    <string name="v_dark_follow">Theo hệ thống</string>
+    <string name="v_dark_light">Sáng</string>
+    <string name="v_dark_dark">Tối</string>
+    <string name="v_wall_dim">Làm tối hình nền</string>
+    <string name="v_wall_dim_hint" formatted="false">Thêm lớp phủ đen chỉ lên ảnh nền tùy chỉnh (không áp dụng cho màu đặc, nền mặc định hay hình nền hệ thống). 0% giữ nguyên ảnh.</string>
+    <string name="v_dark_neo_note">Chế độ tối dùng bảng màu nổi tối; lựa chọn nền nổi của chế độ sáng được giữ lại để dùng khi bạn chuyển về.</string>
+</resources>

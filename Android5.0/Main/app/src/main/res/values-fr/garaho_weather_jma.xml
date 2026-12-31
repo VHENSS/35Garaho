@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="garaho_wx_jma_attribution">出典：気象庁ホームページ (https://www.jma.go.jp/)</string>
+    <string name="garaho_wx_jma_verbatim">Les prévisions de la JMA sont reproduites telles quelles, sans modification.</string>
+    <string name="garaho_wx_jma_source_title">Agence météorologique du Japon (JMA)</string>
+    <string name="garaho_wx_jma_about">Pour les lieux au Japon, l’Agence météorologique du Japon (JMA) est la seule source de prévision autorisée. Les prévisions de la JMA proviennent telles quelles du site officiel, sans modification ; les conditions actuelles, lorsqu’elles sont affichées, sont des observations officielles AMeDAS séparées de la prévision. Les prévisions de la JMA ne couvrent que le Japon.</string>
+    <string name="garaho_wx_jma_forecast_heading">Texte officiel de prévision de la JMA</string>
+    <string name="garaho_wx_jma_overview_heading">Vue d’ensemble officielle de la JMA</string>
+    <string name="garaho_wx_jma_pop_heading">Probabilité de précipitations (officielle)</string>
+    <string name="garaho_wx_jma_observation_heading">Observation · 実況 (AMeDAS)</string>
+    <string name="garaho_wx_jma_issued">Organisme émetteur · heure du rapport</string>
+    <string name="garaho_wx_jma_observation_temp">Température</string>
+    <string name="garaho_wx_jma_title">Les prévisions pour le Japon utilisent uniquement la JMA</string>
+    <string name="garaho_wx_jma_blocked">Pour les lieux au Japon, l’Agence météorologique du Japon (JMA) est le seul fournisseur de prévision autorisé. Ce fournisseur n’est pas utilisé pour le Japon. Passez à la JMA pour continuer.</string>
+    <string name="garaho_wx_jma_switch">Passer à la JMA</string>
+    <string name="garaho_wx_jma_change_location">Choisir un autre lieu</string>
+    <string name="garaho_wx_jma_japan_only">Les prévisions de la JMA ne couvrent que le Japon. Choisissez une zone de prévision JMA.</string>
+    <string name="garaho_wx_jma_required">Lieu au Japon · prévision JMA requise</string>
+    <string name="garaho_wx_jma_rate_limited">Les requêtes météo sont en pause. Réessayez dans %1$d s.</string>
+</resources>

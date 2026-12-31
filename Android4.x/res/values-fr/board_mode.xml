@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="board_mode">Mode du bureau</string>
+    <string name="board_regular">Standard</string>
+    <string name="board_infinite">Espace infini</string>
+    <string name="board_regular_hint">Défilement horizontal avec rebond uniquement aux bords gauche et droit.</string>
+    <string name="board_space_hint">Partez du coin supérieur gauche vers la droite et le bas. Les pages s’alignent sur les deux axes. Désactivez cet alignement pour vous déplacer librement. Les raccourcis par balayage et le remplissage automatique sont suspendus. Un appui long sur un espace vide ouvre les réglages ou le choix de la zone d’accueil. Ensuite, étendez le bureau dans les quatre directions et revenez avec la touche Accueil.</string>
+    <string name="board_set_space_home">Définir cette vue comme accueil</string>
+    <string name="board_reset_space_home">Rétablir l’accueil initial</string>
+    <string name="board_reset_space_confirm">Replacer l’accueil en haut à gauche et rétablir les limites de défilement initiales ?</string>
+    <string name="board_space_home_saved">Zone d’accueil enregistrée</string>
+    <string name="board_space_home_reset">Accueil initial rétabli</string>
+    <string name="board_choose_space_home">Choisir la zone d’accueil</string>
+    <string name="board_space_home_hint">Faites glisser la grille sous le cadre fixe. Confirmez pour étendre le bureau dans les quatre directions.</string>
+    <string name="board_go_space_home">Revenir à l’accueil</string>
+    <string name="board_space_home_invalid">Incluez au moins une tuile et déplacez la sélection pour qu’aucun bord ne coupe de tuile.</string>
+    <string name="board_custom_home">Zone d’accueil personnalisée</string>
+    <string name="board_home_x">Colonne de départ (X)</string>
+    <string name="board_home_y">Ligne de départ (Y)</string>
+    <string name="board_space_gestures">Dans l’espace infini, les raccourcis par balayage vers le haut, le bas ou depuis la droite sont suspendus. Touchez la tuile du tiroir pour voir les applications et maintenez un espace vide pour les réglages. Le mode standard rétablit vos gestes.</string>
+</resources>

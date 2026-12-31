@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="device_type_title">Утасны төрөл</string>
+    <string name="device_type_summary">Энэ утасны төрөлд тохирсон тохиргоог автоматаар хэрэглэнэ.</string>
+    <string name="device_type_custom_summary">Бүх сонголтыг нээсэн. Одоогийн тохиргоо өөрчлөгдөхгүй.</string>
+    <string name="device_type_garaho_flip">Японы эвхдэг утас · 4 зөөлөн товч</string>
+    <string name="device_type_keypad_t9_soft">9 товч · зүүн / баруун зөөлөн товч</string>
+    <string name="device_type_keypad_t9_no_soft">9 товч · зөөлөн товчгүй (мэдрэгч эсвэл товчлуур)</string>
+    <string name="device_type_qwerty_dpad">Бүрэн гарын самбар · чиглүүлэгч товч</string>
+    <string name="device_type_qwerty_no_dpad">Бүрэн гарын самбар · чиглүүлэгчгүй</string>
+    <string name="device_type_custom">Өөрийн · бүх сонголтыг нээх</string>
+    <string name="device_type_section_qwerty">QWERTY сонголт</string>
+    <string name="device_type_section_touch">Мэдрэгчийн сонголт</string>
+    <string name="device_type_touchpad">Мэдрэгч хавтан → чиглүүлэгч товч</string>
+    <string name="device_type_touch_gestures">Үүрийн дэлгэцийн шудрах дохио</string>
+</resources>

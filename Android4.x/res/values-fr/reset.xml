@@ -1,0 +1,17 @@
+<resources>
+    <string name="reset_default">Restaurer les valeurs par défaut</string>
+    <string name="reset_all">Tous les réglages du bureau</string>
+    <string name="reset_shadow">Ombres et reflets</string>
+    <string name="reset_grid">Grille et espacement uniquement</string>
+    <string name="reset_question">Restaurer les valeurs par défaut de cette section ? Les autres réglages resteront inchangés.</string>
+    <string name="reset_warning">Réinitialiser les deux bureaux, l\'apparence, le tiroir, les animations, la langue et les réglages des widgets ? Les applications masquées, les lectures, les fichiers importés, les données météo et les autorisations sont conservés.</string>
+    <string name="reset_layout_warn">Restaurer la grille, l\'espacement et les tuiles pour les deux modes du bureau ? Les applications masquées resteront masquées.</string>
+    <string name="reset_light_warn">Réinitialiser l\'ombre, le reflet, l\'éclairage et la profondeur d\'appui ? La couleur, les angles et la disposition restent inchangés.</string>
+    <string name="reset_drawer_warn">Réinitialiser le mode du tiroir, les positions personnalisées, l\'espacement, les raccourcis et l\'animation d\'ouverture ?</string>
+    <string name="neo_shadow">Intensité de l\'ombre</string>
+    <string name="neo_gloss">Intensité du reflet</string>
+    <string name="neo_custom">Personnalisé</string>
+    <string name="reset_theme">Restaurer les valeurs par défaut du thème</string>
+    <string name="reset_lights">Restaurer les valeurs par défaut d\'ombre et de reflet</string>
+    <string name="reset_board">Restaurer les deux dispositions du bureau</string>
+</resources>

@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="settings_section_reset">Zurücksetzen</string>
+    <string name="settings_theme_shape">Form &amp; Ecken</string>
+    <string name="settings_theme_surface">Oberfläche</string>
+    <string name="settings_theme_lighting">Relief &amp; Licht</string>
+    <string name="settings_theme_frost">Frost &amp; Unschärfe</string>
+</resources>

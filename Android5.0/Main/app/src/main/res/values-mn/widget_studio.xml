@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="widget_studio_title">Гадаад төрх ба харилцан үйлдэл</string>
+    <string name="widget_studio_open_app">Апп нээх</string>
+    <string name="widget_studio_scale">Агуулгын масштаб</string>
+    <string name="widget_studio_dx">Хэвтээ шилжилт</string>
+    <string name="widget_studio_dy">Босоо шилжилт</string>
+    <string name="widget_studio_size">Хавтангийн хэмжээ</string>
+    <string name="widget_studio_chooser_title">Дарах үйлдэл · %1$s</string>
+    <string name="widget_studio_open_none">Үйлдэлгүй</string>
+    <string name="widget_studio_no_apps">Суулгасан апп байхгүй</string>
+    <string name="widget_studio_open_auto">Автомат · %1$s</string>
+    <string name="widget_studio_open_auto_none">Автомат · тохирох апп байхгүй</string>
+    <string name="widget_studio_system_alarm">Системийн сэрүүлэг</string>
+    <string name="widget_studio_system_calendar">Системийн хуанли</string>
+    <string name="widget_studio_system_settings">Системийн тохиргоо</string>
+</resources>

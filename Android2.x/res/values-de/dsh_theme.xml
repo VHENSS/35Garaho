@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="dsh_v_modern">Modern</string>
+    <string name="dsh_text_color">Textfarbe Startbildschirm</string>
+    <string name="dsh_text_theme_default">Theme-Standard</string>
+    <string name="dsh_text_custom">Eigene RGB</string>
+    <string name="dsh_red">Rot</string>
+    <string name="dsh_green">Grün</string>
+    <string name="dsh_blue">Blau</string>
+    <string name="dsh_text_presets">Vorlagen</string>
+    <string name="dsh_drawer_text">Textfarbe App-Schublade</string>
+    <string name="dsh_follow_home">Startbildschirm folgen</string>
+    <string name="dsh_independent">Unabhängig</string>
+    <string name="dsh_modern_hint">Transparente Kacheln auf dem Hintergrund mit klarem Fokusring in Akzentfarbe.</string>
+    <string name="dsh_panel_motion">Panel-Animation</string>
+    <string name="dsh_panel_open_style">Öffnen</string>
+    <string name="dsh_panel_close_style">Schließen</string>
+    <string name="dsh_panel_instant">Sofort</string>
+    <string name="dsh_panel_slide">Von unten hereingleiten</string>
+    <string name="dsh_panel_fade">Einblenden</string>
+    <string name="dsh_panel_duration">Dauer</string>
+    <string name="dsh_panel_motion_hint">Nur Hauptpanels der obersten Ebene; Einstellungs-Unterseiten und Auswahl bleiben sofort.</string>
+    <string name="dsh_text_hint">Automatisch behält die Theme-Schriftfarbe. Eigene RGB nutzt die Werte unten.</string>
+</resources>

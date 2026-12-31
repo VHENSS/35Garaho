@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="scroll_axis_home_direction">Dirección de desplazamiento de inicio</string>
+    <string name="scroll_axis_drawer_direction">Dirección de desplazamiento de la bandeja de apps</string>
+    <string name="scroll_axis_down">Infinito hacia abajo</string>
+    <string name="scroll_axis_right">Infinito hacia la derecha</string>
+</resources>

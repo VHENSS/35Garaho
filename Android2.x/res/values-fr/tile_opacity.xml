@@ -1,0 +1,7 @@
+<resources>
+    <string name="z_tile_opacity">Opacité des tuiles</string>
+    <string name="z_tile_opacity_following">Suit l\'opacité globale (%1$d%%)</string>
+    <string name="z_tile_opacity_value">Opacité personnalisée : %1$d%%</string>
+    <string name="z_tile_opacity_hint">Une tuile avec sa propre opacité ignore les changements ultérieurs du curseur global. Utilise « Suivre l\'opacité globale » pour la ramener à la valeur partagée.</string>
+    <string name="z_follow_global">Suivre l\'opacité globale</string>
+</resources>

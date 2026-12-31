@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="widget_studio_title">外観と操作</string>
+    <string name="widget_studio_hint">このウィジェットの描画とタップ時の動作を調整します。変更はすぐに反映されます。</string>
+    <string name="widget_studio_open_app">タップで開く</string>
+    <string name="widget_studio_appearance">内容の拡大・移動</string>
+    <string name="widget_studio_scale">内容の拡大率</string>
+    <string name="widget_studio_dx">横方向のオフセット</string>
+    <string name="widget_studio_dy">縦方向のオフセット</string>
+    <string name="widget_studio_padding">内側の余白…</string>
+    <string name="widget_studio_size">タイルサイズ</string>
+    <string name="widget_studio_edit_content">内容・ボタンを編集</string>
+    <string name="widget_studio_reset">拡大率・オフセット・タップ先をリセット</string>
+    <string name="widget_studio_reset_done">ウィジェットの既定値に戻しました</string>
+    <string name="widget_studio_chooser_title">タップの動作 · %1$s</string>
+    <string name="widget_studio_chooser_hint">このウィジェットをタップしたときの動作を選びます。自動おすすめはインストール済みアプリを選び、なければシステムの入口を使います。</string>
+    <string name="widget_studio_open_none">操作しない</string>
+    <string name="widget_studio_installed_apps">インストール済みアプリ</string>
+    <string name="widget_studio_no_apps">利用できるインストール済みアプリはありません</string>
+    <string name="widget_studio_open_auto">自動おすすめ · %1$s</string>
+    <string name="widget_studio_open_auto_none">自動おすすめ · 対応アプリなし</string>
+    <string name="widget_studio_system_alarm">システムのアラーム</string>
+    <string name="widget_studio_system_calendar">システムのカレンダー</string>
+    <string name="widget_studio_system_weather">Web で天気を検索</string>
+    <string name="widget_studio_system_settings">システム設定</string>
+</resources>

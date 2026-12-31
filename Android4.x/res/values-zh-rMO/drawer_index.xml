@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="drawer_all_colors">全部顏色</string>
+    <string name="drawer_color_red">紅色</string>
+    <string name="drawer_color_orange">橙色</string>
+    <string name="drawer_color_yellow">黃色</string>
+    <string name="drawer_color_lime">青檸色</string>
+    <string name="drawer_color_green">綠色</string>
+    <string name="drawer_color_mint">薄荷色</string>
+    <string name="drawer_color_cyan">青色</string>
+    <string name="drawer_color_sky">天藍色</string>
+    <string name="drawer_color_blue">藍色</string>
+    <string name="drawer_color_violet">紫羅蘭色</string>
+    <string name="drawer_color_purple">紫色</string>
+    <string name="drawer_color_rose">玫紅色</string>
+    <string name="drawer_color_dark">深色</string>
+    <string name="drawer_color_gray">灰色</string>
+    <string name="drawer_color_white">白色</string>
+    <string name="drawer_color_other">其他</string>
+</resources>

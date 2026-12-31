@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Localized 8-step Setup Wizard strings (14 locales, shared key set). -->
+<resources>
+    <string name="wizard_title_welcome">1/8 35Garaho-д тавтай морил</string>
+    <string name="wizard_title_keys">2/8 OEM товчны профайл ба зөөлөн товч</string>
+    <string name="wizard_title_grid">3/8 Сүлжээний загвар (анхдагч 3×4)</string>
+    <string name="wizard_title_tiles">4/8 Хавтангийн тунгалаг байдлын хэв</string>
+    <string name="wizard_title_launcher">5/8 Анхдагч үндсэн дэлгэц</string>
+    <string name="wizard_title_permissions">6/8 Сонголтот зөвшөөрлүүд</string>
+    <string name="wizard_title_guide">7/8 Товчлуурын үндсэн заавар</string>
+    <string name="wizard_title_complete">8/8 Тохиргоо дууслаа!</string>
+    <string name="wizard_desc_welcome">Garaho нугалам утсанд зориулсан 100% биет товчлууртай босоо хавтангийн лаунчер. Заргүй, офлайн тэргүүлэх.</string>
+    <string name="wizard_desc_keys">Илэрсэн профайл: %1$s. Төхөөрөмжийн товчлуурын зураглалыг сонгох эсвэл биет товчлуурыг туршина уу.</string>
+    <string name="wizard_desc_grid">3×4 нь 1-9/*/0/# товчлууртай 1:1 тохирч, шууд ажиллана.</string>
+    <string name="wizard_desc_tiles">Тусдаа арын давхарга нь хүрээ, сүүдэргүй 0% бүрэн тунгалаг хавтанг дэмжинэ.</string>
+    <string name="wizard_desc_launcher">35Garaho-г анхдагч үндсэн дэлгэц болгоход Home товч цэвэрхэн буцаана.</string>
+    <string name="wizard_desc_permissions">Бүх зөвшөөрөл нь сонголтот; татгалзсан ч боломжууд зөөлөн хязгаарлагдана.</string>
+    <string name="wizard_desc_guide">Үндсэн: OK=Апп жагсаалт, удаан OK=Тохиргоо, Доош=Хавтан сонгох, Тоо=Залгах. Сонголт: OK=Нээх, удаан OK=Цэс.</string>
+    <string name="wizard_desc_complete">35Garaho-г эхлүүлэх эсвэл таблетын .vhlbackup архивыг импортлон автоматаар шилжүүлнэ үү!</string>
+    <string name="wizard_profile_kyocera">KYOCERA (GRATINA / KYF42 - 4 зөөлөн товч)</string>
+    <string name="wizard_profile_sharp">SHARP (AQUOS Keitai - 2 зөөлөн товч)</string>
+    <string name="wizard_profile_fujitsu">FUJITSU / FCNT (2 зөөлөн товч + F1–F3)</string>
+    <string name="wizard_profile_generic">Ерөнхий Android товчлуур</string>
+    <string name="wizard_choice_continue">Үргэлжлүүлэх</string>
+    <string name="wizard_choice_key_tester">Товчлуурын туршилт нээх</string>
+    <string name="wizard_grid_classic">3×4 Сонгодог Garaho (санал болгож буй)</string>
+    <string name="wizard_grid_large">3×3 Том хавтан</string>
+    <string name="wizard_grid_compact">4×5 Нягт</string>
+    <string name="wizard_tile_solid">Бүтэн хавтан (100%)</string>
+    <string name="wizard_tile_translucent">Хагас тунгалаг карт (55%)</string>
+    <string name="wizard_tile_transparent">Бүрэн тунгалаг 0% (хүрээгүй)</string>
+    <string name="wizard_choice_open_settings">Системийн тохиргоо нээх</string>
+    <string name="wizard_choice_next_step">Дараагийн алхам</string>
+    <string name="wizard_choice_permissions">Зөвшөөрөл ба диагностик үзэх</string>
+    <string name="wizard_choice_got_it">Ойлголоо → Дуусгах</string>
+    <string name="wizard_choice_finish">Дуусгаад 35Garaho руу орох</string>
+    <string name="wizard_choice_import">.vhlbackup импортлох (авто шилжүүлэг)</string>
+    <string name="wizard_soft_skip">Алгасах</string>
+    <string name="wizard_soft_select">Сонгох</string>
+    <string name="wizard_soft_next">Дараах</string>
+    <string name="wizard_soft_done">Болсон</string>
+</resources>

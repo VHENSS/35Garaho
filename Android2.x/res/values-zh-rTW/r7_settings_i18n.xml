@@ -1,0 +1,205 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+<string name="r7_35garaho_settings" formatted="false">35Garaho 設定</string>
+
+<string name="r7_64_local_presets" formatted="false">本機佈局/外觀預設列表</string>
+
+<string name="r7_app_drawer" formatted="false">應用程式抽屜</string>
+
+<string name="r7_app_open_close_motion_mask_color" formatted="false">開關軟體動效、時長與遮罩色</string>
+
+<string name="r7_appearance_theme" formatted="false">外觀與主題</string>
+
+<string name="r7_apply_preset_3x4_app_first" formatted="false">應用版面預設：應用優先</string>
+
+<string name="r7_apply_preset_3x4_clock_first" formatted="false">應用版面預設：時鐘優先（預設）</string>
+
+<string name="r7_apply_preset_minimal_transparent" formatted="false">應用版面預設：極簡純透明</string>
+
+<string name="r7_back" formatted="false">返回</string>
+
+<string name="r7_backup_language" formatted="false">備份與遷移</string>
+
+<string name="r7_backup_migration_presets" formatted="false">備份與遷移</string>
+
+<string name="r7_classic_settings_panel_language_more" formatted="false">Classic Settings Panel (Language &amp; more)</string>
+
+<string name="r7_clock_layout_editor" formatted="false">時鐘佈局</string>
+
+<string name="r7_columns_1_8" formatted="false">自由列數（1–8）</string>
+
+<string name="r7_combo" formatted="false">組合鍵（*+#）</string>
+
+<string name="r7_control_center" formatted="false">控制中心</string>
+
+<string name="r7_default_view" formatted="false">Default View</string>
+
+<string name="r7_desktop_layout" formatted="false">桌面版面</string>
+
+<string name="r7_digit_direct_launch" formatted="false">按數字鍵直接啟動（關＝僅移焦點）</string>
+
+<string name="r7_disable_all_animations" formatted="false">關閉所有動畫</string>
+
+<string name="r7_disable_window_rounded_corners_legacy" formatted="false">Disable Window Rounded Corners (Legacy)</string>
+
+<string name="r7_double_ok" formatted="false">雙擊 OK</string>
+
+<string name="r7_dual" formatted="false">雙鍵</string>
+
+<string name="r7_dynamic_color" formatted="false">動態配色</string>
+
+<string name="r7_enable_keypad_lock_screen_non_security" formatted="false">啟用按鍵裝飾鎖屏（非系統安全鎖）</string>
+
+<string name="r7_flat" formatted="false">扁平</string>
+
+<string name="r7_focus_navigation" formatted="false">焦點導覽與移動</string>
+
+<string name="r7_focus_navigation_2" formatted="false">焦點導覽與移動</string>
+
+<string name="r7_focus_color" formatted="false">焦點顏色（RGB/Hex）</string>
+
+<string name="r7_focus_color_rgb_hex" formatted="false">焦點顏色（RGB/Hex）</string>
+
+<string name="r7_focus_style_navigation" formatted="false">焦點框樣式（8 種）</string>
+
+<string name="r7_focus_style_0_7" formatted="false">焦點框樣式（8 種）</string>
+
+<string name="r7_focus_style" formatted="false">焦點框樣式（8 種）</string>
+
+<string name="r7_follow_system" formatted="false">跟隨系統</string>
+
+<string name="r7_glass" formatted="false">玻璃擬態</string>
+
+<string name="r7_grid" formatted="false">網格</string>
+
+<string name="r7_grid_presets" formatted="false">快捷網格預設</string>
+
+<string name="r7_grid_columns" formatted="false">抽屜宮格列數（實時預覽）</string>
+
+<string name="r7_hidden" formatted="false">隱藏</string>
+
+<string name="r7_hidden_apps_manager" formatted="false">隱藏應用程式管理</string>
+
+<string name="r7_hide_all_icons_text_only" formatted="false">全域隱藏桌面應用程式圖示（純文字）</string>
+
+<string name="r7_hide_ui_full_screen_live_preview" formatted="false">隱藏介面全螢幕實時預覽</string>
+
+<string name="r7_icon_label_opacity" formatted="false">圖示與名稱</string>
+
+<string name="r7_icon_pack_shapes" formatted="false">圖示包、形狀與大小設定</string>
+
+<string name="r7_jp_gojuon_mode_0_2" formatted="false">日語五十音混排模式（3 種）</string>
+
+<string name="r7_keypad_unlock_method" formatted="false">按鍵解鎖方式</string>
+
+<string name="r7_keys_interaction" formatted="false">按鍵與底欄</string>
+
+<string name="r7_keys_softkeys" formatted="false">按鍵與底欄</string>
+
+<string name="r7_landscape" formatted="false">鎖定橫向</string>
+
+<string name="r7_layout" formatted="false">佈局</string>
+
+<string name="r7_learn_left_bottom_softkey" formatted="false">按鍵學習：左下軟鍵（SK3）</string>
+
+<string name="r7_learn_right_bottom_softkey" formatted="false">按鍵學習：右下軟鍵（SK4）</string>
+
+<string name="r7_list" formatted="false">清單</string>
+
+<string name="r7_live_preview" formatted="false">即時預覽</string>
+
+<string name="r7_lock_screen_wizard" formatted="false">鎖屏</string>
+
+<string name="r7_long_ok" formatted="false">長按 OK</string>
+
+<string name="r7_low_perf" formatted="false">低配模式</string>
+
+<string name="r7_low_spec_performance_mode" formatted="false">低配性能模式（低記憶體/禁過渡）</string>
+
+<string name="r7_modern" formatted="false">現代風</string>
+
+<string name="r7_motion_smoothness" formatted="false">動效與流暢度</string>
+
+<string name="r7_notifications_controls_lock_screen" formatted="false">通知與控制</string>
+
+<string name="r7_numeric_keys_status_bar" formatted="false">隱藏狀態列</string>
+
+<string name="r7_oem_key_profile_4" formatted="false">機型鍵位預設（4 檔）</string>
+
+<string name="r7_off" formatted="false">關</string>
+
+<string name="r7_ok_l_r" formatted="false">OK / L-R</string>
+
+<string name="r7_on" formatted="false">開</string>
+
+<string name="r7_opacity" formatted="false">不透明度</string>
+
+<string name="r7_open_full_screen_control_center" formatted="false">立即開啟全螢幕控制中心</string>
+
+<string name="r7_open_live_key_tester" formatted="false">開啟即時按鍵測試器</string>
+
+<string name="r7_permissions_diagnostics" formatted="false">權限與系統診斷</string>
+
+<string name="r7_portrait" formatted="false">鎖定直向</string>
+
+<string name="r7_quad" formatted="false">四鍵</string>
+
+<string name="r7_quick_live_preview" formatted="false">即時預覽</string>
+
+<string name="r7_re_run_8_step_setup_wizard" formatted="false">重新執行 8 步首次設定嚮導</string>
+
+<string name="r7_relief" formatted="false">新擬態</string>
+
+<string name="r7_reset" formatted="false">重置</string>
+
+<string name="r7_reset_all_settings" formatted="false">恢復全部預設設定</string>
+
+<string name="r7_reset_key_defaults" formatted="false">恢復預設按鍵設定</string>
+
+<string name="r7_rows_1_8" formatted="false">每屏行數 (1–8)</string>
+
+<string name="r7_screen_orientation_portrait_default" formatted="false">螢幕方向</string>
+
+<string name="r7_show_numeric_badges" formatted="false">Show Numeric Badges</string>
+
+<string name="r7_softkey_bar_mode" formatted="false">底部軟鍵列模式</string>
+<string name="r7_softkey_auto_hide_idle" formatted="false">桌面無操作自動隱藏底欄</string>
+
+<string name="r7_sorting" formatted="false">排序</string>
+
+<string name="r7_standard" formatted="false">標準面板</string>
+
+<string name="r7_style" formatted="false">Style </string>
+
+<string name="r7_swap_status_bar_short_long_ok" formatted="false">狀態列 OK 互換（短控制/長通知）</string>
+
+<string name="r7_system_permissions" formatted="false">權限</string>
+
+<string name="r7_system_language_backup" formatted="false">系統與備份</string>
+
+<string name="r7_text_icons" formatted="false">圖示與名稱</string>
+
+<string name="r7_text_shadow" formatted="false">文字投影（透明背景推薦）</string>
+
+<string name="r7_text_stroke" formatted="false">文字描邊</string>
+
+<string name="r7_theme" formatted="false">跟隨主題</string>
+
+<string name="r7_theme_icons" formatted="false">主題與強調色</string>
+
+<string name="r7_theme_material_wallpaper" formatted="false">主題材質、明暗與桌布設定</string>
+
+<string name="r7_tile_background_opacity_0_transparent" formatted="false">磁貼背景與透明度</string>
+
+<string name="r7_tile_transparency_3_layer_style" formatted="false">單磁貼透明與圖示顯隱</string>
+
+<string name="r7_tiles_corners" formatted="false">形狀與圓角</string>
+
+<string name="r7_undo" formatted="false">復原</string>
+
+<string name="r7_undone" formatted="false">已復原</string>
+
+<string name="r7_weather_location_source_6_sources" formatted="false">天氣來源與城市設定（6 個來源）</string>
+
+<string name="r7_widgets_tiles" formatted="false">桌面小工具</string>
+</resources>

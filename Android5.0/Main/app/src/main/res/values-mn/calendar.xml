@@ -1,0 +1,24 @@
+<resources>
+    <string name="cal_heading">Хуанлины гарчиг</string>
+    <string name="cal_year">Оныг харуулах</string>
+    <string name="cal_month">Сарыг харуулах</string>
+    <string name="cal_size">Гарчгийн хэмжээ</string>
+    <string name="cal_edge">Байрлал</string>
+    <string name="cal_edges">Дээд,Доод,Зүүн,Баруун</string>
+    <string name="cal_align">Зэрэгцүүлэлт</string>
+    <string name="cal_aligns">Зүүн,Төв,Баруун</string>
+    <string name="cal_offset_x">Хэвтээ шилжилт</string>
+    <string name="cal_offset_y">Босоо шилжилт</string>
+    <string name="cal_list">Үйл явдлын жагсаалт харуулах</string>
+    <string name="cal_list_hint">Торд илүү зай гарахын тулд жагсаалтыг нууна уу. Үйл явдлын цэгүүд харагдах хэвээр байна.</string>
+    <string name="cal_dates">Долоо хоног ба амралтын өдрүүд</string>
+    <string name="cal_preview">Урьдчилан харах хэмжээ</string>
+    <string name="cal_all_off">Хоёуланг нь нуувал гарчиг алга болно.</string>
+    <string name="cal_events">Үйл явдлууд</string>
+    <string name="cal_wide_mode">4 × 2 агуулга</string>
+    <string name="cal_wide_calendar">Зөвхөн хуанли</string>
+    <string name="cal_wide_agenda">Зөвхөн хөтөлбөр</string>
+    <string name="cal_wide_hint">4 × 2 хуанли нь сарын тор эсвэл үйл явдлын жагсаалтын зөвхөн нэгийг харуулж, хоёуланг нь хамт харуулахгүй. “Хөтөлбөр” сонгоход системийн үйл явдал болон үйл явдлын жагсаалт мөн асна. Жагсаалтын шилжүүлэгч нь зөвхөн хөтөлбөртэй 4 × 2 ба 4 × 4-д үйлчилнэ; 2 × 2 өөрчлөгдөхгүй.</string>
+    <string name="calendar_language">Хуанлины хэл</string>
+    <string name="calendar_language_follow">Аппын хэлийг дагах</string>
+</resources>

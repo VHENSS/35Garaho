@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="widget_host_add">타사 위젯 추가</string>
+    <string name="widget_host_experimental">타사 위젯은 일반 타일처럼 이동, 크기 조절, 제거할 수 있고 위젯 내부 버튼도 동작합니다. 일부 위젯은 제대로 표시되지 않을 수 있습니다.</string>
+    <string name="widget_host_failed">위젯을 추가할 수 없습니다</string>
+    <string name="widget_host_tile">앱 위젯 · %1$s</string>
+</resources>

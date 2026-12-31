@@ -1,0 +1,24 @@
+<resources>
+    <string name="cal_heading">Tiêu đề lịch</string>
+    <string name="cal_year">Hiện năm</string>
+    <string name="cal_month">Hiện tháng</string>
+    <string name="cal_size">Cỡ tiêu đề</string>
+    <string name="cal_edge">Vị trí</string>
+    <string name="cal_edges">Trên,Dưới,Trái,Phải</string>
+    <string name="cal_align">Căn chỉnh</string>
+    <string name="cal_aligns">Trái,Giữa,Phải</string>
+    <string name="cal_offset_x">Độ lệch ngang</string>
+    <string name="cal_offset_y">Độ lệch dọc</string>
+    <string name="cal_list">Hiện danh sách sự kiện</string>
+    <string name="cal_list_hint">Ẩn danh sách để lưới có thêm chỗ. Các chấm sự kiện vẫn hiển thị.</string>
+    <string name="cal_dates">Tuần &amp; ngày nghỉ</string>
+    <string name="cal_preview">Cỡ xem trước</string>
+    <string name="cal_all_off">Ẩn cả hai để bỏ tiêu đề.</string>
+    <string name="cal_events">Sự kiện</string>
+    <string name="cal_wide_mode">Nội dung 4 × 2</string>
+    <string name="cal_wide_calendar">Chỉ lịch</string>
+    <string name="cal_wide_agenda">Chỉ lịch biểu</string>
+    <string name="cal_wide_hint">Lịch 4 × 2 chỉ hiển thị lưới tháng hoặc danh sách sự kiện, không bao giờ hiển thị cả hai. Chọn Lịch biểu cũng bật sự kiện hệ thống và danh sách sự kiện. Công tắc danh sách áp dụng cho 4 × 2 ở chế độ Chỉ lịch biểu và cho 4 × 4; 2 × 2 không thay đổi.</string>
+    <string name="calendar_language">Ngôn ngữ lịch</string>
+    <string name="calendar_language_follow">Theo ngôn ngữ ứng dụng</string>
+</resources>

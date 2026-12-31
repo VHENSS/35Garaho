@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="board_mode">Modo de la pantalla de inicio</string>
+    <string name="board_infinite">Espacio infinito</string>
+    <string name="board_set_space_home">Usar vista actual como inicio</string>
+    <string name="board_space_home_saved">Área de inicio guardada</string>
+    <string name="board_choose_space_home">Elegir área de inicio</string>
+    <string name="board_space_home_hint">Arrastra la cuadrícula bajo el marco fijo. Confirma para ampliar en las cuatro direcciones.</string>
+    <string name="board_go_space_home">Volver al inicio</string>
+    <string name="board_space_home_invalid">Incluye al menos un mosaico y mueve la selección para que ningún borde corte un mosaico.</string>
+    <string name="board_custom_home">Área de inicio personalizada</string>
+    <string name="board_home_x">Columna inicial (X)</string>
+    <string name="board_home_y">Fila inicial (Y)</string>
+</resources>

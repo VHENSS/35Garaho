@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="device_type_title">携帯の種類</string>
+    <string name="device_type_summary">この携帯の種類に合わせた設定が自動で適用されます。</string>
+    <string name="device_type_custom_summary">すべての項目を表示します。既存の設定は変更されません。</string>
+    <string name="device_type_garaho_flip">日本のガラケー · ソフトキー 4 つ</string>
+    <string name="device_type_keypad_t9_soft">9 キー · 左右ソフトキー</string>
+    <string name="device_type_keypad_t9_no_soft">9 キー · ソフトキーなし（タッチ／キーパッド）</string>
+    <string name="device_type_qwerty_dpad">フルキーボード · 十字キー</string>
+    <string name="device_type_qwerty_no_dpad">フルキーボード · 十字キーなし</string>
+    <string name="device_type_custom">カスタム · すべての項目を表示</string>
+    <string name="device_type_section_qwerty">QWERTY の設定</string>
+    <string name="device_type_section_touch">タッチの設定</string>
+    <string name="device_type_touchpad">タッチパッド → 十字キー</string>
+    <string name="device_type_touch_gestures">ホームのスワイプ操作</string>
+</resources>

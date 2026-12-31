@@ -1,0 +1,24 @@
+<resources>
+    <string name="native_open_style">Native нээх хэв</string>
+    <string name="native_return_style">Native буцах хэв</string>
+    <string name="native_icon_scale">Дүрснээс томруулах</string>
+    <string name="native_icon_reveal">Дүрснээс дэлгэх</string>
+    <string name="native_bottom">Доороос дэлгэх</string>
+    <string name="native_center">Төвөөс томруулах</string>
+    <string name="native_system">Системийн үндсэн</string>
+    <string name="native_home_return">Нүүр дэлгэц рүү шилжих</string>
+    <string name="native_task_return">Апп солих</string>
+    <string name="native_center_return">Төв рүү агшаах</string>
+    <string name="panel_motion_section">Тохиргоо, удирдлага, мэдэгдэл, засвар</string>
+    <string name="panel_open_style">Самбар нээх хөдөлгөөн</string>
+    <string name="panel_close_style">Самбар хаах хөдөлгөөн</string>
+    <string name="native_bottom_slide">Доороос гулсаж орох</string>
+    <string name="panel_slide_in">Дээш гулсах</string>
+    <string name="panel_slide_out">Доош гулсах</string>
+    <string name="panel_zoom_in">Томруулах</string>
+    <string name="panel_zoom_out">Жижигрүүлэх</string>
+    <string name="panel_fade_in">Бүдгэрч орох</string>
+    <string name="panel_fade_out">Бүдгэрч гарах</string>
+    <string name="panel_side_in">Зүүнээс гулсах</string>
+    <string name="panel_side_out">Баруун тийш гулсах</string>
+</resources>

@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="dsh_v_modern">Modern</string>
+    <string name="dsh_text_color">Home text colour</string>
+    <string name="dsh_text_theme_default">Theme default</string>
+    <string name="dsh_text_custom">Custom RGB</string>
+    <string name="dsh_red">Red</string>
+    <string name="dsh_green">Green</string>
+    <string name="dsh_blue">Blue</string>
+    <string name="dsh_text_presets">Presets</string>
+    <string name="dsh_drawer_text">Drawer text colour</string>
+    <string name="dsh_follow_home">Follow Home</string>
+    <string name="dsh_independent">Independent</string>
+    <string name="dsh_modern_hint">Transparent tiles on the wallpaper with a clean accent focus ring.</string>
+    <string name="dsh_panel_motion">Panel motion</string>
+    <string name="dsh_panel_open_style">Open style</string>
+    <string name="dsh_panel_close_style">Close style</string>
+    <string name="dsh_panel_instant">Instant</string>
+    <string name="dsh_panel_slide">Bottom slide</string>
+    <string name="dsh_panel_fade">Fade</string>
+    <string name="dsh_panel_duration">Duration</string>
+    <string name="dsh_panel_motion_hint">Top-level main panels only; Settings sub-pages and pickers stay instant.</string>
+    <string name="dsh_text_hint">Auto keeps the theme ink. Custom uses the RGB values below.</string>
+</resources>

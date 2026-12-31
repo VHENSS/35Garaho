@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="widget_parts_title">Phần tử &amp; vị trí</string>
+    <string name="widget_parts_intro">Mỗi phần tử có thể được hiện hoặc ẩn, di chuyển và đổi kích thước độc lập. Thay đổi áp dụng trực tiếp trên ô. Các khối đồng hồ dùng trình chỉnh sửa đồng hồ; phông chữ theo phần nằm trong Phông chữ theo từng phần.</string>
+    <string name="widget_parts_show">Hiện phần tử này</string>
+    <string name="widget_parts_dx">Độ lệch ngang</string>
+    <string name="widget_parts_dy">Độ lệch dọc</string>
+    <string name="widget_parts_scale">Cỡ phần tử</string>
+    <string name="widget_parts_hidden">Đã ẩn</string>
+    <string name="widget_parts_reset">Đặt lại phần tử này</string>
+    <string name="widget_parts_reset_all">Đặt lại tất cả phần tử</string>
+    <string name="widget_parts_reset_done">Đã đặt lại bố cục phần tử</string>
+    <string name="widget_parts_icon">Biểu tượng</string>
+    <string name="widget_parts_cover">Ảnh bìa</string>
+    <string name="widget_parts_prev">Nút trước</string>
+    <string name="widget_parts_play">Phát / tạm dừng</string>
+    <string name="widget_parts_next">Nút tiếp</string>
+    <string name="widget_parts_bright_down">Giảm độ sáng</string>
+    <string name="widget_parts_bright_up">Tăng độ sáng</string>
+    <string name="widget_parts_vol_down">Giảm âm lượng</string>
+    <string name="widget_parts_vol_up">Tăng âm lượng</string>
+    <string name="widget_parts_mute">Tắt / bật tiếng</string>
+    <string name="widget_parts_forecast">Dự báo</string>
+    <string name="widget_parts_align">Căn chỉnh</string>
+    <string name="widget_parts_align_follow">Theo mẫu</string>
+    <string name="widget_parts_align_left">Trái</string>
+    <string name="widget_parts_align_center">Giữa</string>
+    <string name="widget_parts_align_right">Phải</string>
+    <string name="widget_parts_line_hint">Giãn dòng thay đổi khoảng cách giữa các hàng hoặc dòng cho phần có nhiều hàng; không có tác dụng với một dòng đơn.</string>
+    <string name="widget_parts_line">Giãn dòng</string>
+</resources>

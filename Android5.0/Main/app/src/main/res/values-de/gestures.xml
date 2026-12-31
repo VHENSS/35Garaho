@@ -1,0 +1,5 @@
+<resources>
+    <string name="z_gestures">Wischgesten</string>
+    <string name="z_swipe_drawer">Nach oben wischen, um die App-Liste zu öffnen</string>
+    <string name="z_swipe_settings">Nach unten wischen, um die Einstellungen zu öffnen</string>
+</resources>

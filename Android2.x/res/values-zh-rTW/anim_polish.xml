@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="motion_all_off">關閉所有動畫</string>
+    <string name="motion_all_off_hint">優先於下面所有動畫選項：軟體開啟/返回、抽屜、彈窗、按鈕反饋、主題淡入和桌面動效全部即時完成。各自原來的開關仍保留原值。</string>
+</resources>

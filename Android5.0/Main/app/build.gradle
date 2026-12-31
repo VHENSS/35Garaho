@@ -1,0 +1,149 @@
+plugins { id 'com.android.application' }
+
+import org.gradle.api.GradleException
+
+def signingProps = new Properties()
+def signingFile = [
+        file("${rootProject.projectDir}/keystore.properties"),
+        file("${rootProject.projectDir}/signing.properties"),
+        file("${rootProject.projectDir}/../keystore.properties"),
+        file("${rootProject.projectDir}/../signing.properties"),
+        file("${rootProject.projectDir}/../../keystore.properties"),
+        file("${rootProject.projectDir}/../../signing.properties")
+].find { it.exists() }
+if (signingFile != null) {
+    signingFile.withInputStream { signingProps.load(it) }
+}
+def signing = [
+    ZES_KEYSTORE  : System.getenv("ZES_KEYSTORE") ?: signingProps.getProperty("ZES_KEYSTORE"),
+    ZES_KEY_ALIAS : System.getenv("ZES_KEY_ALIAS") ?: signingProps.getProperty("ZES_KEY_ALIAS"),
+    ZES_STORE_PASS: System.getenv("ZES_STORE_PASS") ?: signingProps.getProperty("ZES_STORE_PASS"),
+    ZES_KEY_PASS  : System.getenv("ZES_KEY_PASS") ?: signingProps.getProperty("ZES_KEY_PASS")
+]
+def missingSigningValues = signing.findAll { name, value ->
+    value == null || value.toString().trim().isEmpty()
+}.keySet().toList().sort()
+def zesKeystore = signing.ZES_KEYSTORE
+def zesKeyAlias = signing.ZES_KEY_ALIAS
+def zesStorePass = signing.ZES_STORE_PASS
+def zesKeyPass = signing.ZES_KEY_PASS
+def keystoreFile = zesKeystore ? file(zesKeystore) : null
+def keystoreReadable = keystoreFile != null && keystoreFile.isFile() && keystoreFile.canRead()
+def hasReleaseKeystore = missingSigningValues.isEmpty() && keystoreReadable
+
+// F3 (security audit): release signing is fail-closed. A release build must never silently use
+// the debug signing key; helper message (no secret values are ever printed).
+def releaseSigningProblem = {
+    if (!missingSigningValues.isEmpty()) {
+        return "Release signing is not configured: missing " + missingSigningValues.join(", ") +
+                ". Provide ZES_KEYSTORE, ZES_KEY_ALIAS, ZES_STORE_PASS and ZES_KEY_PASS" +
+                " (environment variables or signing.properties). Release builds never fall back to the debug signing key."
+    }
+    return "Release signing keystore is missing or unreadable: " + keystoreFile +
+            ". Check ZES_KEYSTORE (environment variable or signing.properties)." +
+            " Release builds never fall back to the debug signing key."
+}
+
+android {
+    namespace = 'zes.grh'
+    compileSdk = 35
+    defaultConfig {
+        applicationId = 'zes.grh'
+        minSdk = 21
+        targetSdk = 35
+        versionCode = 1
+        versionName = '0.1.0'
+        testInstrumentationRunner = 'androidx.test.runner.AndroidJUnitRunner'
+        buildConfigField "String", "REPOSITORY_URL", '"https://github.com/VHENSS/35Garaho"'
+    }
+    dependenciesInfo {
+        includeInApk = false
+        includeInBundle = false
+    }
+    packaging {
+        resources {
+            excludes += [
+                'DebugProbesKt.bin',
+                'META-INF/com/android/build/gradle/app-metadata.properties',
+                'META-INF/version-control-info.textproto',
+                'META-INF/*.version',
+                'META-INF/LICENSE*',
+                'META-INF/NOTICE*',
+                'META-INF/AL2.0',
+                'META-INF/LGPL2.1'
+            ]
+        }
+    }
+    signingConfigs {
+        release {
+            if (hasReleaseKeystore) {
+                storeFile file(zesKeystore)
+                storePassword zesStorePass
+                keyAlias zesKeyAlias
+                keyPassword zesKeyPass
+                enableV1Signing true
+                enableV2Signing true
+                enableV3Signing true
+            }
+        }
+    }
+    buildTypes {
+        release {
+            debuggable false
+            minifyEnabled false
+            shrinkResources false
+            vcsInfo {
+                include = false
+            }
+            // Never fall back to signingConfigs.debug: release must either use the configured
+            // release key or fail fast in the task-graph gate below.
+            signingConfig signingConfigs.release
+        }
+    }
+    buildFeatures {
+        buildConfig = true
+        viewBinding = true
+    }
+    compileOptions {
+        sourceCompatibility = JavaVersion.VERSION_17
+        targetCompatibility = JavaVersion.VERSION_17
+    }
+}
+
+// F3: fail before any release packaging/signing work if the release signing material is absent
+// or unreadable. Only release signing tasks are gated; assembleDebug / testDebugUnitTest stay
+// usable without any ZES_* values or signing.properties.
+def releaseSigningTaskNames = [
+    'assembleRelease', 'bundleRelease', 'assembleReleaseBundle',
+    'packageRelease', 'packageReleaseBundle', 'packageReleaseResources',
+    'signReleaseBundle', 'validateSigningRelease', 'validateSigningReleaseBundle'
+]
+gradle.taskGraph.whenReady { taskGraph ->
+    def needsReleaseSigning = taskGraph.allTasks.any { task ->
+        task.name in releaseSigningTaskNames
+    }
+    if (needsReleaseSigning && !hasReleaseKeystore) {
+        throw new GradleException(releaseSigningProblem())
+    }
+}
+
+configurations.configureEach {
+    exclude group: 'androidx.profileinstaller', module: 'profileinstaller'
+}
+
+tasks.configureEach { task ->
+    if (task.name == 'compileReleaseArtProfile' || task.name == 'mergeReleaseArtProfile') {
+        task.enabled = false
+    }
+}
+
+dependencies {
+    implementation 'androidx.core:core-ktx:1.15.0'
+    implementation 'androidx.appcompat:appcompat:1.7.0'
+    implementation 'androidx.viewpager:viewpager:1.0.0'
+    implementation 'org.jetbrains.kotlinx:kotlinx-coroutines-android:1.9.0'
+    testImplementation 'junit:junit:4.13.2'
+    testImplementation 'org.json:json:20240303'
+    androidTestImplementation 'androidx.test:runner:1.5.2'
+    androidTestImplementation 'androidx.test.ext:junit:1.1.5'
+}

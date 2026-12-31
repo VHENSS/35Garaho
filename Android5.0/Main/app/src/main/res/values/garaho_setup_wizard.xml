@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="wiz2_title_mode">Welcome to 35Garaho</string>
+    <string name="wiz2_lead_mode">Choose how to begin. You can fine-tune everything later.</string>
+    <string name="wiz2_title_keys">Device &amp; keys</string>
+    <string name="wiz2_lead_keys">Choose how this device behaves. The default suits most flip phones.</string>
+    <string name="wiz2_title_home">Home layout</string>
+    <string name="wiz2_lead_home">Choose the tile grid that fits how you use your keypad.</string>
+    <string name="wiz2_title_tiles">Tile style</string>
+    <string name="wiz2_lead_tiles">Choose how much of the tile background shows.</string>
+    <string name="wiz2_title_launcher">Default home app</string>
+    <string name="wiz2_title_permissions">Permissions</string>
+    <string name="wiz2_title_demo">Try your keys</string>
+    <string name="wiz2_lead_demo">Press the D-pad and OK to see how they respond.</string>
+    <string name="wiz2_title_ready">All set</string>
+    <string name="wiz2_lead_ready">Everything is ready. You can change any of this later in Settings.</string>
+    <string name="wiz2_lead_language">Choose the language used across 35Garaho. You can change it later.</string>
+    <string name="wiz2_back">Back</string>
+    <string name="wiz2_continue">Continue</string>
+    <string name="wiz2_start">Start using 35Garaho</string>
+    <string name="wiz2_section_device">Device</string>
+    <string name="wiz2_section_keys">Keys</string>
+    <string name="wiz2_section_profile">Key profile</string>
+    <string name="wiz2_softkey_layout">Softkey layout</string>
+    <string name="wiz2_key_learning">Guided key learning</string>
+    <string name="wiz2_key_learning_detail">Learn LT, RT, LB, RB and Clear in order.</string>
+    <string name="wiz2_continue_home">Continue to home layout</string>
+    <string name="wiz2_language_keep">Keep current language</string>
+    <string name="wiz2_language_change">Change language</string>
+    <string name="wiz2_demo_pressed">Keys pressed</string>
+    <string name="wiz2_demo_waiting">Waiting for a key…</string>
+    <string name="wiz2_demo_try_ok">Try the OK key</string>
+</resources>

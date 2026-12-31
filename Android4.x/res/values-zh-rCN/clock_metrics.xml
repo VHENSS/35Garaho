@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="clock_metrics_section">状态指标</string>
+    <string name="clock_metrics_brightness">亮度</string>
+    <string name="clock_metrics_volume">音量</string>
+    <string name="clock_metrics_battery">电量</string>
+    <string name="clock_metrics_kind">指标</string>
+    <string name="clock_metrics_kinds">亮度,音量,电量</string>
+    <string name="clock_metrics_display">显示方式</string>
+    <string name="clock_metrics_displays">文字,圆环,圆环 + 标签</string>
+    <string name="clock_metrics_ring_width">圆环粗细</string>
+    <string name="clock_metrics_hint">亮度、音量、电量块从“添加”按钮加入，约每秒刷新。文字模式可用全部普通块控件；圆环模式同样可用位置、大小、颜色、透明度、旋转和圆环粗细。</string>
+</resources>

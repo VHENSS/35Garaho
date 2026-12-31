@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="z_auto_fill">Rellenar huecos automáticamente al quitar</string>
+    <string name="z_bounce">Fuerza del rebote en los bordes</string>
+    <string name="z_drawer_rows">Filas del cajón</string>
+    <string name="z_gap_link">Vincular el espaciado horizontal y vertical</string>
+</resources>

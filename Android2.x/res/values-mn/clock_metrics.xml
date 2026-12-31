@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="clock_metrics_section">Төлөвийн үзүүлэлтүүд</string>
+    <string name="clock_metrics_brightness">Гэрэлтүүлэг</string>
+    <string name="clock_metrics_volume">Дууны хэмжээ</string>
+    <string name="clock_metrics_battery">Батерей</string>
+    <string name="clock_metrics_kind">Үзүүлэлт</string>
+    <string name="clock_metrics_kinds">Гэрэлтүүлэг,Дууны хэмжээ,Батерей</string>
+    <string name="clock_metrics_display">Харуулах хэлбэр</string>
+    <string name="clock_metrics_displays">Текст,Цагираг,Цагираг + шошго</string>
+    <string name="clock_metrics_ring_width">Цагиргийн зузаан</string>
+    <string name="clock_metrics_hint">Гэрэлтүүлэг, дууны хэмжээ, батерейны шинэ блокийг нэмэх товчоор нэмнэ. Тэдгээр нь ойролцоогоор секунд тутам шинэчлэгддэг. Текст горим нь блокийн бүх ердийн удирдлагыг ашиглана; цагираг горим нь байрлал, хэмжээ, өнгө, тунгалалт, эргэлт, цагиргийн зузааныг мөн ашиглана.</string>
+</resources>

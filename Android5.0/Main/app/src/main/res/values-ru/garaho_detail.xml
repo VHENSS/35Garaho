@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="detail_month_fmt">‹ %1$s ›   (* / #)</string>
+    <string name="detail_today">Сегодня</string>
+    <string name="detail_tomorrow">Завтра</string>
+    <string name="detail_yesterday">Вчера</string>
+    <string name="detail_in_days">Через %1$d дней</string>
+    <string name="detail_days_ago">%1$d дней назад</string>
+    <string name="detail_agenda">События</string>
+    <string name="detail_view_agenda">Показать события дня</string>
+    <string name="detail_refresh">Обновить события</string>
+    <string name="detail_no_events">Нет событий</string>
+    <string name="detail_empty_hint">0 Сегодня · Левая софт-клавиша: Календарь</string>
+    <string name="detail_all_day">Весь день</string>
+    <string name="detail_prev_month">* Предыдущий месяц</string>
+    <string name="detail_next_month"># Следующий месяц</string>
+    <string name="detail_system_calendar">Системный календарь</string>
+    <string name="detail_back">Назад</string>
+</resources>

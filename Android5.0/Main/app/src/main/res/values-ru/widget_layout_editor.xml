@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="wle_whole">Весь виджет</string>
+    <string name="wle_reset_layout">Сбросить макет</string>
+    <string name="wle_reset_done">Макет сброшен</string>
+</resources>

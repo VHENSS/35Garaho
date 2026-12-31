@@ -1,0 +1,205 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+<string name="r7_35garaho_settings" formatted="false">Настройки 35Garaho</string>
+
+<string name="r7_64_local_presets" formatted="false">Локальные шаблоны макета и оформления</string>
+
+<string name="r7_app_drawer" formatted="false">Список приложений</string>
+
+<string name="r7_app_open_close_motion_mask_color" formatted="false">Анимация открытия и маска</string>
+
+<string name="r7_appearance_theme" formatted="false">Оформление и тема</string>
+
+<string name="r7_apply_preset_3x4_app_first" formatted="false">Шаблон: Сначала приложения</string>
+
+<string name="r7_apply_preset_3x4_clock_first" formatted="false">Шаблон: Сначала часы</string>
+
+<string name="r7_apply_preset_minimal_transparent" formatted="false">Шаблон: Минимал прозрачный</string>
+
+<string name="r7_back" formatted="false">Назад</string>
+
+<string name="r7_backup_language" formatted="false">Резервное копирование и перенос</string>
+
+<string name="r7_backup_migration_presets" formatted="false">Резервное копирование и перенос</string>
+
+<string name="r7_classic_settings_panel_language_more" formatted="false">Classic Settings Panel (Language &amp; more)</string>
+
+<string name="r7_clock_layout_editor" formatted="false">Макет часов</string>
+
+<string name="r7_columns_1_8" formatted="false">Столбцы (1–8)</string>
+
+<string name="r7_combo" formatted="false">Комбо (*+#)</string>
+
+<string name="r7_control_center" formatted="false">Центр управления</string>
+
+<string name="r7_default_view" formatted="false">Default View</string>
+
+<string name="r7_desktop_layout" formatted="false">Макет главного экрана</string>
+
+<string name="r7_digit_direct_launch" formatted="false">Запуск сразу по цифрам</string>
+
+<string name="r7_disable_all_animations" formatted="false">Отключить все анимации</string>
+
+<string name="r7_disable_window_rounded_corners_legacy" formatted="false">Disable Window Rounded Corners (Legacy)</string>
+
+<string name="r7_double_ok" formatted="false">Двойной OK</string>
+
+<string name="r7_dual" formatted="false">Двойной</string>
+
+<string name="r7_dynamic_color" formatted="false">Динамический цвет</string>
+
+<string name="r7_enable_keypad_lock_screen_non_security" formatted="false">Клавишная блокировка</string>
+
+<string name="r7_flat" formatted="false">Плоский</string>
+
+<string name="r7_focus_navigation" formatted="false">Навигация и перемещение фокуса</string>
+
+<string name="r7_focus_navigation_2" formatted="false">Навигация и перемещение фокуса</string>
+
+<string name="r7_focus_color" formatted="false">Цвет фокуса</string>
+
+<string name="r7_focus_color_rgb_hex" formatted="false">Цвет фокуса</string>
+
+<string name="r7_focus_style_navigation" formatted="false">Стиль фокуса (8)</string>
+
+<string name="r7_focus_style_0_7" formatted="false">Стиль фокуса (8)</string>
+
+<string name="r7_focus_style" formatted="false">Стиль фокуса (8)</string>
+
+<string name="r7_follow_system" formatted="false">Как в системе</string>
+
+<string name="r7_glass" formatted="false">Глассморфизм</string>
+
+<string name="r7_grid" formatted="false">Сетка</string>
+
+<string name="r7_grid_presets" formatted="false">Шаблон сетки</string>
+
+<string name="r7_grid_columns" formatted="false">Столбцы сетки списка</string>
+
+<string name="r7_hidden" formatted="false">Скрытый</string>
+
+<string name="r7_hidden_apps_manager" formatted="false">Управление скрытыми приложениями</string>
+
+<string name="r7_hide_all_icons_text_only" formatted="false">Скрыть все значки (только текст)</string>
+
+<string name="r7_hide_ui_full_screen_live_preview" formatted="false">Полноэкранный предпросмотр</string>
+
+<string name="r7_icon_label_opacity" formatted="false">Значки и подписи</string>
+
+<string name="r7_icon_pack_shapes" formatted="false">Наборы, форма и размер значков</string>
+
+<string name="r7_jp_gojuon_mode_0_2" formatted="false">Режим годзюон (JP)</string>
+
+<string name="r7_keypad_unlock_method" formatted="false">Способ разблокировки</string>
+
+<string name="r7_keys_interaction" formatted="false">Клавиши и панель софт-клавиш</string>
+
+<string name="r7_keys_softkeys" formatted="false">Клавиши и панель софт-клавиш</string>
+
+<string name="r7_landscape" formatted="false">Альбом</string>
+
+<string name="r7_layout" formatted="false">Макет</string>
+
+<string name="r7_learn_left_bottom_softkey" formatted="false">Обучение: нижняя левая клавиша</string>
+
+<string name="r7_learn_right_bottom_softkey" formatted="false">Обучение: нижняя правая клавиша</string>
+
+<string name="r7_list" formatted="false">Список</string>
+
+<string name="r7_live_preview" formatted="false">Предпросмотр</string>
+
+<string name="r7_lock_screen_wizard" formatted="false">Экран блокировки</string>
+
+<string name="r7_long_ok" formatted="false">Долгий OK</string>
+
+<string name="r7_low_perf" formatted="false">Лёгкий</string>
+
+<string name="r7_low_spec_performance_mode" formatted="false">Облегчённый режим работы</string>
+
+<string name="r7_modern" formatted="false">Современная</string>
+
+<string name="r7_motion_smoothness" formatted="false">Движение и плавность</string>
+
+<string name="r7_notifications_controls_lock_screen" formatted="false">Уведомления и управление</string>
+
+<string name="r7_numeric_keys_status_bar" formatted="false">Скрыть строку состояния</string>
+
+<string name="r7_oem_key_profile_4" formatted="false">Профиль клавиш устройства</string>
+
+<string name="r7_off" formatted="false">ВЫКЛ</string>
+
+<string name="r7_ok_l_r" formatted="false">OK / L-R</string>
+
+<string name="r7_on" formatted="false">ВКЛ</string>
+
+<string name="r7_opacity" formatted="false">Непрозрачность</string>
+
+<string name="r7_open_full_screen_control_center" formatted="false">Открыть Центр управления</string>
+
+<string name="r7_open_live_key_tester" formatted="false">Открыть тест клавиш</string>
+
+<string name="r7_permissions_diagnostics" formatted="false">Разрешения и диагностика</string>
+
+<string name="r7_portrait" formatted="false">Портрет</string>
+
+<string name="r7_quad" formatted="false">Четырёхкнопочный</string>
+
+<string name="r7_quick_live_preview" formatted="false">Предпросмотр</string>
+
+<string name="r7_re_run_8_step_setup_wizard" formatted="false">Повторить мастер из 8 шагов</string>
+
+<string name="r7_relief" formatted="false">Неоморфизм</string>
+
+<string name="r7_reset" formatted="false">Сброс</string>
+
+<string name="r7_reset_all_settings" formatted="false">Сбросить ВСЕ настройки</string>
+
+<string name="r7_reset_key_defaults" formatted="false">Сбросить настройки клавиш</string>
+
+<string name="r7_rows_1_8" formatted="false">Строк на экран (1–8)</string>
+
+<string name="r7_screen_orientation_portrait_default" formatted="false">Ориентация экрана</string>
+
+<string name="r7_show_numeric_badges" formatted="false">Show Numeric Badges</string>
+
+<string name="r7_softkey_bar_mode" formatted="false">Режим нижней панели клавиш</string>
+<string name="r7_softkey_auto_hide_idle" formatted="false">Скрывать панель при простое</string>
+
+<string name="r7_sorting" formatted="false">Сорт.</string>
+
+<string name="r7_standard" formatted="false">Стандарт</string>
+
+<string name="r7_style" formatted="false">Style </string>
+
+<string name="r7_swap_status_bar_short_long_ok" formatted="false">Поменять OK/долгий OK в строке</string>
+
+<string name="r7_system_permissions" formatted="false">Разрешения</string>
+
+<string name="r7_system_language_backup" formatted="false">Система и резервное копирование</string>
+
+<string name="r7_text_icons" formatted="false">Значки и подписи</string>
+
+<string name="r7_text_shadow" formatted="false">Тень текста</string>
+
+<string name="r7_text_stroke" formatted="false">Обводка текста</string>
+
+<string name="r7_theme" formatted="false">Тема</string>
+
+<string name="r7_theme_icons" formatted="false">Тема и акцент</string>
+
+<string name="r7_theme_material_wallpaper" formatted="false">Стиль темы и обои</string>
+
+<string name="r7_tile_background_opacity_0_transparent" formatted="false">Фон и прозрачность плиток</string>
+
+<string name="r7_tile_transparency_3_layer_style" formatted="false">Прозрачность и слои плитки</string>
+
+<string name="r7_tiles_corners" formatted="false">Форма и скругления</string>
+
+<string name="r7_undo" formatted="false">Отменить</string>
+
+<string name="r7_undone" formatted="false">Отменено</string>
+
+<string name="r7_weather_location_source_6_sources" formatted="false">Источник погоды и город</string>
+
+<string name="r7_widgets_tiles" formatted="false">Виджеты главного экрана</string>
+</resources>

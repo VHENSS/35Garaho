@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="board_mode">ئۈستەل يۈزى ھالىتى</string>
+    <string name="board_regular">ئادەتتىكى</string>
+    <string name="board_infinite">چەكسىز بوشلۇق</string>
+    <string name="board_regular_hint">توغرىسىغا سىيرىلىدۇ. پەقەت سول ۋە ئوڭ چەتتە قايتىدۇ.</string>
+    <string name="board_space_hint">سول ئۈستى بۇلۇڭدىن ئوڭغا ۋە تۆۋەنگە كېڭىيىدۇ. بەتلەر ئىككى ئوققا توغرىلىنىدۇ. ئۇنى تاقىسىڭىز ئەركىن يۆتكىلىدۇ. سىيرىش تېزلەتمىسى ۋە ئاپتوماتىك تولدۇرۇش توختىتىلىدۇ. بوش يەرنى ئۇزۇن بېسىپ تەڭشەكنى ئېچىڭ ياكى باش بەت دائىرىسىنى تاللاڭ. ئاندىن تۆت تەرەپكە كېڭەيتىپ باش بەت كۇنۇپكىسى بىلەن قايتالايسىز.</string>
+    <string name="board_set_space_home">نۆۋەتتىكى كۆرۈنۈشنى باش بەت قىلىش</string>
+    <string name="board_reset_space_home">ئەسلى باش بەتنى ئەسلىگە قايتۇرۇش</string>
+    <string name="board_reset_space_confirm">باش بەتنى سول ئۈستى بۇلۇڭغا قايتۇرۇپ ئەسلى سىيرىلىش دائىرىسىنى ئەسلىگە قايتۇرامسىز؟</string>
+    <string name="board_space_home_saved">باش بەت دائىرىسى ساقلاندى</string>
+    <string name="board_space_home_reset">باش بەت ئەسلىگە قايتۇرۇلدى</string>
+    <string name="board_choose_space_home">باش بەت دائىرىسىنى تاللاش</string>
+    <string name="board_space_home_hint">كاتەكچىنى مۇقىم رامكا ئاستىدا سۆرەڭ. جەزملەشتۈرگەندىن كېيىن تۆت تەرەپكە كېڭەيتەلەيسىز.</string>
+    <string name="board_go_space_home">باش بەتكە قايتىش</string>
+    <string name="board_space_home_invalid">ئاز دېگەندە بىر كاھىش بولۇشى كېرەك. رامكىنىڭ ھېچبىر چېتى كاھىشنى كېسىپ ئۆتمەيدىغان قىلىپ تاللانمىنى يۆتكەڭ.</string>
+    <string name="board_custom_home">ئىختىيارى باش بەت دائىرىسى</string>
+    <string name="board_home_x">باشلىنىش ستونى (X)</string>
+    <string name="board_home_y">باشلىنىش قۇرى (Y)</string>
+    <string name="board_space_gestures">چەكسىز بوشلۇقتا يۇقىرىغا، تۆۋەنگە ۋە ئوڭ چەتتىن سىيرىش تېزلەتمىلىرى توختايدۇ. ئەپلەرنى كۆرۈش ئۈچۈن تارتما كاھىشىنى چېكىڭ. بوش يەرنى ئۇزۇن بېسىپ تەڭشەكنى ئېچىڭ. ئادەتتىكى ھالەتتە ئەسلى قول ئىشارىتى تەڭشىكى ئەسلىگە كېلىدۇ.</string>
+</resources>

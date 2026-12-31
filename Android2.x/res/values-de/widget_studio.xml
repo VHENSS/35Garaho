@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="widget_studio_title">Darstellung &amp; Interaktion</string>
+    <string name="widget_studio_hint">Stelle ein, wie diese Komponente aussieht und was ein Tipp bewirkt. Anpassungen wirken live.</string>
+    <string name="widget_studio_open_app">App öffnen</string>
+    <string name="widget_studio_appearance">Inhaltstransformation</string>
+    <string name="widget_studio_scale">Inhaltsskalierung</string>
+    <string name="widget_studio_dx">Horizontaler Versatz</string>
+    <string name="widget_studio_dy">Vertikaler Versatz</string>
+    <string name="widget_studio_padding">Innenabstand…</string>
+    <string name="widget_studio_size">Kachelgröße</string>
+    <string name="widget_studio_edit_content">Inhalt / Schaltflächen bearbeiten</string>
+    <string name="widget_studio_reset">Skalierung, Versatz und Tipp-Ziel zurücksetzen</string>
+    <string name="widget_studio_reset_done">Komponentenstandard wiederhergestellt</string>
+    <string name="widget_studio_chooser_title">Tipp-Aktion · %1$s</string>
+    <string name="widget_studio_chooser_hint">Wähle, was ein Tipp auf diese Komponente bewirkt. „Automatisch“ empfiehlt eine installierte App und fällt auf einen Systemeintrag zurück.</string>
+    <string name="widget_studio_open_none">Keine Aktion</string>
+    <string name="widget_studio_installed_apps">Installierte Apps</string>
+    <string name="widget_studio_no_apps">Keine installierten Apps verfügbar</string>
+    <string name="widget_studio_open_auto">Automatisch · %1$s</string>
+    <string name="widget_studio_open_auto_none">Automatisch · keine passende App</string>
+    <string name="widget_studio_system_alarm">Systemwecker</string>
+    <string name="widget_studio_system_calendar">Systemkalender</string>
+    <string name="widget_studio_system_weather">Wetter-Websuche</string>
+    <string name="widget_studio_system_settings">Systemeinstellungen</string>
+</resources>

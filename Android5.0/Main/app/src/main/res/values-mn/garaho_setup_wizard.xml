@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="wiz2_title_mode">35Garaho-д тавтай морил</string>
+    <string name="wiz2_lead_mode">Хэрхэн эхлэхээ сонгоно. Бүх тохиргоог дараа нь нарийн тохируулж болно.</string>
+    <string name="wiz2_title_keys">Төхөөрөмж ба товч</string>
+    <string name="wiz2_lead_keys">Энэ төхөөрөмжийн товчны ажиллагааг сонгоно. Анхдагч тохиргоо нь ихэнх эвхдэг утсанд тохирно.</string>
+    <string name="wiz2_title_home">Үүрийн дэлгэцийн байрлал</string>
+    <string name="wiz2_lead_home">Таны товчлуурт тохирох хавтангийн торыг сонгоно.</string>
+    <string name="wiz2_title_tiles">Хавтангийн хэв маяг</string>
+    <string name="wiz2_lead_tiles">Хавтангийн дэвсгэрийн харагдах хэмжээг сонгоно.</string>
+    <string name="wiz2_title_launcher">Анхдагч үүрийн апп</string>
+    <string name="wiz2_title_permissions">Зөвшөөрөл</string>
+    <string name="wiz2_title_demo">Товчнуудаа туршиж үзэх</string>
+    <string name="wiz2_lead_demo">Чиглэл товч болон OK-г дарж хариу үйлдлийг харна уу.</string>
+    <string name="wiz2_title_ready">Бэлэн боллоо</string>
+    <string name="wiz2_lead_ready">Бүх тохиргоо дууссан. Дараа нь Тохиргооноос өөрчилж болно.</string>
+    <string name="wiz2_lead_language">35Garaho-д ашиглах хэлийг сонгоно. Дараа нь сольж болно.</string>
+    <string name="wiz2_back">Буцах</string>
+    <string name="wiz2_continue">Үргэлжлүүлэх</string>
+    <string name="wiz2_start">35Garaho-г ашиглаж эхлэх</string>
+    <string name="wiz2_section_device">Төхөөрөмж</string>
+    <string name="wiz2_section_keys">Товч</string>
+    <string name="wiz2_section_profile">Товчны профайл</string>
+    <string name="wiz2_softkey_layout">Зөөлөн товчийн зохион байгуулалт</string>
+    <string name="wiz2_key_learning">Хөтөлбөртэй товч сургалт</string>
+    <string name="wiz2_key_learning_detail">LT, RT, LB, RB болон Арилгах товчийг дарааллаар сурна.</string>
+    <string name="wiz2_continue_home">Үргэлжлүүлэх: үүрийн дэлгэцийн байрлал</string>
+    <string name="wiz2_language_keep">Одоогийн хэлийг үлдээх</string>
+    <string name="wiz2_language_change">Хэл солих</string>
+    <string name="wiz2_demo_pressed">Дарсан товч</string>
+    <string name="wiz2_demo_waiting">Товч хүлээж байна…</string>
+    <string name="wiz2_demo_try_ok">OK товчийг турших</string>
+</resources>

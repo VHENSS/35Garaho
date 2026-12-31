@@ -1,0 +1,26 @@
+<resources>
+    <string name="about_tag">100% 實體按鍵操作的摺疊機直式磁貼桌面。</string>
+    <string name="about_intro">專為摺疊按鍵手機與無觸控實體鍵 Android 手機打造的純磁貼桌面。支援單頁直向捲動、預設 3×4 格線、三層獨立透明度、動態軟鍵列、全螢幕控制中心與 .vhlbackup 備份自動遷移。</string>
+    <string name="about_free">免費使用，無廣告、無追蹤，不在後臺收集使用資料，也不提供雲同步。</string>
+    <string name="about_permission">隱私與許可權</string>
+    <string name="about_calendar">讀取日曆用於在本機顯示日程。鬧鐘磁貼讀取下一個系統鬧鐘並開啟時鐘應用。</string>
+    <string name="about_location">可選的單次定位用於設定天氣地點。城市搜尋詞發給 Open-Meteo，查詢天氣時將所選地區或座標發給對應的天氣服務。</string>
+    <string name="about_private">自定義網址、請求頭與 API 金鑰僅儲存在本機。舊版佈局 JSON 備份不包含它們；僅在細粒度 .vhlbackup 中勾選敏感 BYOK 項時才會打包。請求時，憑據只發給你選擇的天氣服務。請使用可信的 HTTPS 地址。</string>
+    <string name="about_music">可選的通知使用權用於查詢活躍媒體會話、顯示專輯資訊與封面、控制播放。不儲存通知正文。</string>
+    <string name="about_controls">修改系統設定許可權用於調節螢幕亮度。音量按鍵調整媒體音量或靜音。</string>
+    <string name="about_files">透過系統檔案選擇器讀取你選定的字型、桌布、圖示和佈局檔案。已安裝應用的名稱和圖示均在本機讀取。</string>
+    <string name="about_weather">天氣資料</string>
+    <string name="about_attribution">Open-Meteo 資料按 CC BY 4.0 提供，其免費 API 供非商業使用；商業使用前請先查看其條款。日本境內的地點僅允許使用日本氣象廳（JMA）作為預報來源。氣象廳預報從官方網站在不改動的情況下原文轉載；顯示目前狀況時，會與預報分開標明為氣象廳 AMeDAS 實況觀測。氣象廳預報僅涵蓋日本。數值不做插值、平均或與其他來源混合；缺少的數值維持為「—」。出典：気象庁ホームページ (https://www.jma.go.jp/)</string>
+    <string name="about_terms">日本氣象廳資料使用條款</string>
+    <string name="about_repo">GitHub 專案主頁</string>
+    <string name="about_unpublished">授權與再散布資訊請以隨附的 LICENSE 檔案和專案倉庫為準。</string>
+    <string name="about_project">專案與許可</string>
+    <string name="about_license">授權與再散布</string>
+    <string name="about_status">35Garaho 是獨立專案。授權與再散布資訊以隨附的 LICENSE 檔案和專案倉庫為準。</string>
+    <string name="about_font">VHENSSans 為作者原創字型，其版權由作者單獨持有，與原始碼許可分開；再分發字型需另行許可。</string>
+    <string name="about_icons">支援第三方圖示包格式，圖示版權歸各自創作者所有。</string>
+    <string name="about_third">第三方開源元件許可</string>
+    <string name="about_dependencies">以下列出執行時依賴與版本。此處的 Apache 許可僅對應所列元件。</string>
+    <string name="about_independent">35Garaho 是獨立專案，與任何公司均無隸屬、贊助或背書關係。</string>
+    <string name="about_weather_disclaimer">天氣資料來自第三方公開或使用者設定的資料來源，其準確性、完整性與可用性不作保證；請勿將其作為災害性天氣預警或安全決策的唯一依據。</string>
+</resources>

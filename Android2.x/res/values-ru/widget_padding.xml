@@ -1,0 +1,7 @@
+<resources>
+    <string name="widget_padding_title">Внутренние поля виджета</string>
+    <string name="widget_padding_hint">Поля задают отступ содержимого виджета от краёв плитки. Настройте каждый виджет отдельно или свяжите его с другим виджетом одним касанием, чтобы общие поля применялись сразу к обоим.</string>
+    <string name="widget_padding_independent">Независимые поля</string>
+    <string name="widget_padding_follow">Следовать: %1$s</string>
+    <string name="widget_padding_following">Применяются поля %1$s. Они используются в реальном времени; выберите «Независимые поля», чтобы настроить собственные значения этого виджета.</string>
+</resources>

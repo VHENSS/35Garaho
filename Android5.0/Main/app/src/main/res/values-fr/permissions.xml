@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="perm_title">Autorisations et accès</string>
+    <string name="perm_summary_counts">%1$d / %2$d autorisations facultatives accordées</string>
+    <string name="perm_summary_all_granted">Toutes les %1$d autorisations facultatives accordées</string>
+    <string name="perm_status_denied">Non accordée</string>
+</resources>

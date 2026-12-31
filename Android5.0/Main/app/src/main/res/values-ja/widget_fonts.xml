@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="widget_fonts_title">パーツ別フォント</string>
+    <string name="widget_fonts_intro">テキストの役割ごとに全体フォントと別の書体を選べます。未設定のパーツは全体フォントに従います。</string>
+    <string name="widget_fonts_clock_note">時計の書体・太さ・サイズは、時計エディターでブロックごとに設定します。</string>
+    <string name="widget_fonts_calendar">カレンダー</string>
+    <string name="widget_fonts_weather">天気</string>
+    <string name="widget_fonts_alarm">アラーム</string>
+    <string name="widget_fonts_music">音楽</string>
+    <string name="widget_fonts_cal_title">タイトル</string>
+    <string name="widget_fonts_cal_weekday">曜日</string>
+    <string name="widget_fonts_cal_day">日付</string>
+    <string name="widget_fonts_cal_agenda">予定</string>
+    <string name="widget_fonts_wx_value">気温</string>
+    <string name="widget_fonts_wx_city">場所</string>
+    <string name="widget_fonts_wx_status">天気の状態</string>
+    <string name="widget_fonts_wx_details">詳細と予報</string>
+    <string name="widget_fonts_alarm_time">時刻</string>
+    <string name="widget_fonts_alarm_weekday">曜日</string>
+    <string name="widget_fonts_alarm_countdown">カウントダウン</string>
+    <string name="widget_fonts_music_caption">音楽テキスト</string>
+    <string name="widget_fonts_follow">全体フォントに従う</string>
+    <string name="widget_fonts_builtin">VHENSSans</string>
+    <string name="widget_fonts_sans">システムのサンセリフ</string>
+    <string name="widget_fonts_serif">システムのセリフ</string>
+    <string name="widget_fonts_mono">システムの等幅</string>
+    <string name="widget_fonts_imported">読み込んだフォント</string>
+    <string name="widget_fonts_imported_missing">フォントが読み込まれていません（全体フォントを使用）</string>
+</resources>

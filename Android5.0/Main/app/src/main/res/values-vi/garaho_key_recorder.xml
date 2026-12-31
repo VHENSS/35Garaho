@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="key_recorder_section">Ghi phím</string>
+    <string name="key_recorder_description">Ghi phím vật lý cho hành động này. Giữ phím để ghi liên kết nhấn giữ; Ctrl, Alt, Shift và Meta được ghi cùng tổ hợp.</string>
+    <string name="key_recorder_default_tag">Mặc định thiết bị</string>
+    <string name="key_recorder_custom_tag">Tùy chỉnh</string>
+    <string name="key_recorder_capture_title">Nhấn phím bất kỳ</string>
+    <string name="key_recorder_capture_hint">Nhấn một phím vật lý. Giữ %1$d ms để ghi liên kết nhấn giữ. Quay lại để hủy.</string>
+    <string name="key_recorder_capture_waiting">Đang chờ phím…</string>
+    <string name="key_recorder_modifier_only">Chỉ phím bổ trợ — giữ phím rồi nhấn một phím khác.</string>
+    <string name="key_recorder_short_press">Nhấn ngắn</string>
+    <string name="key_recorder_long_press">Nhấn giữ</string>
+    <string name="key_recorder_technical">Mã phím %1$d · mã quét %2$d</string>
+    <string name="key_recorder_scan_only">Mã quét %1$d</string>
+    <string name="key_recorder_action_record">Ghi phím</string>
+    <string name="key_recorder_action_clear">Xóa liên kết tùy chỉnh</string>
+    <string name="key_recorder_action_reset">Đặt lại về mặc định thiết bị</string>
+    <string name="key_recorder_action_save">Lưu và áp dụng</string>
+    <string name="key_recorder_action_abort">Hủy ghi</string>
+    <string name="key_recorder_soft_record">Ghi</string>
+    <string name="key_recorder_notice_captured">Đã ghi %1$s</string>
+    <string name="key_recorder_notice_same">Đã đặt là %1$s</string>
+    <string name="key_recorder_notice_rejected">%1$s được dành cho điều khiển ghi phím. Hãy nhấn phím khác.</string>
+    <string name="key_recorder_notice_conflict_other">Đã gán cho «%1$s». Hãy xóa hành động đó trước hoặc nhấn phím khác.</string>
+    <string name="key_recorder_notice_conflict_nav">%1$s đang được dùng cho điều hướng một phím. Hãy tắt trước hoặc nhấn phím khác.</string>
+    <string name="key_recorder_notice_aborted">Đã hủy ghi.</string>
+    <string name="key_recorder_notice_cleared">Đã xóa liên kết tùy chỉnh; mặc định thiết bị được áp dụng.</string>
+    <string name="key_recorder_notice_nothing_clear">Đang dùng mặc định thiết bị.</string>
+    <string name="key_recorder_notice_reset">Tất cả gán lại đã đặt về mặc định thiết bị. Lưu để áp dụng.</string>
+    <string name="key_recorder_notice_inactive">Gán lại không hoạt động khi chọn preset điện thoại gập Nhật Bản. Phím đã ghi sẽ có hiệu lực sau khi chuyển sang preset thiết bị khác.</string>
+    <string name="key_recorder_hint_edit">Lên/Xuống: chọn · OK: thực hiện · Quay lại: hủy · Cảm ứng: chạm</string>
+    <string name="key_recorder_mod_ctrl">Ctrl</string>
+    <string name="key_recorder_mod_alt">Alt</string>
+    <string name="key_recorder_mod_shift">Shift</string>
+    <string name="key_recorder_mod_meta">Meta</string>
+    <string name="key_recorder_mod_sym">Sym</string>
+    <string name="key_recorder_mod_fn">Fn</string>
+</resources>

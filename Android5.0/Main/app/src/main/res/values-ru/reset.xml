@@ -1,0 +1,12 @@
+<resources>
+    <string name="reset_default">Восстановить значения по умолчанию</string>
+    <string name="reset_all">Все настройки главного экрана</string>
+    <string name="reset_shadow">Тени и блики</string>
+    <string name="reset_grid">Только сетка и отступы</string>
+    <string name="reset_question">Восстановить значения по умолчанию для этого раздела? Остальные настройки останутся без изменений.</string>
+    <string name="neo_shadow">Интенсивность тени</string>
+    <string name="neo_gloss">Интенсивность блика</string>
+    <string name="neo_custom">Свой</string>
+    <string name="reset_theme">Восстановить тему по умолчанию</string>
+    <string name="reset_lights">Восстановить тени и блики по умолчанию</string>
+</resources>

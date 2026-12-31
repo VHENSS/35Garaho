@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="widget_host_add">添加第三方小组件</string>
+    <string name="widget_host_experimental">第三方小组件可像普通磁贴一样移动、调整大小和移除，小组件自身按钮可交互。部分小组件可能无法正常渲染。</string>
+    <string name="widget_host_failed">无法添加小组件</string>
+    <string name="widget_host_tile">应用小组件 · %1$s</string>
+</resources>

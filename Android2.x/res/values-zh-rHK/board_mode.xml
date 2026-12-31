@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="board_mode">桌面模式</string>
+    <string name="board_regular">一般</string>
+    <string name="board_infinite">無限空間</string>
+    <string name="board_regular_hint">桌面只會水平捲動，僅左右邊緣會回彈。</string>
+    <string name="board_space_hint">從左上角向右、向下延伸。開啟分頁可沿兩軸吸附，關閉後自由滑動。暫停滑動捷徑和自動補位。長按空白處可開啟設定或選擇首頁範圍，選定後可向四周擴展，按首頁鍵回到選取範圍。</string>
+    <string name="board_set_space_home">將目前畫面設為首頁</string>
+    <string name="board_reset_space_home">還原初始首頁</string>
+    <string name="board_reset_space_confirm">要將首頁還原至左上角，並還原初始滑動範圍嗎？</string>
+    <string name="board_space_home_saved">已儲存首頁範圍</string>
+    <string name="board_space_home_reset">已還原初始首頁</string>
+    <string name="board_choose_space_home">選擇首頁範圍</string>
+    <string name="board_space_home_hint">拖曳畫面調整首頁範圍，選框與網格行列數一致。確認後可向四周擴展。</string>
+    <string name="board_go_space_home">返回首頁</string>
+    <string name="board_space_home_invalid">範圍內須有磁貼，四邊不能切過磁貼。請移動選取範圍。</string>
+    <string name="board_custom_home">自訂首頁範圍</string>
+    <string name="board_home_x">首頁起始欄 (X)</string>
+    <string name="board_home_y">首頁起始列 (Y)</string>
+    <string name="board_space_gestures">無限空間會暫停向上、向下和從右邊緣向內滑的捷徑。點選抽屜磁貼開啟應用程式列表，長按空白處進入設定。切回一般模式會還原原有手勢設定。</string>
+</resources>

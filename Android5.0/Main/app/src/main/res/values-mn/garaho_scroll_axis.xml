@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="scroll_axis_home_direction">Нүүр дэлгэцийн гүйлгэх чиглэл</string>
+    <string name="scroll_axis_drawer_direction">Аппын шүдвийн гүйлгэх чиглэл</string>
+    <string name="scroll_axis_down">Хязгааргүй доош</string>
+    <string name="scroll_axis_right">Хязгааргүй баруун</string>
+</resources>

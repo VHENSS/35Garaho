@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="key_recorder_section">Grabación de tecla</string>
+    <string name="key_recorder_description">Graba la tecla física de esta acción. Mantén pulsada una tecla para una asignación de pulsación larga; Ctrl, Alt, Shift y Meta se capturan con la combinación.</string>
+    <string name="key_recorder_default_tag">Preajuste del dispositivo</string>
+    <string name="key_recorder_custom_tag">Personalizada</string>
+    <string name="key_recorder_capture_title">Pulsa cualquier tecla</string>
+    <string name="key_recorder_capture_hint">Pulsa una tecla física. Mantén %1$d ms para grabar una pulsación larga. Atrás cancela.</string>
+    <string name="key_recorder_capture_waiting">Esperando una tecla…</string>
+    <string name="key_recorder_modifier_only">Solo modificadores: mantén pulsada y pulsa una tecla.</string>
+    <string name="key_recorder_short_press">Pulsación corta</string>
+    <string name="key_recorder_long_press">Pulsación larga</string>
+    <string name="key_recorder_technical">Código de tecla %1$d · código de escaneo %2$d</string>
+    <string name="key_recorder_scan_only">Código de escaneo %1$d</string>
+    <string name="key_recorder_action_record">Grabar tecla</string>
+    <string name="key_recorder_action_clear">Borrar asignación personalizada</string>
+    <string name="key_recorder_action_reset">Restablecer preajustes del dispositivo</string>
+    <string name="key_recorder_action_save">Guardar y aplicar</string>
+    <string name="key_recorder_action_abort">Cancelar grabación</string>
+    <string name="key_recorder_soft_record">Grabar</string>
+    <string name="key_recorder_notice_captured">Grabada %1$s</string>
+    <string name="key_recorder_notice_same">Ya está configurada como %1$s</string>
+    <string name="key_recorder_notice_rejected">%1$s está reservada para los controles de grabación. Pulsa otra tecla.</string>
+    <string name="key_recorder_notice_conflict_other">Ya está asignada a «%1$s». Borra antes esa acción o pulsa otra tecla.</string>
+    <string name="key_recorder_notice_conflict_nav">%1$s se usa para la navegación con una sola tecla. Desactívala primero o pulsa otra tecla.</string>
+    <string name="key_recorder_notice_aborted">Grabación cancelada.</string>
+    <string name="key_recorder_notice_cleared">Asignación personalizada borrada; se aplica el preajuste del dispositivo.</string>
+    <string name="key_recorder_notice_nothing_clear">Ya se está usando el preajuste del dispositivo.</string>
+    <string name="key_recorder_notice_reset">Todas las reasignaciones volvieron a los preajustes del dispositivo. Guarda para aplicar.</string>
+    <string name="key_recorder_notice_inactive">La reasignación no está activa con el preajuste de móvil plegable japonés. Las teclas grabadas se aplicarán tras cambiar a otro preajuste de dispositivo.</string>
+    <string name="key_recorder_hint_edit">Arriba/Abajo: elegir · OK: ejecutar · Atrás: cancelar · Táctil: tocar</string>
+    <string name="key_recorder_mod_ctrl">Ctrl</string>
+    <string name="key_recorder_mod_alt">Alt</string>
+    <string name="key_recorder_mod_shift">Mayús</string>
+    <string name="key_recorder_mod_meta">Meta</string>
+    <string name="key_recorder_mod_sym">Sym</string>
+    <string name="key_recorder_mod_fn">Fn</string>
+</resources>

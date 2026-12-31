@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="widget_studio_title">Darstellung &amp; Interaktion</string>
+    <string name="widget_studio_open_app">App öffnen</string>
+    <string name="widget_studio_scale">Inhaltsskalierung</string>
+    <string name="widget_studio_dx">Horizontaler Versatz</string>
+    <string name="widget_studio_dy">Vertikaler Versatz</string>
+    <string name="widget_studio_size">Kachelgröße</string>
+    <string name="widget_studio_chooser_title">Tipp-Aktion · %1$s</string>
+    <string name="widget_studio_open_none">Keine Aktion</string>
+    <string name="widget_studio_no_apps">Keine installierten Apps verfügbar</string>
+    <string name="widget_studio_open_auto">Automatisch · %1$s</string>
+    <string name="widget_studio_open_auto_none">Automatisch · keine passende App</string>
+    <string name="widget_studio_system_alarm">Systemwecker</string>
+    <string name="widget_studio_system_calendar">Systemkalender</string>
+    <string name="widget_studio_system_settings">Systemeinstellungen</string>
+</resources>

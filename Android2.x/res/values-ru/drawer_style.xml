@@ -1,0 +1,5 @@
+<resources>
+    <string name="z_rise_bottom">Подъём снизу</string>
+    <string name="z_zoom_tile">Приближение из плитки меню</string>
+    <string name="z_drawer_labels">Показывать названия приложений в меню</string>
+</resources>

@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="device_type_title">Type de téléphone</string>
+    <string name="device_type_summary">Les options de ce type de téléphone sont appliquées automatiquement.</string>
+    <string name="device_type_custom_summary">Toutes les options sont déverrouillées. Les réglages existants restent inchangés.</string>
+    <string name="device_type_garaho_flip">Téléphone à clapet japonais · 4 touches logicielles</string>
+    <string name="device_type_keypad_t9_soft">Clavier 9 touches · touches logicielles gauche / droite</string>
+    <string name="device_type_keypad_t9_no_soft">Clavier 9 touches · sans touches logicielles (tactile ou clavier)</string>
+    <string name="device_type_qwerty_dpad">Clavier complet · croix directionnelle</string>
+    <string name="device_type_qwerty_no_dpad">Clavier complet · sans croix directionnelle</string>
+    <string name="device_type_custom">Personnalisé · déverrouiller toutes les options</string>
+    <string name="device_type_section_qwerty">Options QWERTY</string>
+    <string name="device_type_section_touch">Options tactiles</string>
+    <string name="device_type_touchpad">Pavé tactile → croix directionnelle</string>
+    <string name="device_type_touch_gestures">Gestes tactiles de l’accueil</string>
+</resources>

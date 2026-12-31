@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="widget_parts_title">Éléments &amp; positions</string>
+    <string name="widget_parts_dx">Décalage horizontal</string>
+    <string name="widget_parts_dy">Décalage vertical</string>
+    <string name="widget_parts_text_size">Taille du texte</string>
+    <string name="widget_parts_reset">Réinitialiser cet élément</string>
+    <string name="widget_parts_reset_done">Disposition des éléments réinitialisée</string>
+    <string name="widget_parts_icon">Icône</string>
+    <string name="widget_parts_cover">Pochette</string>
+    <string name="widget_parts_prev">Bouton précédent</string>
+    <string name="widget_parts_play">Lecture / pause</string>
+    <string name="widget_parts_next">Bouton suivant</string>
+    <string name="widget_parts_bright_down">Réduire la luminosité</string>
+    <string name="widget_parts_bright_up">Augmenter la luminosité</string>
+    <string name="widget_parts_vol_down">Réduire le volume</string>
+    <string name="widget_parts_vol_up">Augmenter le volume</string>
+    <string name="widget_parts_mute">Couper / rétablir le son</string>
+    <string name="widget_parts_forecast">Prévision</string>
+</resources>

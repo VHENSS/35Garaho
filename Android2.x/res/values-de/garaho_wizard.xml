@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Localized 8-step Setup Wizard strings (14 locales, shared key set). -->
+<resources>
+    <string name="wizard_title_welcome">1/8 Willkommen bei 35Garaho</string>
+    <string name="wizard_title_keys">2/8 OEM-Tastenprofil und Softkeys</string>
+    <string name="wizard_title_grid">3/8 Rastervorgabe (Standard 3×4)</string>
+    <string name="wizard_title_tiles">4/8 Kachel-Transparenzstil</string>
+    <string name="wizard_title_launcher">5/8 Standard-Startbildschirm</string>
+    <string name="wizard_title_permissions">6/8 Optionale Berechtigungen</string>
+    <string name="wizard_title_guide">7/8 Grundlegende Tastenhilfe</string>
+    <string name="wizard_title_complete">8/8 Einrichtung abgeschlossen!</string>
+    <string name="wizard_desc_welcome">100 % physische Tastatur, Hochformat-Kachel-Startbildschirm für Garaho-Klapphandys. Keine Werbung, Offline zuerst.</string>
+    <string name="wizard_desc_keys">Erkanntes Profil: %1$s. Wählen Sie Ihre Tastenzuordnung oder testen Sie physische Tasten.</string>
+    <string name="wizard_desc_grid">3×4 entspricht 1:1 der Tastatur 1-9/*/0/# für sofortiges Starten.</string>
+    <string name="wizard_desc_tiles">Die eigenständige Hintergrundebene unterstützt 0 % vollständig transparente Kacheln ohne Rahmen und Schatten.</string>
+    <string name="wizard_desc_launcher">Legen Sie 35Garaho als Standard-Startbildschirm fest, damit die Home-Taste sauber zurückführt.</string>
+    <string name="wizard_desc_permissions">Alle Berechtigungen sind optional; abgelehnte Berechtigungen führen zu einer sanften Einschränkung.</string>
+    <string name="wizard_desc_guide">Startbildschirm-Standard: OK=App-Liste, langes OK=Einstellungen, Unten=Kachel wählen, Ziffern=Wählen. Auswahl: OK=Öffnen, langes OK=Menü.</string>
+    <string name="wizard_desc_complete">Beginnen Sie mit 35Garaho oder importieren Sie ein Tablet-.vhlbackup-Archiv zur automatischen Migration!</string>
+    <string name="wizard_profile_kyocera">KYOCERA (GRATINA / KYF42 - 4 Softkeys)</string>
+    <string name="wizard_profile_sharp">SHARP (AQUOS Keitai - 2 Softkeys)</string>
+    <string name="wizard_profile_fujitsu">FUJITSU / FCNT (2 Softkeys + F1–F3)</string>
+    <string name="wizard_profile_generic">Generische Android-Tastatur</string>
+    <string name="wizard_choice_continue">Weiter</string>
+    <string name="wizard_choice_key_tester">Livetest der Tasten öffnen</string>
+    <string name="wizard_grid_classic">3×4 Klassisch Garaho (empfohlen)</string>
+    <string name="wizard_grid_large">3×3 Große Kacheln</string>
+    <string name="wizard_grid_compact">4×5 Kompakt</string>
+    <string name="wizard_tile_solid">Volle Kachel (100 %)</string>
+    <string name="wizard_tile_translucent">Halbtransparente Karte (55 %)</string>
+    <string name="wizard_tile_transparent">Vollständig transparent 0 % (ohne Rahmen)</string>
+    <string name="wizard_choice_open_settings">Systemeinstellungen öffnen</string>
+    <string name="wizard_choice_next_step">Nächster Schritt</string>
+    <string name="wizard_choice_permissions">Berechtigungen und Diagnose prüfen</string>
+    <string name="wizard_choice_got_it">Verstanden → Fertig</string>
+    <string name="wizard_choice_finish">Fertig und 35Garaho starten</string>
+    <string name="wizard_choice_import">.vhlbackup importieren (automatische Migration)</string>
+    <string name="wizard_soft_skip">Überspringen</string>
+    <string name="wizard_soft_select">Auswählen</string>
+    <string name="wizard_soft_next">Weiter</string>
+    <string name="wizard_soft_done">Fertig</string>
+</resources>

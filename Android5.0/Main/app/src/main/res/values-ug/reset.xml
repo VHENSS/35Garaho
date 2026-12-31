@@ -1,0 +1,12 @@
+<resources>
+    <string name="reset_default">سۈكۈتتىكىلەرنى ئەسلىگە كەلتۈرۈش</string>
+    <string name="reset_all">بارلىق ئۈستەلئۈستى تەڭشەكلىرى</string>
+    <string name="reset_shadow">سايىلەر ۋە يورۇتۇشلار</string>
+    <string name="reset_grid">پەقەت تور ۋە ئارىلىق</string>
+    <string name="reset_question">بۇ بۆلەكنىڭ سۈكۈتتىكى قىممەتلىرى ئەسلىگە كەلتۈرۈلسۇنمۇ؟ باشقا تەڭشەكلەر ئۆز پېتى قالىدۇ.</string>
+    <string name="neo_shadow">سايە كۈچى</string>
+    <string name="neo_gloss">يورۇتۇش كۈچى</string>
+    <string name="neo_custom">ئىختىيارىي</string>
+    <string name="reset_theme">تېما سۈكۈتتىكىلىرىنى ئەسلىگە كەلتۈرۈش</string>
+    <string name="reset_lights">سايە ۋە يورۇتۇش سۈكۈتتىكىلىرىنى ئەسلىگە كەلتۈرۈش</string>
+</resources>

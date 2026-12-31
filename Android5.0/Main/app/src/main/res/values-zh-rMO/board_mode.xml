@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="board_mode">桌面模式</string>
+    <string name="board_infinite">無限空間</string>
+    <string name="board_set_space_home">將目前畫面設為首頁</string>
+    <string name="board_space_home_saved">已儲存首頁範圍</string>
+    <string name="board_choose_space_home">選擇首頁範圍</string>
+    <string name="board_space_home_hint">拖曳畫面調整首頁範圍，選框與網格行列數一致。確認後可向四周擴展。</string>
+    <string name="board_go_space_home">返回首頁</string>
+    <string name="board_space_home_invalid">範圍內須有磁貼，四邊不能切過磁貼。請移動選取範圍。</string>
+    <string name="board_custom_home">自訂首頁範圍</string>
+    <string name="board_home_x">首頁起始欄 (X)</string>
+    <string name="board_home_y">首頁起始列 (Y)</string>
+</resources>

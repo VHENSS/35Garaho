@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="wle_title">%1$s-ийг засварлах</string>
+    <string name="wle_hint">Тор дээрх бариулыг чирнэ үү — энэ нь тор, төв, бусад элементэд наалдана. Бариулыг дарж эсвэл дээрх жагсаалтаас элемент сонгоно уу.</string>
+    <string name="wle_snap">Тор ба элементүүдэд наалдуулах</string>
+    <string name="wle_align_tile">Хавтанд зэрэгцүүлэх</string>
+    <string name="wle_left">Зүүн</string>
+    <string name="wle_center">Төв</string>
+    <string name="wle_right">Баруун</string>
+    <string name="wle_top">Дээд</string>
+    <string name="wle_middle">Дунд</string>
+    <string name="wle_bottom">Доод</string>
+    <string name="wle_font">Энэ элементийн фонт</string>
+    <string name="wle_content">Агуулга, товч ба шилжүүлэгч…</string>
+    <string name="wle_whole">Бүх виджет</string>
+    <string name="wle_whole_hint">Бүх элементэд хамтдаа үйлчилнэ; элемент тус бүрийн шилжилт тусдаа хэвээр байна.</string>
+    <string name="wle_reset_layout">Байрлалыг сэргээх</string>
+    <string name="wle_reset_done">Байрлал сэргээгдлээ</string>
+    <string name="wle_not_drawn">Энэ элемент одоогийн хавтангийн байрлалд зурагдахгүй байна. Тохиргоо нь хадгалагдах бөгөөд агуулгын байрлал үүнийг харуулах үед хэрэгжинэ.</string>
+</resources>

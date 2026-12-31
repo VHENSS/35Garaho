@@ -1,0 +1,24 @@
+<resources>
+    <string name="native_open_style">Стиль открытия нативной анимации</string>
+    <string name="native_return_style">Стиль возврата нативной анимации</string>
+    <string name="native_icon_scale">Увеличение от значка</string>
+    <string name="native_icon_reveal">Раскрытие от значка</string>
+    <string name="native_bottom">Раскрытие снизу</string>
+    <string name="native_center">Увеличение из центра</string>
+    <string name="native_system">Системный стандартный</string>
+    <string name="native_home_return">Возврат на главный экран</string>
+    <string name="native_task_return">Переключение задач</string>
+    <string name="native_center_return">Сжатие к центру</string>
+    <string name="panel_motion_section">Настройки, управление, уведомления</string>
+    <string name="panel_open_style">Открытие панели</string>
+    <string name="panel_close_style">Закрытие панели</string>
+    <string name="native_bottom_slide">Сдвиг снизу вверх</string>
+    <string name="panel_slide_in">Сдвиг вверх</string>
+    <string name="panel_slide_out">Сдвиг вниз</string>
+    <string name="panel_zoom_in">Увеличение</string>
+    <string name="panel_zoom_out">Уменьшение</string>
+    <string name="panel_fade_in">Появление</string>
+    <string name="panel_fade_out">Затухание</string>
+    <string name="panel_side_in">Сдвиг слева</string>
+    <string name="panel_side_out">Сдвиг вправо</string>
+</resources>

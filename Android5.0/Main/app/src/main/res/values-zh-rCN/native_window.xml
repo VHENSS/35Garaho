@@ -1,0 +1,24 @@
+<resources>
+    <string name="native_open_style">原生打开样式</string>
+    <string name="native_return_style">原生返回样式</string>
+    <string name="native_icon_scale">从图标放大</string>
+    <string name="native_icon_reveal">从图标展开</string>
+    <string name="native_bottom">从底部展开</string>
+    <string name="native_center">居中放大</string>
+    <string name="native_system">系统默认</string>
+    <string name="native_home_return">向下滑出</string>
+    <string name="native_task_return">左右切换</string>
+    <string name="native_center_return">居中缩小</string>
+    <string name="panel_motion_section">设置、控制、通知与编辑 · 原生动画</string>
+    <string name="panel_open_style">面板打开样式</string>
+    <string name="panel_close_style">面板关闭样式</string>
+    <string name="native_bottom_slide">从底部滑入</string>
+    <string name="panel_slide_in">底部滑入</string>
+    <string name="panel_slide_out">底部滑出</string>
+    <string name="panel_zoom_in">放大</string>
+    <string name="panel_zoom_out">缩小</string>
+    <string name="panel_fade_in">淡入</string>
+    <string name="panel_fade_out">淡出</string>
+    <string name="panel_side_in">左侧滑入</string>
+    <string name="panel_side_out">右侧滑出</string>
+</resources>

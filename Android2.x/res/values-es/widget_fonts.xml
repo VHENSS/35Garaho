@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="widget_fonts_title">Fuentes por parte</string>
+    <string name="widget_fonts_intro">Cada rol de texto puede usar su propia tipografía, independiente de la fuente global. Las partes sin reemplazo siguen la fuente global.</string>
+    <string name="widget_fonts_clock_note">El texto del reloj se edita por bloque en el editor del reloj (familia, peso y tamaño).</string>
+    <string name="widget_fonts_calendar">Calendario</string>
+    <string name="widget_fonts_weather">Tiempo</string>
+    <string name="widget_fonts_alarm">Alarma</string>
+    <string name="widget_fonts_music">Música</string>
+    <string name="widget_fonts_cal_title">Título</string>
+    <string name="widget_fonts_cal_weekday">Días de la semana</string>
+    <string name="widget_fonts_cal_day">Números de día</string>
+    <string name="widget_fonts_cal_agenda">Agenda de eventos</string>
+    <string name="widget_fonts_wx_value">Temperatura</string>
+    <string name="widget_fonts_wx_city">Lugar</string>
+    <string name="widget_fonts_wx_status">Estado / condición</string>
+    <string name="widget_fonts_wx_details">Detalles y previsión</string>
+    <string name="widget_fonts_alarm_time">Hora</string>
+    <string name="widget_fonts_alarm_weekday">Día de la semana</string>
+    <string name="widget_fonts_alarm_countdown">Cuenta atrás</string>
+    <string name="widget_fonts_music_caption">Leyenda de música</string>
+    <string name="widget_fonts_follow">Seguir la fuente global</string>
+    <string name="widget_fonts_builtin">VHENSSans</string>
+    <string name="widget_fonts_sans">Sans-serif del sistema</string>
+    <string name="widget_fonts_serif">Serif del sistema</string>
+    <string name="widget_fonts_mono">Monospace del sistema</string>
+    <string name="widget_fonts_imported">Fuente importada</string>
+    <string name="widget_fonts_imported_missing">Fuente importada no disponible (sigue la global)</string>
+    <string name="widget_fonts_reset">Restablecer todas las fuentes por parte</string>
+    <string name="widget_fonts_pick">Elegir fuente para %1$s</string>
+</resources>

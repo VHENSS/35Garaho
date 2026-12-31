@@ -1,0 +1,11 @@
+<resources>
+    <string name="tile_layout_editor">تىك تۆتبۇلۇڭ كاتەكچە ئورۇنلاشتۇرۇش</string>
+    <string name="tile_layout_2x1">2 × 1 ئەپ كاتەكچىسى</string>
+    <string name="tile_layout_4x2">4 × 2 ئەپ كاتەكچىسى</string>
+    <string name="tile_layout_1x2">1 × 2 ئەپ كاتەكچىسى</string>
+    <string name="tile_layout_2x4">2 × 4 ئەپ كاتەكچىسى</string>
+    <string name="tile_layout_elements">سىنبەلگە,نام</string>
+    <string name="tile_layout_show_icon">سىنبەلگە كۆرسىتىش</string>
+    <string name="tile_layout_show_label">نام كۆرسىتىش</string>
+    <string name="tile_layout_max_lines">ئەڭ كۆپ قۇر</string>
+</resources>

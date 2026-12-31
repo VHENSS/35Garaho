@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="widget_fonts_title">Хэсэг тус бүрийн фонт</string>
+    <string name="widget_fonts_intro">Текстийн үүрэг бүр өөрийн фонтыг ерөнхий фонтоос хамааралгүйгээр ашиглаж болно. Өөрийн фонтгүй хэсгүүд ерөнхий фонтыг дагана.</string>
+    <string name="widget_fonts_clock_note">Цагны текстийг цагны засварлагчид блок тус бүрээр засварлана (фонтын гэр бүл, зузаан, хэмжээ).</string>
+    <string name="widget_fonts_calendar">Хуанли</string>
+    <string name="widget_fonts_weather">Цаг агаар</string>
+    <string name="widget_fonts_alarm">Сэрүүлэг</string>
+    <string name="widget_fonts_music">Хөгжим</string>
+    <string name="widget_fonts_cal_title">Гарчиг</string>
+    <string name="widget_fonts_cal_weekday">Гарагууд</string>
+    <string name="widget_fonts_cal_day">Өдрийн тоонууд</string>
+    <string name="widget_fonts_cal_agenda">Хөтөлбөр</string>
+    <string name="widget_fonts_wx_value">Температур</string>
+    <string name="widget_fonts_wx_city">Газар</string>
+    <string name="widget_fonts_wx_status">Нөхцөл / төлөв</string>
+    <string name="widget_fonts_wx_details">Дэлгэрэнгүй ба урьдчилсан мэдээ</string>
+    <string name="widget_fonts_alarm_time">Цаг</string>
+    <string name="widget_fonts_alarm_weekday">Гараг</string>
+    <string name="widget_fonts_alarm_countdown">Тооллого</string>
+    <string name="widget_fonts_music_caption">Хөгжмийн тайлбар</string>
+    <string name="widget_fonts_follow">Ерөнхий фонтыг дагах</string>
+    <string name="widget_fonts_builtin">VHENSSans</string>
+    <string name="widget_fonts_sans">Системийн sans-serif</string>
+    <string name="widget_fonts_serif">Системийн serif</string>
+    <string name="widget_fonts_mono">Системийн monospace</string>
+    <string name="widget_fonts_imported">Импортолсон фонт</string>
+    <string name="widget_fonts_imported_missing">Импортолсон фонт боломжгүй (ерөнхийг дагана)</string>
+    <string name="widget_fonts_reset">Хэсгийн бүх фонтыг сэргээх</string>
+    <string name="widget_fonts_pick">%1$s-ийн фонт сонгох</string>
+</resources>

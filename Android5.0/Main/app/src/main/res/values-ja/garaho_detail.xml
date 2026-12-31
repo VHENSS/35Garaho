@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="detail_month_fmt">‹ %1$s ›   (* / #)</string>
+    <string name="detail_today">今日</string>
+    <string name="detail_tomorrow">明日</string>
+    <string name="detail_yesterday">昨日</string>
+    <string name="detail_in_days">%1$d日後</string>
+    <string name="detail_days_ago">%1$d日前</string>
+    <string name="detail_agenda">予定</string>
+    <string name="detail_view_agenda">当日の予定を見る</string>
+    <string name="detail_refresh">予定を更新</string>
+    <string name="detail_no_events">予定はありません</string>
+    <string name="detail_empty_hint">0 で今日へ・左ソフトでカレンダー</string>
+    <string name="detail_all_day">終日</string>
+    <string name="detail_prev_month">* 前月</string>
+    <string name="detail_next_month"># 次月</string>
+    <string name="detail_system_calendar">システムカレンダー</string>
+    <string name="detail_back">戻る</string>
+</resources>

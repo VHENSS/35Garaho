@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="board_mode">Нүүр дэлгэцийн горим</string>
+    <string name="board_infinite">Хязгааргүй зай</string>
+    <string name="board_set_space_home">Энэ харагдацыг нүүр болгох</string>
+    <string name="board_space_home_saved">Нүүр хэсгийг хадгаллаа</string>
+    <string name="board_choose_space_home">Нүүр хэсгийг сонгох</string>
+    <string name="board_space_home_hint">Тогтмол хүрээнд торыг чирж тааруулна уу. Баталсны дараа дөрвөн зүгт тэлж болно.</string>
+    <string name="board_go_space_home">Нүүр рүү буцах</string>
+    <string name="board_space_home_invalid">Дор хаяж нэг хавтан багтааж, хүрээний ирмэг хавтанг огтлохгүй байхаар сонголтыг зөөнө үү.</string>
+    <string name="board_custom_home">Өөрийн нүүр хэсэг</string>
+    <string name="board_home_x">Эхлэх багана (X)</string>
+    <string name="board_home_y">Эхлэх мөр (Y)</string>
+</resources>

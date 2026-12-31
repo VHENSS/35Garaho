@@ -1,0 +1,26 @@
+<resources>
+    <string name="about_tag">100% physical-keypad portrait tile launcher for Garaho flip phones.</string>
+    <string name="about_intro">A pure-tile, 100% physical-keypad Android launcher designed for Japanese Garaho flip phones and non-touchscreen keypad phones. Vertical continuous scrolling, 3x4 default grid, 3-layer tile transparency, dynamic softkey bar, built-in Control Center, Music Control, and fine-grained .vhlbackup with tablet migration.</string>
+    <string name="about_free">Gratuita. Sin anuncios, sin rastreo, sin analíticas en segundo plano ni sincronización en la nube.</string>
+    <string name="about_permission">Privacidad y permisos</string>
+    <string name="about_calendar">El acceso al calendario muestra los eventos de tu dispositivo. El mosaico de alarma lee la siguiente alarma del sistema y abre la aplicación de reloj.</string>
+    <string name="about_location">Una ubicación única y opcional establece un punto para el tiempo. Open-Meteo recibe las búsquedas de ciudades. Una petición de previsión envía la zona seleccionada o las coordenadas a tu proveedor.</string>
+    <string name="about_private">Las URL personalizadas, las cabeceras y las claves de API se guardan localmente. Las copias de seguridad de disposición en JSON las excluyen; una copia .vhlbackup detallada solo las incluye cuando se selecciona el elemento confidencial BYOK. Las peticiones envían credenciales únicamente al servicio meteorológico que elijas. Usa solo extremos HTTPS de confianza.</string>
+    <string name="about_music">El acceso opcional a las notificaciones permite al mosaico de música encontrar sesiones multimedia activas, mostrar la carátula y controlar la reproducción. Los mensajes de las notificaciones no se guardan.</string>
+    <string name="about_controls">Cambiar los ajustes del sistema permite a los botones de brillo ajustar la pantalla. Los controles de audio cambian o silencian el volumen multimedia.</string>
+    <string name="about_files">El selector del sistema abre solo los archivos de fuentes, fondos de pantalla, iconos y disposiciones que selecciones. Los nombres e iconos de las aplicaciones instaladas se leen localmente.</string>
+    <string name="about_weather">Datos meteorológicos</string>
+    <string name="about_attribution">Los datos de Open-Meteo se ofrecen bajo CC BY 4.0; su API gratuita está destinada a uso no comercial: revisa sus condiciones antes de un uso comercial. Para ubicaciones en Japón, la Agencia Meteorológica de Japón (JMA) es la única fuente de pronóstico permitida. Los pronósticos de la JMA se reproducen literalmente desde el sitio oficial sin modificaciones; las condiciones actuales, cuando se muestran, son observaciones oficiales de AMeDAS separadas del pronóstico. Los pronósticos de la JMA solo cubren Japón. Los valores no se interpolan, promedian ni combinan con otras fuentes; los valores ausentes permanecen como «—». 出典：気象庁ホームページ (https://www.jma.go.jp/)</string>
+    <string name="about_terms">Condiciones de uso de los datos de JMA</string>
+    <string name="about_repo">Proyecto en GitHub</string>
+    <string name="about_unpublished">Proyecto independiente. Las condiciones de licencia y distribución se indican en el archivo LICENSE y en el repositorio del proyecto.</string>
+    <string name="about_project">Proyecto y licencias</string>
+    <string name="about_license">Licencia y distribución</string>
+    <string name="about_status">35Garaho es un proyecto independiente, gratuito y sin anuncios ni rastreo. Las condiciones de licencia y distribución están en el archivo LICENSE y en el repositorio del proyecto.</string>
+    <string name="about_font">VHENSSans es la tipografía original del autor. Sus derechos de autor son independientes del código fuente; su redistribución requiere un permiso aparte.</string>
+    <string name="about_icons">Compatible con formatos de paquetes de iconos de terceros. Los iconos pertenecen a sus respectivos creadores.</string>
+    <string name="about_third">Licencias de terceros</string>
+    <string name="about_dependencies">Dependencias en tiempo de ejecución y sus versiones. La Licencia Apache que figura a continuación se aplica a los componentes listados.</string>
+    <string name="about_independent">35Garaho es un proyecto independiente. No tiene ninguna relación de afiliación, patrocinio ni respaldo con ninguna empresa.</string>
+    <string name="about_weather_disclaimer">Los datos meteorológicos proceden de fuentes públicas o configuradas por el usuario. No se garantiza su exactitud, integridad ni disponibilidad; no los uses como única base para avisos de fenómenos severos ni decisiones de seguridad.</string>
+</resources>

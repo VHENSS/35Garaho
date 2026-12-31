@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="we_hide_element">Скрыть элемент</string>
+    <string name="we_show_element">Показать элемент</string>
+    <string name="we_add_element">Добавить элемент</string>
+    <string name="we_restore_defaults">Восстановить элементы по умолчанию</string>
+    <string name="we_element_time">Часы и минуты</string>
+    <string name="we_element_seconds">Секунды</string>
+    <string name="we_element_ampm">AM/PM</string>
+    <string name="we_element_date">Дата</string>
+    <string name="we_element_weekday">День недели</string>
+    <string name="we_element_year">Год</string>
+    <string name="we_element_full_date">Полная дата</string>
+    <string name="we_element_custom">Свой текст</string>
+    <string name="we_hidden_element_fmt">%1$s (скрыт)</string>
+    <string name="we_add_element_hint">Выберите скрытый элемент, чтобы вернуть его с сохранёнными положением и стилем, или добавьте новый.</string>
+    <string name="we_elements_all_present">Все элементы уже показаны.</string>
+    <string name="we_elements_title">Элементы</string>
+    <string name="we_elements_hint">Элементы можно скрывать и восстанавливать без потери положения. Изменения применяются сразу.</string>
+    <string name="we_restore_defaults_msg">Показывает элементы по умолчанию и скрывает остальные. Скрытые элементы, их положение и стиль сохраняются; можно отменить.</string>
+    <string name="we_toast_element_hidden">Элемент скрыт — положение и стиль сохранены. Восстановите его через «Добавить элемент».</string>
+    <string name="we_toast_element_restored">Элемент восстановлен</string>
+    <string name="we_toast_element_added">Элемент добавлен</string>
+    <string name="we_toast_defaults_restored">Элементы по умолчанию восстановлены — можно отменить</string>
+    <string name="we_toast_defaults_unchanged">Элементы по умолчанию уже показаны</string>
+    <string name="we_toast_last_visible">Должен остаться хотя бы один видимый элемент</string>
+</resources>

@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="garaho_wx_jma_attribution">出典：気象庁ホームページ (https://www.jma.go.jp/)</string>
+    <string name="garaho_wx_jma_verbatim">JMA forecasts are relayed verbatim, without modification.</string>
+    <string name="garaho_wx_jma_source_title">Japan Meteorological Agency (JMA)</string>
+    <string name="garaho_wx_jma_about">For locations in Japan, the Japan Meteorological Agency (JMA) is the only permitted forecast source. JMA forecasts are relayed verbatim from the official JMA website without modification; current conditions, when shown, are official AMeDAS observations kept separate from the forecast. JMA forecasts cover Japan only.</string>
+    <string name="garaho_wx_jma_forecast_heading">Official JMA forecast text</string>
+    <string name="garaho_wx_jma_overview_heading">Official JMA overview</string>
+    <string name="garaho_wx_jma_pop_heading">Precipitation probability (official)</string>
+    <string name="garaho_wx_jma_observation_heading">Observation · 実況 (AMeDAS)</string>
+    <string name="garaho_wx_jma_issued">Publishing office · report time</string>
+    <string name="garaho_wx_jma_observation_temp">Temperature</string>
+    <string name="garaho_wx_jma_title">Japan forecasts use JMA only</string>
+    <string name="garaho_wx_jma_blocked">The Japan Meteorological Agency (JMA) is the only permitted forecast provider for locations in Japan. This provider is not used for Japan. Switch to JMA to continue.</string>
+    <string name="garaho_wx_jma_switch">Switch to JMA</string>
+    <string name="garaho_wx_jma_change_location">Choose another location</string>
+    <string name="garaho_wx_jma_japan_only">JMA forecasts cover Japan only. Choose a JMA forecast area.</string>
+    <string name="garaho_wx_jma_required">Japan location · JMA forecast required</string>
+    <string name="garaho_wx_jma_rate_limited">Weather requests are paused. Try again in %1$d s.</string>
+</resources>

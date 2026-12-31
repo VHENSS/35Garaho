@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Localized 8-step Setup Wizard strings (14 locales, shared key set). -->
+<resources>
+    <string name="wizard_title_welcome">1/8 Welcome to 35Garaho</string>
+    <string name="wizard_title_keys">2/8 OEM Key Profile &amp; Softkeys</string>
+    <string name="wizard_title_grid">3/8 Grid Preset (3×4 Default)</string>
+    <string name="wizard_title_tiles">4/8 Tile Transparency Style</string>
+    <string name="wizard_title_launcher">5/8 Default Home Launcher</string>
+    <string name="wizard_title_permissions">6/8 Optional Permissions</string>
+    <string name="wizard_title_guide">7/8 Basic Keypad Guide</string>
+    <string name="wizard_title_complete">8/8 Setup Complete!</string>
+    <string name="wizard_desc_welcome">100% physical-keypad portrait tile launcher for Garaho flip phones. Zero ads, offline-first.</string>
+    <string name="wizard_desc_keys">Detected profile: %1$s. Choose your device keymap or test physical keys.</string>
+    <string name="wizard_desc_grid">3×4 maps 1-to-1 to keypad 1-9/*/0/# for instant launching.</string>
+    <string name="wizard_desc_tiles">Decoupled background layer supports 0% pure transparent tiles with zero borders/shadows.</string>
+    <string name="wizard_desc_launcher">Set 35Garaho as Default Home so the Home key returns cleanly.</string>
+    <string name="wizard_desc_permissions">All permissions are strictly optional; denied permissions degrade gracefully.</string>
+    <string name="wizard_desc_guide">Home Default: OK=Drawer, Long-OK=Settings, Down=Select Tile, Digits=Dial. Selection: OK=Open, Long-OK=Menu.</string>
+    <string name="wizard_desc_complete">Start using 35Garaho or import &amp; auto-migrate a tablet .vhlbackup archive!</string>
+    <string name="wizard_profile_kyocera">KYOCERA (GRATINA / KYF42 - Quad)</string>
+    <string name="wizard_profile_sharp">SHARP (AQUOS Keitai - Dual)</string>
+    <string name="wizard_profile_fujitsu">FUJITSU / FCNT (Dual + F1–F3)</string>
+    <string name="wizard_profile_generic">GENERIC Android Keypad</string>
+    <string name="wizard_choice_continue">Continue</string>
+    <string name="wizard_choice_key_tester">Open Live Key Tester</string>
+    <string name="wizard_grid_classic">3×4 Classic Garaho (Recommended)</string>
+    <string name="wizard_grid_large">3×3 Large Tiles</string>
+    <string name="wizard_grid_compact">4×5 Compact</string>
+    <string name="wizard_tile_solid">Full Solid Tile (100%)</string>
+    <string name="wizard_tile_translucent">Translucent Card (55%)</string>
+    <string name="wizard_tile_transparent">Pure Transparent 0% (No Border)</string>
+    <string name="wizard_choice_open_settings">Open System Settings</string>
+    <string name="wizard_choice_next_step">Next Step</string>
+    <string name="wizard_choice_permissions">Inspect Permissions &amp; Diagnostics</string>
+    <string name="wizard_choice_got_it">Got It → Finish</string>
+    <string name="wizard_choice_finish">Finish &amp; Enter 35Garaho</string>
+    <string name="wizard_choice_import">Import .vhlbackup (Auto-Migrate)</string>
+    <string name="wizard_soft_skip">Skip</string>
+    <string name="wizard_soft_select">Select</string>
+    <string name="wizard_soft_next">Next</string>
+    <string name="wizard_soft_done">Done</string>
+</resources>

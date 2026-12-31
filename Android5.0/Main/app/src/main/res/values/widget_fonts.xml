@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="widget_fonts_title">Per-part fonts</string>
+    <string name="widget_fonts_intro">Every text role can use its own typeface, independent of the global font. Parts with no override follow the global font.</string>
+    <string name="widget_fonts_clock_note">Clock text is edited per block in the clock editor (family, weight and size).</string>
+    <string name="widget_fonts_calendar">Calendar</string>
+    <string name="widget_fonts_weather">Weather</string>
+    <string name="widget_fonts_alarm">Alarm</string>
+    <string name="widget_fonts_music">Music</string>
+    <string name="widget_fonts_cal_title">Title</string>
+    <string name="widget_fonts_cal_weekday">Weekdays</string>
+    <string name="widget_fonts_cal_day">Day numbers</string>
+    <string name="widget_fonts_cal_agenda">Agenda</string>
+    <string name="widget_fonts_wx_value">Temperature</string>
+    <string name="widget_fonts_wx_city">Place</string>
+    <string name="widget_fonts_wx_status">Condition / status</string>
+    <string name="widget_fonts_wx_details">Details &amp; forecast</string>
+    <string name="widget_fonts_alarm_time">Time</string>
+    <string name="widget_fonts_alarm_weekday">Weekday</string>
+    <string name="widget_fonts_alarm_countdown">Countdown</string>
+    <string name="widget_fonts_music_caption">Music caption</string>
+    <string name="widget_fonts_follow">Follow global font</string>
+    <string name="widget_fonts_builtin">VHENSSans</string>
+    <string name="widget_fonts_sans">System sans-serif</string>
+    <string name="widget_fonts_serif">System serif</string>
+    <string name="widget_fonts_mono">System monospace</string>
+    <string name="widget_fonts_imported">Imported font</string>
+    <string name="widget_fonts_imported_missing">Imported font unavailable (follows global)</string>
+</resources>

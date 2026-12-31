@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="z_auto_fill">چىقىرىۋەتكەندىن كېيىن بوشلۇقلارنى ئاپتوماتىك تولدۇرۇش</string>
+    <string name="z_bounce">گىرۋەك سەكرەش كۈچى</string>
+    <string name="z_drawer_rows">تارتىما قۇرلىرى</string>
+    <string name="z_gap_link">توغرا ۋە تىك يۆنىلىش ئارىلىقلىرىنى باغلاش</string>
+</resources>

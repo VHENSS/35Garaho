@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 35Garaho MD2 dual-polarity accent presets (14-language, keep key sets identical) -->
+<resources>
+    <string name="accent_preset_cobalt">Kobaltblau</string>
+    <string name="accent_preset_graphite">Graphit</string>
+    <string name="accent_preset_turquoise">Türkis</string>
+    <string name="accent_preset_forest">Wald</string>
+    <string name="accent_preset_dusk_indigo">Abendindigo</string>
+    <string name="accent_preset_mist_orchid">Nebelorchidee</string>
+    <string name="accent_preset_warm_terracotta">Warmterrakotta</string>
+    <string name="accent_preset_quiet_violet">Sanftviolett</string>
+    <string name="backup_accent_dark">Akzent für den Dunkelmodus</string>
+</resources>

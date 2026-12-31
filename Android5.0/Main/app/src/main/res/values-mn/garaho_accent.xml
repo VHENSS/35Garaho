@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 35Garaho MD2 dual-polarity accent presets (14-language, keep key sets identical) -->
+<resources>
+    <string name="accent_preset_cobalt">Кобальт хөх</string>
+    <string name="accent_preset_graphite">Графит</string>
+    <string name="accent_preset_turquoise">Оюу</string>
+    <string name="accent_preset_forest">Ой</string>
+    <string name="accent_preset_dusk_indigo">Үдшийн индиго</string>
+    <string name="accent_preset_mist_orchid">Мананцарын орхидея</string>
+    <string name="accent_preset_warm_terracotta">Дулаан терракота</string>
+    <string name="accent_preset_quiet_violet">Тайван ягаан</string>
+    <string name="backup_accent_dark">Харанхуй горимын онцлох өнгө</string>
+</resources>

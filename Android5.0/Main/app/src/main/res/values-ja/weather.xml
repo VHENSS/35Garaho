@@ -1,0 +1,93 @@
+<resources>
+    <string name="wx_title">天気</string>
+    <string name="wx_source">情報源</string>
+    <string name="wx_location">地点</string>
+    <string name="wx_choose">都市を選択</string>
+    <string name="wx_choose_area">予報区域を選択</string>
+    <string name="wx_tap">長押しで設定</string>
+    <string name="wx_location_hint">都市名、または緯度・経度</string>
+    <string name="wx_find">検索</string>
+    <string name="wx_gps">現在地を一度だけ使う</string>
+    <string name="wx_here">現在地</string>
+    <string name="wx_gps_fail">位置情報を取得できません。権限と位置情報サービスを確認するか、都市を選んでください。</string>
+    <string name="wx_info">都市検索は Open-Meteo を利用します。更新時は、保存した座標または気象庁の区域コードを、選択した情報源にだけ送信します。</string>
+    <string name="wx_refresh">更新間隔</string>
+    <string name="wx_preview">解析テストとプレビュー</string>
+    <string name="wx_save">保存</string>
+    <string name="wx_clear">端末内の天気データを削除</string>
+    <string name="wx_clear_confirm">保存した地点、レイアウトのプリセット、キーとキャッシュを削除しますか？</string>
+    <string name="wx_now">更新中…</string>
+    <string name="wx_retry">タップして再試行</string>
+    <string name="wx_cached">最終更新</string>
+    <string name="wx_missing">見つかりません。別の都市をお試しください。</string>
+    <string name="wx_fail">更新できませんでした。通信環境と情報源をご確認ください。</string>
+    <string name="wx_bad">地点、情報源の設定と応答フィールドをご確認ください。</string>
+    <string name="wx_host">QWeather API ホスト</string>
+    <string name="wx_key">API キー</string>
+    <string name="wx_secret">キーは端末に保存し、リクエスト時に設定先にのみ送信します。詳細バックアップで機密 BYOK 項目を選択した場合にのみ含まれます。</string>
+    <string name="wx_url">GET URL · HTTPS</string>
+    <string name="wx_headers">ヘッダー（1 行に 1 つ「名前: 値」）</string>
+    <string name="wx_mapping">フィールドの対応付けには JSONPath を使います。気温は必須です（例：$.now.temp、$[0].value）。項目がない場合は空欄にします。</string>
+    <string name="wx_detail">予報</string>
+    <string name="wx_humid">湿度</string>
+    <string name="wx_feels">体感温度</string>
+    <string name="wx_precip">降水確率</string>
+    <string name="wx_wind">風速</string>
+    <string name="wx_wind_unit">km/h</string>
+    <string name="wx_forecast_only">予報のみ</string>
+    <string name="wx_unavailable">取得できません</string>
+    <string name="wx_open">Open-Meteo · CC BY 4.0</string>
+    <string name="wx_jma">出典：気象庁ホームページ (https://www.jma.go.jp/)</string>
+    <string name="wx_area">予報区域</string>
+    <string name="wx_gps_note">現在地を一度取得し、最寄りの地名に変換します。地名を取得できない場合は座標のまま使用します。</string>
+    <string name="wx_resolving">位置を特定中…</string>
+    <string name="wx_located">位置を設定しました：%1$s</string>
+    <string name="wx_reverse_fallback">地名を取得できないため、現在の座標を使用します。</string>
+    <string name="wx_jma_auto">現在地から最寄りの気象庁予報区域を自動で選択します。</string>
+    <string name="wx_jma_far">気象庁の予報は日本国内のみが対象です。気象庁の予報区域を選択してください。</string>
+    <string-array name="wx_sources">
+        <item>Open-Meteo</item>
+        <item>気象庁 JMA</item>
+        <item>QWeather</item>
+        <item>OpenWeatherMap</item>
+        <item>Seniverse</item>
+        <item>カスタム JSON</item>
+    </string-array>
+    <string-array name="wx_skies">
+        <item>快晴</item>
+        <item>晴れ</item>
+        <item>晴れ時々曇り</item>
+        <item>曇り時々晴れ</item>
+        <item>曇り</item>
+        <item>小雨</item>
+        <item>雨</item>
+        <item>雷雨</item>
+        <item>小雪</item>
+        <item>雪</item>
+        <item>みぞれ</item>
+        <item>霧・もや</item>
+        <item>強風</item>
+        <item>不明</item>
+    </string-array>
+    <string-array name="wx_intervals">
+        <item>30 分</item>
+        <item>1 時間</item>
+        <item>2 時間</item>
+        <item>4 時間</item>
+        <item>6 時間</item>
+    </string-array>
+    <string-array name="wx_fields">
+        <item>気温 · °C</item>
+        <item>天気または WMO コード</item>
+        <item>最高気温</item>
+        <item>最低気温</item>
+        <item>湿度</item>
+            <item>降水確率 · %</item>
+        <item>風速 · km/h</item>
+</string-array>
+    <string name="wx_no_app">天気アプリが見つかりません</string>
+    <string name="wx_location_source_title">地域とデータソース</string>
+    <string name="wx_unconfigured_prompt">地域が未設定です。タップして設定</string>
+    <string name="wx_refresh_now">今すぐ更新</string>
+    <string name="wx_layout_appearance">レイアウトと外観</string>
+</resources>

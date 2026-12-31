@@ -1,0 +1,13 @@
+<resources>
+    <string name="tile_layout_editor">Bố cục ô hình chữ nhật</string>
+    <string name="tile_layout_2x1">Ô ứng dụng 2 × 1</string>
+    <string name="tile_layout_4x2">Ô ứng dụng 4 × 2</string>
+    <string name="tile_layout_1x2">Ô ứng dụng 1 × 2</string>
+    <string name="tile_layout_2x4">Ô ứng dụng 2 × 4</string>
+    <string name="tile_layout_guidance">Kéo biểu tượng hoặc tên để khớp vào lưới.</string>
+    <string name="tile_layout_elements">Biểu tượng,Tên</string>
+    <string name="tile_layout_show_icon">Hiện biểu tượng</string>
+    <string name="tile_layout_show_label">Hiện tên</string>
+    <string name="tile_layout_max_lines">Số dòng tối đa</string>
+    <string name="tile_layout_global_hidden">Đang bật ẩn tên ứng dụng toàn cục; vị trí và kích thước biểu tượng vẫn được áp dụng.</string>
+</resources>

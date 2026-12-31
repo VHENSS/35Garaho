@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- JMA compliance notices and backup category titles. -->
+<resources>
+    <string name="dsh_backup_orientation">Ориентация экрана</string>
+    <string name="dsh_wx_jma_only_title">Прогноз для Японии: только JMA</string>
+    <string name="dsh_wx_jma_only_notice">Этот пункт находится в Японии. Согласно Закону Японии о метеорологической службе, прогнозы для Японии публикуются только Японским метеорологическим агентством (JMA). Другие источники прогнозов для этого пункта заблокированы. Нажмите «Перейти на JMA», чтобы использовать ближайшее официальное бюро прогнозов JMA.</string>
+    <string name="dsh_wx_jma_switch">Перейти на JMA</string>
+    <string name="dsh_wx_jma_blocked_tile">Япония: только JMA. Нажмите для перехода.</string>
+    <string name="dsh_wx_tls_failure">Не удалось установить защищённое соединение. Данные не показаны. Проверьте сеть и повторите попытку.</string>
+    <string name="dsh_wx_obs_temp">Температура</string>
+    <string name="dsh_wx_obs_humidity">Влажность</string>
+    <string name="dsh_wx_obs_high">Максимум за сегодня (наблюдение)</string>
+    <string name="dsh_wx_obs_low">Минимум за сегодня (наблюдение)</string>
+    <string name="dsh_wx_jma_publishing_office">Бюро прогноза</string>
+    <string name="dsh_wx_jma_report_datetime">Дата и время выпуска</string>
+    <string name="dsh_wx_jma_target_area">Район прогноза</string>
+    <string name="dsh_wx_jma_overview">Обзор (дословно)</string>
+</resources>

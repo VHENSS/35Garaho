@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Localized 8-step Setup Wizard strings (14 locales, shared key set). -->
+<resources>
+    <string name="wizard_title_welcome">1/8 35Garaho غا خۇش كەلدىڭىز</string>
+    <string name="wizard_title_keys">2/8 OEM كۇنۇپكا ئۇيغۇنلاشتۇرۇشى ۋە يۇمشاق كۇنۇپكىلار</string>
+    <string name="wizard_title_grid">3/8 تور ئالدىن بېكىتىلگەن (سۈكۈتتىكى 3×4)</string>
+    <string name="wizard_title_tiles">4/8 كاتەكچە سۈزۈكلۈك ئۇسلۇبى</string>
+    <string name="wizard_title_launcher">5/8 سۈكۈتتىكى باش ئېكران قوزغاتقۇچى</string>
+    <string name="wizard_title_permissions">6/8 ئىختىيارىي ئىجازەتلەر</string>
+    <string name="wizard_title_guide">7/8 ئاساسىي كۇنۇپكا قوللانمىسى</string>
+    <string name="wizard_title_complete">8/8 تەڭشەش تاماملاندى!</string>
+    <string name="wizard_desc_welcome">Garaho قاتلىما تېلېفونلىرى ئۈچۈن 100% جىسمانىي كۇنۇپكىلىق تىك كاتەكچە قوزغاتقۇچى. ئېلان يوق، ئالدى بىلەن ئۆفلايىن.</string>
+    <string name="wizard_desc_keys">بايقالغان ھالەت: %1$s. ئۈسكۈنىڭىزنىڭ كۇنۇپكا ئۇيغۇنلاشتۇرۇشىنى تاللاڭ ياكى جىسمانىي كۇنۇپكىلارنى سىناڭ.</string>
+    <string name="wizard_desc_grid">3×4 كۇنۇپكىسى 1-9/*/0/# بىلەن بىر-بىرىگە ماس كېلىپ، دەرھال قوزغىتىدۇ.</string>
+    <string name="wizard_desc_tiles">مۇستەقىل ئارقا قاتلام 0% پۈتۈن سۈزۈك كاتەكچىلەرنى، گىرۋەك ۋە سايىسىز قوللايدۇ.</string>
+    <string name="wizard_desc_launcher">35Garaho نى سۈكۈتتىكى باش ئېكران قىلىپ بېكىتسىڭىز، Home كۇنۇپكىسى تازا قايتىدۇ.</string>
+    <string name="wizard_desc_permissions">بارلىق ئىجازەتلەر ئىختىيارىي؛ رەت قىلىنسا، ئىقتىدارلار يۇمشاق ھالدا چەكلىنىدۇ.</string>
+    <string name="wizard_desc_guide">باش ئېكران سۈكۈتتىكى: OK=ئەپ تىزىملىكى، OK نى ئۇزۇن بېسىش=تەڭشەك، تۆۋەن=كاتەكچە تاللاش، سانلار=نومۇر تېرىش. تاللاش: OK=ئېچىش، OK نى ئۇزۇن بېسىش=تىزىملىك.</string>
+    <string name="wizard_desc_complete">35Garaho نى ئىشلىتىشنى باشلاڭ ياكى تاختا ئۈسكۈنىنىڭ .vhlbackup ئارخىپىنى ئەكىرىپ ئاپتوماتىك يۆتكەڭ!</string>
+    <string name="wizard_profile_kyocera">KYOCERA (GRATINA / KYF42 - 4 يۇمشاق كۇنۇپكا)</string>
+    <string name="wizard_profile_sharp">SHARP (AQUOS Keitai - 2 يۇمشاق كۇنۇپكا)</string>
+    <string name="wizard_profile_fujitsu">FUJITSU / FCNT (2 يۇمشاق كۇنۇپكا + F1–F3)</string>
+    <string name="wizard_profile_generic">ئادەتتىكى Android كۇنۇپكا تاختىسى</string>
+    <string name="wizard_choice_continue">داۋاملاشتۇرۇش</string>
+    <string name="wizard_choice_key_tester">كۇنۇپكا سىناقىنى ئېچىش</string>
+    <string name="wizard_grid_classic">3×4 كلاسسىك Garaho (تەۋسىيە)</string>
+    <string name="wizard_grid_large">3×3 چوڭ كاتەكچىلەر</string>
+    <string name="wizard_grid_compact">4×5 ئىخچام</string>
+    <string name="wizard_tile_solid">پۈتۈن كاتەكچە (100%)</string>
+    <string name="wizard_tile_translucent">يېرىم سۈزۈك كارتا (55%)</string>
+    <string name="wizard_tile_transparent">پۈتۈن سۈزۈك 0% (گىرۋەكسىز)</string>
+    <string name="wizard_choice_open_settings">سىستېما تەڭشەكلىرىنى ئېچىش</string>
+    <string name="wizard_choice_next_step">كېيىنكى قەدەم</string>
+    <string name="wizard_choice_permissions">ئىجازەت ۋە دىئاگنوزنى تەكشۈرۈش</string>
+    <string name="wizard_choice_got_it">چۈشەندىم → تاماملاش</string>
+    <string name="wizard_choice_finish">تاماملاپ 35Garaho غا كىرىش</string>
+    <string name="wizard_choice_import">.vhlbackup ئەكىرىش (ئاپتوماتىك يۆتكەش)</string>
+    <string name="wizard_soft_skip">ئاتلاپ كېتىش</string>
+    <string name="wizard_soft_select">تاللاش</string>
+    <string name="wizard_soft_next">كېيىنكى</string>
+    <string name="wizard_soft_done">تامام</string>
+</resources>

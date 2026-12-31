@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="device_type_title">يانفون تۈرى</string>
+    <string name="device_type_summary">بۇ يانفون تۈرىگە ماس تەڭشەكلەر ئاپتوماتىك قوللىنىلىدۇ.</string>
+    <string name="device_type_custom_summary">بارلىق تاللانما ئېچىلدى. مەۋجۇت تەڭشەكلەر ئۆزگەرمەيدۇ.</string>
+    <string name="device_type_garaho_flip">ياپونىيە يانفونى · 4 يۇمشاق كۇنۇپكا</string>
+    <string name="device_type_keypad_t9_soft">9 كۇنۇپكا · سول / ئوڭ يۇمشاق كۇنۇپكا</string>
+    <string name="device_type_keypad_t9_no_soft">9 كۇنۇپكا · يۇمشاق كۇنۇپكىسىز (سەزگۈر ياكى كۇنۇپكا)</string>
+    <string name="device_type_qwerty_dpad">تولۇق ھەرپ تاختىسى · يۆنىلىش كۇنۇپكىسى</string>
+    <string name="device_type_qwerty_no_dpad">تولۇق ھەرپ تاختىسى · يۆنىلىش كۇنۇپكىسىسىز</string>
+    <string name="device_type_custom">ئىختىيارى · بارلىق تاللانمىنى ئېچىش</string>
+    <string name="device_type_section_qwerty">QWERTY تاللانمىلىرى</string>
+    <string name="device_type_section_touch">سەزگۈر تاللانمىلىرى</string>
+    <string name="device_type_touchpad">سەزگۈر تاختا → يۆنىلىش كۇنۇپكىسى</string>
+    <string name="device_type_touch_gestures">باش بەت سىيرىش ھەرىكەتلىرى</string>
+</resources>

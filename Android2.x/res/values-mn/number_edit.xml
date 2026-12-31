@@ -1,0 +1,5 @@
+<resources>
+    <string name="number_edit_range">Зөвшөөрөгдөх: %1$s – %2$s</string>
+    <string name="number_edit_error">%1$s-ээс %2$s хүртэлх утга оруулна уу.</string>
+    <string name="number_edit_hint">Утга бичихийн тулд хоёр удаа дарна уу</string>
+</resources>

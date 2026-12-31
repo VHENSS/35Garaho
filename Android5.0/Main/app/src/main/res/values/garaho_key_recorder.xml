@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="key_recorder_section">Key recorder</string>
+    <string name="key_recorder_description">Record the physical key for this action. Hold a key for a long press; Ctrl, Alt, Shift and Meta are captured with the combination.</string>
+    <string name="key_recorder_default_tag">Preset default</string>
+    <string name="key_recorder_custom_tag">Custom</string>
+    <string name="key_recorder_capture_title">Press any key</string>
+    <string name="key_recorder_capture_hint">Press any physical key. Hold for %1$d ms to record a long-press binding. Back cancels.</string>
+    <string name="key_recorder_capture_waiting">Waiting for a key…</string>
+    <string name="key_recorder_modifier_only">Modifier only — press a key while holding it.</string>
+    <string name="key_recorder_short_press">Short press</string>
+    <string name="key_recorder_long_press">Long press</string>
+    <string name="key_recorder_technical">keyCode %1$d · scanCode %2$d</string>
+    <string name="key_recorder_scan_only">Scan code %1$d</string>
+    <string name="key_recorder_action_record">Record key</string>
+    <string name="key_recorder_action_clear">Clear custom binding</string>
+    <string name="key_recorder_action_reset">Reset preset defaults</string>
+    <string name="key_recorder_action_save">Save and apply</string>
+    <string name="key_recorder_action_abort">Cancel recording</string>
+    <string name="key_recorder_soft_record">Record</string>
+    <string name="key_recorder_notice_captured">Recorded %1$s</string>
+    <string name="key_recorder_notice_same">Already set to %1$s</string>
+    <string name="key_recorder_notice_rejected">%1$s is reserved for the recorder controls. Press another key.</string>
+    <string name="key_recorder_notice_conflict_other">Already assigned to %1$s. Clear that action first or press another key.</string>
+    <string name="key_recorder_notice_conflict_nav">%1$s is used by single-key navigation. Turn it off first or press another key.</string>
+    <string name="key_recorder_notice_aborted">Recording cancelled.</string>
+    <string name="key_recorder_notice_cleared">Custom binding cleared; the preset default applies.</string>
+    <string name="key_recorder_notice_nothing_clear">Already using the preset default.</string>
+    <string name="key_recorder_notice_reset">All remaps reset to preset defaults. Save to apply.</string>
+    <string name="key_recorder_notice_inactive">Remapping is inactive while the Japanese flip-phone preset is selected. Recorded keys take effect after switching to another device preset.</string>
+    <string name="key_recorder_hint_edit">Up/Down: choose · OK: run · Back: cancel · touch: tap</string>
+    <string name="key_recorder_mod_ctrl">Ctrl</string>
+    <string name="key_recorder_mod_alt">Alt</string>
+    <string name="key_recorder_mod_shift">Shift</string>
+    <string name="key_recorder_mod_meta">Meta</string>
+    <string name="key_recorder_mod_sym">Sym</string>
+    <string name="key_recorder_mod_fn">Fn</string>
+</resources>

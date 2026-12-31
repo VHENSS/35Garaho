@@ -1,0 +1,7 @@
+<resources>
+    <string name="widget_padding_title">Marges internes du widget</string>
+    <string name="widget_padding_hint">Les marges décadrent le contenu du widget à l\'intérieur de sa tuile. Modifie chaque widget séparément, ou suis un autre widget d\'un toucher pour que les deux partagent les mêmes marges en direct.</string>
+    <string name="widget_padding_independent">Marges indépendantes</string>
+    <string name="widget_padding_follow">Suivre : %1$s</string>
+    <string name="widget_padding_following">Suit %1$s. Ses marges sont utilisées en direct ; choisis Marges indépendantes pour modifier les valeurs propres de ce widget.</string>
+</resources>

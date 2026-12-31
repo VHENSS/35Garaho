@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="garaho_wx_jma_attribution">出典：気象庁ホームページ (https://www.jma.go.jp/)</string>
+    <string name="garaho_wx_jma_verbatim">Los pronósticos de la JMA se reproducen literalmente, sin modificaciones.</string>
+    <string name="garaho_wx_jma_source_title">Agencia Meteorológica de Japón (JMA)</string>
+    <string name="garaho_wx_jma_about">Para ubicaciones en Japón, la Agencia Meteorológica de Japón (JMA) es la única fuente de pronóstico permitida. Los pronósticos de la JMA se reproducen literalmente desde el sitio oficial sin modificaciones; las condiciones actuales, cuando se muestran, son observaciones oficiales de AMeDAS separadas del pronóstico. Los pronósticos de la JMA solo cubren Japón.</string>
+    <string name="garaho_wx_jma_forecast_heading">Texto oficial del pronóstico de la JMA</string>
+    <string name="garaho_wx_jma_overview_heading">Resumen oficial de la JMA</string>
+    <string name="garaho_wx_jma_pop_heading">Probabilidad de precipitación (oficial)</string>
+    <string name="garaho_wx_jma_observation_heading">Observación · 実況 (AMeDAS)</string>
+    <string name="garaho_wx_jma_issued">Organismo emisor · hora del informe</string>
+    <string name="garaho_wx_jma_observation_temp">Temperatura</string>
+    <string name="garaho_wx_jma_title">Los pronósticos de Japón usan solo la JMA</string>
+    <string name="garaho_wx_jma_blocked">Para ubicaciones en Japón, la Agencia Meteorológica de Japón (JMA) es el único proveedor de pronóstico permitido. Este proveedor no se usa para Japón. Cambie a JMA para continuar.</string>
+    <string name="garaho_wx_jma_switch">Cambiar a JMA</string>
+    <string name="garaho_wx_jma_change_location">Elegir otra ubicación</string>
+    <string name="garaho_wx_jma_japan_only">Los pronósticos de la JMA solo cubren Japón. Elija una zona de pronóstico JMA.</string>
+    <string name="garaho_wx_jma_required">Ubicación en Japón · se requiere pronóstico JMA</string>
+    <string name="garaho_wx_jma_rate_limited">Las solicitudes de clima están en pausa. Inténtelo de nuevo en %1$d s.</string>
+</resources>

@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="wle_title">Edit %1$s</string>
+    <string name="wle_hint">Drag a handle on the grid — it snaps to the grid, the centre and other elements. Tap a handle or choose an element from the list above.</string>
+    <string name="wle_snap">Snap to grid &amp; elements</string>
+    <string name="wle_align_tile">Align to tile</string>
+    <string name="wle_left">Left</string>
+    <string name="wle_center">Center</string>
+    <string name="wle_right">Right</string>
+    <string name="wle_top">Top</string>
+    <string name="wle_middle">Middle</string>
+    <string name="wle_bottom">Bottom</string>
+    <string name="wle_font">Font for this element</string>
+    <string name="wle_content">Content, buttons &amp; switches…</string>
+    <string name="wle_whole">Whole widget</string>
+    <string name="wle_whole_hint">Affects every element together; per-element offsets stay separate.</string>
+    <string name="wle_reset_layout">Reset layout</string>
+    <string name="wle_reset_done">Layout reset</string>
+    <string name="wle_not_drawn">This element is not drawn in the current tile layout. Its settings are saved and will apply when the content layout shows it.</string>
+</resources>

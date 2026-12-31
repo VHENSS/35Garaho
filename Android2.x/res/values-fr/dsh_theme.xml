@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="dsh_v_modern">Moderne</string>
+    <string name="dsh_text_color">Couleur du texte d\'accueil</string>
+    <string name="dsh_text_theme_default">Couleur du thème</string>
+    <string name="dsh_text_custom">RVB personnalisé</string>
+    <string name="dsh_red">Rouge</string>
+    <string name="dsh_green">Vert</string>
+    <string name="dsh_blue">Bleu</string>
+    <string name="dsh_text_presets">Préréglages</string>
+    <string name="dsh_drawer_text">Couleur du texte du tiroir</string>
+    <string name="dsh_follow_home">Suivre l\'accueil</string>
+    <string name="dsh_independent">Indépendant</string>
+    <string name="dsh_modern_hint">Tuiles transparentes sur le fond d\'écran avec un anneau de focus net.</string>
+    <string name="dsh_panel_motion">Mouvement des panneaux</string>
+    <string name="dsh_panel_open_style">Style d\'ouverture</string>
+    <string name="dsh_panel_close_style">Style de fermeture</string>
+    <string name="dsh_panel_instant">Instantané</string>
+    <string name="dsh_panel_slide">Glissement depuis le bas</string>
+    <string name="dsh_panel_fade">Fondu</string>
+    <string name="dsh_panel_duration">Durée</string>
+    <string name="dsh_panel_motion_hint">Panneaux principaux uniquement ; les sous-pages et sélecteurs des réglages restent instantanés.</string>
+    <string name="dsh_text_hint">Auto conserve la couleur du thème. Personnalisé utilise les valeurs RVB ci-dessous.</string>
+</resources>

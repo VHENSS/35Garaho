@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="clock_metrics_section">Métricas de estado</string>
+    <string name="clock_metrics_brightness">Brillo</string>
+    <string name="clock_metrics_volume">Volumen</string>
+    <string name="clock_metrics_battery">Batería</string>
+    <string name="clock_metrics_kind">Métrica</string>
+    <string name="clock_metrics_kinds">Brillo,Volumen,Batería</string>
+    <string name="clock_metrics_display">Presentación</string>
+    <string name="clock_metrics_displays">Texto,Anillo,Anillo + etiqueta</string>
+    <string name="clock_metrics_ring_width">Grosor del anillo</string>
+    <string name="clock_metrics_hint">Los nuevos bloques de brillo, volumen y batería se añaden desde el botón de añadir. Se actualizan aproximadamente una vez por segundo. El modo texto usa todos los controles normales de bloque; los modos de anillo también usan posición, tamaño, color, opacidad, rotación y grosor del anillo.</string>
+</resources>

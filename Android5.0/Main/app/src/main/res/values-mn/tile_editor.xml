@@ -1,0 +1,11 @@
+<resources>
+    <string name="tile_layout_editor">Тэгш өнцөгт хавтангийн байрлал</string>
+    <string name="tile_layout_2x1">2 × 1 апп хавтан</string>
+    <string name="tile_layout_4x2">4 × 2 апп хавтан</string>
+    <string name="tile_layout_1x2">1 × 2 апп хавтан</string>
+    <string name="tile_layout_2x4">2 × 4 апп хавтан</string>
+    <string name="tile_layout_elements">Дүрс,Нэр</string>
+    <string name="tile_layout_show_icon">Дүрс харуулах</string>
+    <string name="tile_layout_show_label">Нэр харуулах</string>
+    <string name="tile_layout_max_lines">Хамгийн их мөр</string>
+</resources>

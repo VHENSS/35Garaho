@@ -1,0 +1,7 @@
+<resources>
+    <string name="motion_opens">전통 애니메이션,모던 애니메이션,중앙 펼치기,위로 날아들기,플립 타일,플립 타일 Pro</string>
+    <string name="motion_closes">전통 애니메이션,모던 애니메이션,중앙 축소,아래로 밀어내기,플립 타일,플립 타일 Pro</string>
+    <string name="motion_style_descs">아이콘 추적｜공간 관통 줌과 배경화면 미세 확대|아이콘 추적｜동적 둥근 스프링 카드와 절제된 바탕 후퇴|비추적｜화면 중앙 기준 깔끔한 확대·축소|비추적｜바탕 고정 상태로 수직 슬라이드|여유 있게 뒤집히고 돌아올 때 부드럽게 가속하고 감속합니다|곡선을 따라 빠르게 뒤집히고 가볍게 제자리에 돌아옵니다</string>
+    <string name="motion_show_icon_on_open_mask">실행 마스크에 아이콘 표시</string>
+    <string name="motion_show_icon_on_close_mask">종료 마스크에 아이콘 표시</string>
+</resources>

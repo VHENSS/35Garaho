@@ -1,0 +1,28 @@
+<resources>
+    <string name="ctrl_settings">音乐与设备控制</string>
+    <string name="ctrl_album_radius">专辑封面圆角</string>
+    <string name="ctrl_enable_media">启用专辑信息</string>
+    <string name="ctrl_media">媒体会话权限</string>
+    <string name="ctrl_media_info">在系统的通知使用权页面允许 35Garaho，便可显示当前专辑与封面。仅使用媒体会话，不读取或保存通知内容。未授权时仍可向支持的播放器发送媒体按键。</string>
+    <string name="ctrl_brightness">允许调节屏幕亮度</string>
+    <string name="ctrl_brightness_info">两个太阳按键调节系统亮度，需允许修改系统设置。其余三个按键仅调节媒体音量。</string>
+    <string name="ctrl_auto">要关闭自动亮度并手动调节这台设备的亮度吗？</string>
+    <string name="ctrl_idle">暂无音乐播放</string>
+    <string name="ctrl_denied">当前设备不支持这项控制。</string>
+    <string name="ctrl_fixed">当前设备的媒体音量固定。</string>
+    <string name="ctrl_enabled">已允许</string>
+    <string name="ctrl_level_layout">亮度与音量布局</string>
+    <string name="ctrl_level_layout_row">均分单行</string>
+    <string name="ctrl_level_layout_grid">两行网格</string>
+    <string name="ctrl_level_layout_compact">居中紧凑</string>
+    <string name="ctrl_level_layout_hint">设置 4×2 亮度与音量控件如何排布按键。顺序固定为：降低亮度、提高亮度、降低音量、提高音量、静音。</string>
+    <string name="ctrl_level_buttons">显示哪些按键</string>
+    <string name="ctrl_level_buttons_hint">只保留需要的功能，至少保留一个按键。</string>
+    <string name="ctrl_level_keep_one">至少需要保留一个按键。</string>
+    <string name="ctrl_level_bright_down">降低亮度</string>
+    <string name="ctrl_level_bright_up">提高亮度</string>
+    <string name="ctrl_level_volume_down">降低音量</string>
+    <string name="ctrl_level_volume_up">提高音量</string>
+    <string name="ctrl_level_mute">静音 / 取消静音</string>
+    <string name="ctrl_music_text">音乐文字</string>
+</resources>

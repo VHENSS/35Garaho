@@ -1,0 +1,5 @@
+<resources>
+    <string name="z_gestures">Cử chỉ vuốt</string>
+    <string name="z_swipe_drawer">Vuốt lên để mở danh sách ứng dụng</string>
+    <string name="z_swipe_settings">Vuốt xuống để mở cài đặt</string>
+</resources>

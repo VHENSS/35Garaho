@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="v_dark_mode">Dunkelmodus</string>
+    <string name="v_dark_hint">Folge dem System oder erzwinge Hell/Dunkel für jedes Design, jeden Hintergrund, jeden Dialog und jedes Widget. Der Dunkelmodus nutzt eine eigene dunkle Oberflächenpalette; die Farbauswahl des Hellmodus bleibt erhalten.</string>
+    <string name="v_dark_follow">System folgen</string>
+    <string name="v_dark_light">Hell</string>
+    <string name="v_dark_dark">Dunkel</string>
+    <string name="v_wall_dim">Abdunklung des Hintergrundbilds</string>
+    <string name="v_wall_dim_hint">Legt eine schwarze Überlagerung nur über das eigene Hintergrundbild (nicht über Vollfarben, Standardhintergründe oder das System-Hintergrundbild). 0 % lässt das Bild unverändert.</string>
+    <string name="v_dark_neo_note">Der Dunkelmodus nutzt die dunkle Relief-Palette; die gewählte Neo-Basis des Hellmodus bleibt für die Rückkehr erhalten.</string>
+</resources>

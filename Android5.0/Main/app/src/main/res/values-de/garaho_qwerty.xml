@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="qwerty_title">QWERTY-Tastenkürzel</string>
+    <string name="qwerty_subtitle">Buchstabe oder Ziffer auf dem Startbildschirm gedrückt halten, um eine App zu öffnen oder eine Aktion auszuführen.</string>
+    <string name="qwerty_section_general">Kürzel-Einstellungen</string>
+    <string name="qwerty_enable">Langdruck-Kürzel</string>
+    <string name="qwerty_value_on">Ein</string>
+    <string name="qwerty_value_off">Aus</string>
+    <string name="qwerty_value_on_default">Ein · Preset-Standard</string>
+    <string name="qwerty_value_off_default">Aus · Preset-Standard</string>
+    <string name="qwerty_threshold">Langdruckdauer</string>
+    <string name="qwerty_value_ms">%1$d ms</string>
+    <string name="qwerty_drawer_search">Sofortsuche im Drawer</string>
+    <string name="qwerty_drawer_search_note">Im App-Drawer Buchstaben oder Ziffern tippen, um sofort zu suchen. Rücktaste löscht Zeichen und beendet bei leerer Eingabe; Esc beendet ebenfalls.</string>
+    <string name="qwerty_section_bindings">Taste → Kürzel</string>
+    <string name="qwerty_add_binding">Zuordnung hinzufügen</string>
+    <string name="qwerty_no_bindings">Noch keine Kürzel zugeordnet.</string>
+    <string name="qwerty_main_note">Eine Taste kann nur ein Kürzel speichern. Eine bereits zugeordnete Taste ersetzen Sie, indem Sie sie erneut wählen.</string>
+    <string name="qwerty_binding_value">%1$s → %2$s</string>
+    <string name="qwerty_key_picker_title">Taste wählen</string>
+    <string name="qwerty_key_picker_hint">A–Z und 0–9. Mit • markierte Tasten sind belegt; erneutes Wählen bearbeitet sie.</string>
+    <string name="qwerty_key_reserved">Für Ein-Tasten-Navigation reserviert</string>
+    <string name="qwerty_key_replace_hint">%1$s ist bereits %2$s zugeordnet. Ein neues Ziel ersetzt die Zuordnung.</string>
+    <string name="qwerty_target_title">Ziel wählen</string>
+    <string name="qwerty_target_hint">Aktion oder installierte App für diese Taste wählen.</string>
+    <string name="qwerty_section_actions">Aktionen</string>
+    <string name="qwerty_section_apps">Apps</string>
+    <string name="qwerty_action_pick_app">App wählen…</string>
+    <string name="qwerty_action_clear">Zuordnung entfernen</string>
+    <string name="qwerty_app_picker_title">App wählen</string>
+    <string name="qwerty_app_picker_hint">Installierte Apps. Auswahl ordnet die App dieser Taste zu.</string>
+    <string name="qwerty_app_picker_empty">Keine startbaren Apps gefunden.</string>
+    <string name="qwerty_action_control_center">Kontrollzentrum</string>
+    <string name="qwerty_action_notifications">Benachrichtigungen</string>
+    <string name="qwerty_action_settings">Einstellungen</string>
+    <string name="qwerty_action_wifi">WLAN</string>
+    <string name="qwerty_action_bluetooth">Bluetooth</string>
+    <string name="qwerty_action_flashlight">Taschenlampe</string>
+    <string name="qwerty_action_mute">Stummschalten</string>
+    <string name="qwerty_action_lock_screen">Sperrbildschirm</string>
+    <string name="qwerty_action_drawer">App-Drawer</string>
+    <string name="qwerty_action_search">App-Suche</string>
+    <string name="qwerty_soft_close">Schließen</string>
+    <string name="qwerty_soft_select">Auswählen</string>
+    <string name="qwerty_soft_back">Zurück</string>
+    <string name="qwerty_soft_cancel">Abbrechen</string>
+</resources>

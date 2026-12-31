@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="widget_fonts_title">بۆلەك بويىچە خەت نۇسخىلىرى</string>
+    <string name="widget_fonts_intro">ھەر بىر تېكىست رولى ئومۇمىي خەت نۇسخىسىدىن مۇستەقىل ئۆزىنىڭ خەت نۇسخىسىنى ئىشلىتىدۇ. ئالماشتۇرۇلمىغان بۆلەكلەر ئومۇمىي خەت نۇسخىسىغا ئەگىشىدۇ.</string>
+    <string name="widget_fonts_clock_note">سائەت تېكىستى سائەت تەھرىرلىگۈچىدە ھەر بۆلەك بويىچە تەھرىرلىنىدۇ (ئائىلە، قېلىنلىق ۋە چوڭلۇق).</string>
+    <string name="widget_fonts_calendar">كالېندار</string>
+    <string name="widget_fonts_weather">ھاۋارايى</string>
+    <string name="widget_fonts_alarm">سىگنال</string>
+    <string name="widget_fonts_music">مۇزىكا</string>
+    <string name="widget_fonts_cal_title">ماۋزۇ</string>
+    <string name="widget_fonts_cal_weekday">ھەپتە كۈنلىرى</string>
+    <string name="widget_fonts_cal_day">كۈن سانلىرى</string>
+    <string name="widget_fonts_cal_agenda">كۈن تەرتىپى</string>
+    <string name="widget_fonts_wx_value">تېمپېراتۇرا</string>
+    <string name="widget_fonts_wx_city">جاي</string>
+    <string name="widget_fonts_wx_status">ھالەت / ئەھۋال</string>
+    <string name="widget_fonts_wx_details">تەپسىلاتلار ۋە ئالدىن مۆلچەر</string>
+    <string name="widget_fonts_alarm_time">ۋاقىت</string>
+    <string name="widget_fonts_alarm_weekday">ھەپتە كۈنى</string>
+    <string name="widget_fonts_alarm_countdown">ئارقىغا ساناش</string>
+    <string name="widget_fonts_music_caption">مۇزىكا تېكىستى</string>
+    <string name="widget_fonts_follow">ئومۇمىي خەت نۇسخىسىغا ئەگىشىش</string>
+    <string name="widget_fonts_builtin">VHENSSans</string>
+    <string name="widget_fonts_sans">سىستېما سەنسېرىف</string>
+    <string name="widget_fonts_serif">سىستېما سېرىف</string>
+    <string name="widget_fonts_mono">سىستېما تەكشى كەڭلىكلىك</string>
+    <string name="widget_fonts_imported">ئەكىرىلگەن خەت نۇسخىسى</string>
+    <string name="widget_fonts_imported_missing">ئەكىرىلگەن خەت نۇسخىسى ئىشلەتمىدى (ئومۇمىيغا ئەگىشىدۇ)</string>
+</resources>

@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Localized 8-step Setup Wizard strings (14 locales, shared key set). -->
+<resources>
+    <string name="wizard_title_welcome">1/8 35Garaho へようこそ</string>
+    <string name="wizard_title_keys">2/8 OEM キープロファイルとソフトキー</string>
+    <string name="wizard_title_grid">3/8 グリッドのプリセット（既定は 3×4）</string>
+    <string name="wizard_title_tiles">4/8 タイルの透明度スタイル</string>
+    <string name="wizard_title_launcher">5/8 既定のホームアプリ</string>
+    <string name="wizard_title_permissions">6/8 任意の権限</string>
+    <string name="wizard_title_guide">7/8 基本のキー操作ガイド</string>
+    <string name="wizard_title_complete">8/8 セットアップ完了！</string>
+    <string name="wizard_desc_welcome">Garaho 折りたたみ式ケータイ向けの、100% 物理キー操作の縦画面タイルランチャー。広告なし、オフライン優先。</string>
+    <string name="wizard_desc_keys">検出されたプロファイル：%1$s。お使いの端末のキーマップを選ぶか、実キーをテストしてください。</string>
+    <string name="wizard_desc_grid">3×4 はキーパッドの 1-9/*/0/# に 1 対 1 で対応し、すぐに起動できます。</string>
+    <string name="wizard_desc_tiles">独立した背景レイヤーにより、枠線も影もない 0% の完全透明タイルが使えます。</string>
+    <string name="wizard_desc_launcher">35Garaho を既定のホームに設定すると、ホームキーから確実に戻れます。</string>
+    <string name="wizard_desc_permissions">権限はすべて任意です。拒否しても機能は穏やかに縮退します。</string>
+    <string name="wizard_desc_guide">ホームの既定操作：OK=アプリ一覧、長押し OK=設定、下=タイル選択、数字=ダイヤル。選択中：OK=開く、長押し OK=メニュー。</string>
+    <string name="wizard_desc_complete">35Garaho を使い始めるか、タブレットの .vhlbackup アーカイブをインポートして自動移行しましょう。</string>
+    <string name="wizard_profile_kyocera">KYOCERA（GRATINA / KYF42 - 4 ソフトキー）</string>
+    <string name="wizard_profile_sharp">SHARP（AQUOS Keitai - 2 ソフトキー）</string>
+    <string name="wizard_profile_fujitsu">FUJITSU / FCNT（2 ソフトキー + F1–F3）</string>
+    <string name="wizard_profile_generic">汎用 Android キーパッド</string>
+    <string name="wizard_choice_continue">続ける</string>
+    <string name="wizard_choice_key_tester">キーテストを開く</string>
+    <string name="wizard_grid_classic">3×4 クラシック Garaho（推奨）</string>
+    <string name="wizard_grid_large">3×3 大きめのタイル</string>
+    <string name="wizard_grid_compact">4×5 コンパクト</string>
+    <string name="wizard_tile_solid">塗りつぶしタイル（100%）</string>
+    <string name="wizard_tile_translucent">半透明カード（55%）</string>
+    <string name="wizard_tile_transparent">完全透明 0%（枠線なし）</string>
+    <string name="wizard_choice_open_settings">システム設定を開く</string>
+    <string name="wizard_choice_next_step">次の手順へ</string>
+    <string name="wizard_choice_permissions">権限と診断を確認</string>
+    <string name="wizard_choice_got_it">了解 → 完了</string>
+    <string name="wizard_choice_finish">完了して 35Garaho を開く</string>
+    <string name="wizard_choice_import">.vhlbackup をインポート（自動移行）</string>
+    <string name="wizard_soft_skip">スキップ</string>
+    <string name="wizard_soft_select">選択</string>
+    <string name="wizard_soft_next">次へ</string>
+    <string name="wizard_soft_done">完了</string>
+</resources>

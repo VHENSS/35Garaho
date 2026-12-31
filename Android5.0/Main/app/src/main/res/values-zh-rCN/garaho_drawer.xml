@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="drawer_anim_section">抽屉动效</string>
+    <string name="drawer_hide_hint">显示抽屉顶部提示</string>
+    <string name="drawer_open_anim">打开动画</string>
+    <string name="drawer_open_anim_hint">打开时淡入并滑动显示应用抽屉。</string>
+    <string name="drawer_close_anim">关闭动画</string>
+    <string name="drawer_close_anim_hint">返回桌面之前淡出应用抽屉。</string>
+    <string name="drawer_anim_all_off">全部动效已关闭</string>
+</resources>

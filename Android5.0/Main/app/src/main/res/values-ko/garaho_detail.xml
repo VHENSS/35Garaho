@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="detail_month_fmt">‹ %1$s ›   (* / #)</string>
+    <string name="detail_today">오늘</string>
+    <string name="detail_tomorrow">내일</string>
+    <string name="detail_yesterday">어제</string>
+    <string name="detail_in_days">%1$d일 후</string>
+    <string name="detail_days_ago">%1$d일 전</string>
+    <string name="detail_agenda">일정</string>
+    <string name="detail_view_agenda">오늘 일정 보기</string>
+    <string name="detail_refresh">일정 새로 고침</string>
+    <string name="detail_no_events">이 날 일정 없음</string>
+    <string name="detail_empty_hint">0 오늘 · 왼쪽 소프트키: 시스템 달력</string>
+    <string name="detail_all_day">종일</string>
+    <string name="detail_prev_month">* 이전 달</string>
+    <string name="detail_next_month"># 다음 달</string>
+    <string name="detail_system_calendar">시스템 달력</string>
+    <string name="detail_back">뒤로</string>
+</resources>

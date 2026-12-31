@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="drawer_all_colors">すべての色</string>
+    <string name="drawer_color_red">赤</string>
+    <string name="drawer_color_orange">オレンジ</string>
+    <string name="drawer_color_yellow">黄色</string>
+    <string name="drawer_color_lime">ライム</string>
+    <string name="drawer_color_green">緑</string>
+    <string name="drawer_color_mint">ミント</string>
+    <string name="drawer_color_cyan">シアン</string>
+    <string name="drawer_color_sky">スカイ</string>
+    <string name="drawer_color_blue">青</string>
+    <string name="drawer_color_violet">すみれ色</string>
+    <string name="drawer_color_purple">紫</string>
+    <string name="drawer_color_rose">ローズ</string>
+    <string name="drawer_color_dark">ダーク</string>
+    <string name="drawer_color_gray">グレー</string>
+    <string name="drawer_color_white">白</string>
+    <string name="drawer_color_other">その他</string>
+</resources>

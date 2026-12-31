@@ -1,0 +1,24 @@
+<resources>
+    <string name="native_open_style">Native launch style</string>
+    <string name="native_return_style">Native return style</string>
+    <string name="native_icon_scale">Zoom from icon</string>
+    <string name="native_icon_reveal">Reveal from icon</string>
+    <string name="native_bottom">Expand from bottom</string>
+    <string name="native_center">Center expand</string>
+    <string name="native_system">System default</string>
+    <string name="native_home_return">Home transition</string>
+    <string name="native_task_return">Task switch</string>
+    <string name="native_center_return">Center shrink</string>
+    <string name="panel_motion_section">Settings, controls, notifications &amp; edit</string>
+    <string name="panel_open_style">Panel opening</string>
+    <string name="panel_close_style">Panel closing</string>
+    <string name="native_bottom_slide">Slide in from bottom</string>
+    <string name="panel_slide_in">Slide up</string>
+    <string name="panel_slide_out">Slide down</string>
+    <string name="panel_zoom_in">Zoom in</string>
+    <string name="panel_zoom_out">Zoom out</string>
+    <string name="panel_fade_in">Fade in</string>
+    <string name="panel_fade_out">Fade out</string>
+    <string name="panel_side_in">Slide from left</string>
+    <string name="panel_side_out">Slide to right</string>
+</resources>

@@ -1,0 +1,28 @@
+<resources>
+    <string name="ctrl_settings">音楽とデバイス操作</string>
+    <string name="ctrl_album_radius">アルバムカバーの角丸</string>
+    <string name="ctrl_enable_media">アルバム情報を有効にする</string>
+    <string name="ctrl_media">メディアへのアクセス</string>
+    <string name="ctrl_media_info">通知へのアクセスを許可すると、音楽タイルに再生中の曲名・アルバムカバー・再生状態が表示されます。取得するのはメディアセッションの情報だけで、通常の通知の内容は読み取りません。対応するプレーヤーは、許可なしでも操作できます。</string>
+    <string name="ctrl_brightness">画面の明るさを変更</string>
+    <string name="ctrl_brightness_info">明るさの 2 つのボタンは、「システム設定の変更」を許可すると端末全体の明るさを調整できます。残りの 3 つはメディア音量の調整とミュートです。</string>
+    <string name="ctrl_auto">自動調整をオフにして、画面の明るさを手動で調整しますか？</string>
+    <string name="ctrl_idle">再生中の音楽はありません</string>
+    <string name="ctrl_denied">この端末では操作できません。</string>
+    <string name="ctrl_fixed">この端末のメディア音量は固定されています。</string>
+    <string name="ctrl_enabled">許可済み</string>
+    <string name="ctrl_level_layout">明るさ・音量のレイアウト</string>
+    <string name="ctrl_level_layout_row">均等な 1 行</string>
+    <string name="ctrl_level_layout_grid">2 行グリッド</string>
+    <string name="ctrl_level_layout_compact">中央にコンパクト</string>
+    <string name="ctrl_level_layout_hint">4×2 の明るさ・音量ウィジェットのボタン配置を選びます。順序は「明るさダウン、明るさアップ、音量ダウン、音量アップ、ミュート」で固定です。</string>
+    <string name="ctrl_level_buttons">表示するボタン</string>
+    <string name="ctrl_level_buttons_hint">必要なボタンだけを表示できます。少なくとも 1 つは表示されます。</string>
+    <string name="ctrl_level_keep_one">ボタンは少なくとも 1 つ必要です。</string>
+    <string name="ctrl_level_bright_down">明るさダウン</string>
+    <string name="ctrl_level_bright_up">明るさアップ</string>
+    <string name="ctrl_level_volume_down">音量ダウン</string>
+    <string name="ctrl_level_volume_up">音量アップ</string>
+    <string name="ctrl_level_mute">ミュート / 解除</string>
+    <string name="ctrl_music_text">音楽テキスト</string>
+</resources>

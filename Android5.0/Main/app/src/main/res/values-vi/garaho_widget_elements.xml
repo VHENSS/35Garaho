@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="we_hide_element">Ẩn phần tử</string>
+    <string name="we_show_element">Hiện phần tử</string>
+    <string name="we_add_element">Thêm phần tử</string>
+    <string name="we_restore_defaults">Khôi phục phần tử mặc định</string>
+    <string name="we_element_time">Giờ &amp; phút</string>
+    <string name="we_element_seconds">Giây</string>
+    <string name="we_element_ampm">SA/CH</string>
+    <string name="we_element_date">Ngày</string>
+    <string name="we_element_weekday">Thứ trong tuần</string>
+    <string name="we_element_year">Năm</string>
+    <string name="we_element_full_date">Ngày đầy đủ</string>
+    <string name="we_element_custom">Văn bản tùy chỉnh</string>
+    <string name="we_hidden_element_fmt">%1$s (đã ẩn)</string>
+    <string name="we_add_element_hint">Chọn phần tử đang ẩn để khôi phục lại vị trí và kiểu dáng đã lưu, hoặc thêm phần tử mới.</string>
+    <string name="we_elements_all_present">Tất cả phần tử đều đã được hiển thị.</string>
+    <string name="we_elements_title">Phần tử</string>
+    <string name="we_elements_hint">Có thể ẩn và khôi phục phần tử mà không mất vị trí. Thay đổi có hiệu lực ngay.</string>
+    <string name="we_restore_defaults_msg">Hiện các phần tử mặc định và ẩn các phần tử khác. Phần tử ẩn, vị trí và kiểu dáng vẫn được giữ; có thể hoàn tác.</string>
+    <string name="we_toast_element_hidden">Đã ẩn phần tử — vị trí và kiểu dáng được giữ lại. Khôi phục trong Thêm phần tử.</string>
+    <string name="we_toast_element_restored">Đã khôi phục phần tử</string>
+    <string name="we_toast_element_added">Đã thêm phần tử</string>
+    <string name="we_toast_defaults_restored">Đã khôi phục phần tử mặc định — có thể hoàn tác</string>
+    <string name="we_toast_defaults_unchanged">Các phần tử mặc định đã được hiển thị</string>
+    <string name="we_toast_last_visible">Phải còn ít nhất một phần tử hiển thị</string>
+</resources>

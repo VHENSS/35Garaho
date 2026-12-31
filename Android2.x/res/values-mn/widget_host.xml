@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="widget_host_add">Гуравдагч талын виджет нэмэх</string>
+    <string name="widget_host_experimental">Гуравдагч талын виджетийг ердийн хавтан шиг зөөж, хэмжээг өөрчилж, устгаж болох бөгөөд доторх товчлуурууд ажиллана. Зарим виджет зөв харагдахгүй байж болно.</string>
+    <string name="widget_host_failed">Виджетийг нэмж чадсангүй</string>
+    <string name="widget_host_tile">Апп виджет · %1$s</string>
+</resources>

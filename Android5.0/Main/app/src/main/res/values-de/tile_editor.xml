@@ -1,0 +1,11 @@
+<resources>
+    <string name="tile_layout_editor">Rechteckige Kachel-Anordnung</string>
+    <string name="tile_layout_2x1">2 × 1 App-Kachel</string>
+    <string name="tile_layout_4x2">4 × 2 App-Kachel</string>
+    <string name="tile_layout_1x2">1 × 2 App-Kachel</string>
+    <string name="tile_layout_2x4">2 × 4 App-Kachel</string>
+    <string name="tile_layout_elements">Symbol,Name</string>
+    <string name="tile_layout_show_icon">Symbol anzeigen</string>
+    <string name="tile_layout_show_label">Namen anzeigen</string>
+    <string name="tile_layout_max_lines">Max. Zeilen</string>
+</resources>

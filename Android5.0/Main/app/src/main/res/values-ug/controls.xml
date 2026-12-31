@@ -1,0 +1,28 @@
+<resources>
+    <string name="ctrl_settings">مۇزىكا ۋە ئۈسكۈنە كونتروللىرى</string>
+    <string name="ctrl_album_radius">ئالبوم بۇرجەك رادىئۇسى</string>
+    <string name="ctrl_enable_media">ئالبوم ئۇچۇرىنى قوزغىتىش</string>
+    <string name="ctrl_media">مېدىيا زىيارەت ئىجازىتى</string>
+    <string name="ctrl_media_info">نۆۋەتتىكى ئالبوم ۋە مۇقاۋىنى كۆرۈش ئۈچۈن 35Garaho گە ئۇقتۇرۇش زىيارەت ئىجازىتىنى بېرىڭ. پەقەت مېدىيا سېشنلىرى ئىشلىتىلىدۇ. ئۇقتۇرۇش مەزمۇنى ئوقۇلمايدۇ ۋە ساقلانمايدۇ. قويۇش كۇنۇپكىلىرى زىيارەت ئىجازىتىسىزمۇ قوللايدىغان قويغۇچلاردا ئىشلەيدۇ.</string>
+    <string name="ctrl_brightness">ئېكران يورۇقلۇقىنى ئۆزگەرتىش</string>
+    <string name="ctrl_brightness_info">ئىككى قۇياش كۇنۇپكىسى ئەپلەر ئارا ئېكران يورۇقلۇقىنى تەڭشەيدۇ. پەقەت بۇ ئىككى كۇنۇپكىغا سىستېما تەڭشەكلىرىنى ئۆزگەرتىش ئىجازىتى كېرەك. قالغان ئۈچ كۇنۇپكا مېدىيا ئاۋازىنى ئۆزگەرتىدۇ.</string>
+    <string name="ctrl_auto">بۇ ئۈسكۈنە ئۈچۈن قولدا يورۇقلۇق دەرىجىسى تەڭشەش ئۈچۈن ئاپتوماتىك يورۇقلۇق ئېتىلسۇنمۇ؟</string>
+    <string name="ctrl_idle">مۇزىكا قويۇلمايۋاتىدۇ</string>
+    <string name="ctrl_denied">بۇ كونترول بۇ ئۈسكۈنىدە ئىشلىتىلەلمەيدۇ.</string>
+    <string name="ctrl_fixed">مېدىيا ئاۋازى بۇ ئۈسكۈنىدە مۇقىملاشتۇرۇلغان.</string>
+    <string name="ctrl_enabled">رۇخسەت قىلىندى</string>
+    <string name="ctrl_level_layout">يورۇقلۇق ۋە ئاۋاز ئورۇنلاشتۇرمىسى</string>
+    <string name="ctrl_level_layout_row">تەكشى بىر قۇر</string>
+    <string name="ctrl_level_layout_grid">ئىككى قۇرلۇق تور</string>
+    <string name="ctrl_level_layout_compact">ئوتتۇرىغا تىزىلغان ئىخچام</string>
+    <string name="ctrl_level_layout_hint">4×2 يورۇقلۇق ۋە ئاۋاز ۋىجېتىنىڭ كۇنۇپكىلىرىنى قانداق تىزىشىنى تاللاڭ. تەرتىپى ئۆزگەرمەيدۇ: يورۇقلۇق تۆۋەنلىتىش، يورۇقلۇق ئاشۇرۇش، ئاۋاز تۆۋەنلىتىش، ئاۋاز ئاشۇرۇش، ئاۋازسىزلاشتۇرۇش.</string>
+    <string name="ctrl_level_buttons">كۆرسىتىلىدىغان كۇنۇپكىلار</string>
+    <string name="ctrl_level_buttons_hint">پەقەت كېرەكلىك ئىقتىدارلارنىلا ساقلاڭ. كەم دېگەندە بىر كۇنۇپكا كۆرۈنۈپ تۇرۇشى كېرەك.</string>
+    <string name="ctrl_level_keep_one">كەم دېگەندە بىر كۇنۇپكا كۆرۈنۈپ تۇرۇشى كېرەك.</string>
+    <string name="ctrl_level_bright_down">يورۇقلۇقنى تۆۋەنلىتىش</string>
+    <string name="ctrl_level_bright_up">يورۇقلۇقنى ئاشۇرۇش</string>
+    <string name="ctrl_level_volume_down">ئاۋازنى تۆۋەنلىتىش</string>
+    <string name="ctrl_level_volume_up">ئاۋازنى ئاشۇرۇش</string>
+    <string name="ctrl_level_mute">ئاۋازسىزلاشتۇرۇش / ئاۋازنى ئېچىش</string>
+    <string name="ctrl_music_text">مۇزىكا تېكىستى</string>
+</resources>

@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="wiz2_title_mode">Willkommen bei 35Garaho</string>
+    <string name="wiz2_lead_mode">Wählen Sie, wie Sie beginnen möchten. Alles lässt sich später fein einstellen.</string>
+    <string name="wiz2_title_keys">Gerät &amp; Tasten</string>
+    <string name="wiz2_lead_keys">Legen Sie fest, wie sich dieses Gerät verhält. Die Standardwerte passen zu den meisten Klapphandys.</string>
+    <string name="wiz2_title_home">Startseiten-Layout</string>
+    <string name="wiz2_lead_home">Wählen Sie das Kachelraster, das zu Ihrer Tastatur passt.</string>
+    <string name="wiz2_title_tiles">Kachelstil</string>
+    <string name="wiz2_lead_tiles">Legen Sie fest, wie viel vom Kachelhintergrund sichtbar ist.</string>
+    <string name="wiz2_title_launcher">Standard-Start-App</string>
+    <string name="wiz2_title_permissions">Berechtigungen</string>
+    <string name="wiz2_title_demo">Tasten ausprobieren</string>
+    <string name="wiz2_lead_demo">Drücken Sie Steuerkreuz und OK, um die Reaktion zu sehen.</string>
+    <string name="wiz2_title_ready">Alles bereit</string>
+    <string name="wiz2_lead_ready">Alles ist eingerichtet. Sie können dies später in den Einstellungen ändern.</string>
+    <string name="wiz2_lead_language">Wählen Sie die Sprache für 35Garaho. Sie können sie später ändern.</string>
+    <string name="wiz2_back">Zurück</string>
+    <string name="wiz2_continue">Weiter</string>
+    <string name="wiz2_start">35Garaho starten</string>
+    <string name="wiz2_section_device">Gerät</string>
+    <string name="wiz2_section_keys">Tasten</string>
+    <string name="wiz2_section_profile">Tastenprofil</string>
+    <string name="wiz2_softkey_layout">Softkey-Layout</string>
+    <string name="wiz2_key_learning">Geführtes Tastenlernen</string>
+    <string name="wiz2_key_learning_detail">LT, RT, LB, RB und Löschen der Reihe nach lernen.</string>
+    <string name="wiz2_continue_home">Weiter zum Startseiten-Layout</string>
+    <string name="wiz2_language_keep">Aktuelle Sprache behalten</string>
+    <string name="wiz2_language_change">Sprache ändern</string>
+    <string name="wiz2_demo_pressed">Gedrückte Tasten</string>
+    <string name="wiz2_demo_waiting">Warten auf eine Taste…</string>
+    <string name="wiz2_demo_try_ok">OK-Taste testen</string>
+</resources>

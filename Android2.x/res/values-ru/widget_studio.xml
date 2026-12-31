@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="widget_studio_title">Оформление и взаимодействие</string>
+    <string name="widget_studio_hint">Настройте отрисовку компонента и действие при нажатии. Изменения применяются сразу.</string>
+    <string name="widget_studio_open_app">Открыть приложение</string>
+    <string name="widget_studio_appearance">Преобразование содержимого</string>
+    <string name="widget_studio_scale">Масштаб содержимого</string>
+    <string name="widget_studio_dx">Горизонтальное смещение</string>
+    <string name="widget_studio_dy">Вертикальное смещение</string>
+    <string name="widget_studio_padding">Внутренние поля…</string>
+    <string name="widget_studio_size">Размер плитки</string>
+    <string name="widget_studio_edit_content">Изменить содержимое / кнопки</string>
+    <string name="widget_studio_reset">Сбросить масштаб, смещение и область нажатия</string>
+    <string name="widget_studio_reset_done">Настройки компонента восстановлены</string>
+    <string name="widget_studio_chooser_title">Действие при нажатии · %1$s</string>
+    <string name="widget_studio_chooser_hint">Выберите, что делает нажатие на этот компонент. «Автоматически» рекомендует установленное приложение и при его отсутствии использует системный пункт.</string>
+    <string name="widget_studio_open_none">Без действия</string>
+    <string name="widget_studio_installed_apps">Установленные приложения</string>
+    <string name="widget_studio_no_apps">Нет доступных установленных приложений</string>
+    <string name="widget_studio_open_auto">Автоматически · %1$s</string>
+    <string name="widget_studio_open_auto_none">Автоматически · подходящего приложения нет</string>
+    <string name="widget_studio_system_alarm">Системный будильник</string>
+    <string name="widget_studio_system_calendar">Системный календарь</string>
+    <string name="widget_studio_system_weather">Поиск погоды в интернете</string>
+    <string name="widget_studio_system_settings">Системные настройки</string>
+</resources>

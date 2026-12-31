@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="dsh_v_modern">Hiện đại</string>
+    <string name="dsh_text_color">Màu chữ màn hình chính</string>
+    <string name="dsh_text_theme_default">Theo chủ đề</string>
+    <string name="dsh_text_custom">RGB tùy chỉnh</string>
+    <string name="dsh_red">Đỏ</string>
+    <string name="dsh_green">Xanh lá</string>
+    <string name="dsh_blue">Xanh dương</string>
+    <string name="dsh_text_presets">Cài sẵn</string>
+    <string name="dsh_drawer_text">Màu chữ ngăn kéo</string>
+    <string name="dsh_follow_home">Theo màn hình chính</string>
+    <string name="dsh_independent">Tùy chỉnh riêng</string>
+    <string name="dsh_modern_hint">Ô trong suốt trên hình nền với vòng tiêu điểm gọn gàng.</string>
+    <string name="dsh_panel_motion">Chuyển động bảng</string>
+    <string name="dsh_panel_open_style">Kiểu mở</string>
+    <string name="dsh_panel_close_style">Kiểu đóng</string>
+    <string name="dsh_panel_instant">Tức thì</string>
+    <string name="dsh_panel_slide">Trượt từ dưới lên</string>
+    <string name="dsh_panel_fade">Mờ dần</string>
+    <string name="dsh_panel_duration">Thời lượng</string>
+    <string name="dsh_panel_motion_hint">Chỉ dành cho bảng chính cấp cao nhất; trang con và bộ chọn Cài đặt vẫn tức thì.</string>
+    <string name="dsh_text_hint">Tự động giữ màu chữ của chủ đề. Tùy chỉnh dùng giá trị RGB bên dưới.</string>
+</resources>

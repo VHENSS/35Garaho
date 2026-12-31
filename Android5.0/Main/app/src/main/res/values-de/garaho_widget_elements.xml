@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="we_hide_element">Element ausblenden</string>
+    <string name="we_show_element">Element anzeigen</string>
+    <string name="we_add_element">Element hinzufügen</string>
+    <string name="we_restore_defaults">Standardelemente wiederherstellen</string>
+    <string name="we_element_time">Stunden &amp; Minuten</string>
+    <string name="we_element_seconds">Sekunden</string>
+    <string name="we_element_ampm">AM/PM</string>
+    <string name="we_element_date">Datum</string>
+    <string name="we_element_weekday">Wochentag</string>
+    <string name="we_element_year">Jahr</string>
+    <string name="we_element_full_date">Vollständiges Datum</string>
+    <string name="we_element_custom">Eigener Text</string>
+    <string name="we_hidden_element_fmt">%1$s (ausgeblendet)</string>
+    <string name="we_add_element_hint">Wählen Sie ein ausgeblendetes Element aus, um es mit gespeicherter Position und gespeichertem Stil wiederherzustellen, oder fügen Sie ein neues hinzu.</string>
+    <string name="we_elements_all_present">Alle Elemente werden bereits angezeigt.</string>
+    <string name="we_elements_title">Elemente</string>
+    <string name="we_elements_hint">Elemente können ausgeblendet und wiederhergestellt werden, ohne ihre Position zu verlieren. Änderungen gelten sofort.</string>
+    <string name="we_restore_defaults_msg">Zeigt die Standardelemente und blendet die anderen aus. Ausgeblendete Elemente sowie ihre Position und ihr Stil bleiben erhalten; Rückgängig ist möglich.</string>
+    <string name="we_toast_element_hidden">Element ausgeblendet – Position und Stil bleiben erhalten. Wiederherstellen über „Element hinzufügen“.</string>
+    <string name="we_toast_element_restored">Element wiederhergestellt</string>
+    <string name="we_toast_element_added">Element hinzugefügt</string>
+    <string name="we_toast_defaults_restored">Standardelemente wiederhergestellt – Rückgängig ist möglich</string>
+    <string name="we_toast_defaults_unchanged">Die Standardelemente werden bereits angezeigt</string>
+    <string name="we_toast_last_visible">Mindestens ein Element muss sichtbar bleiben</string>
+</resources>

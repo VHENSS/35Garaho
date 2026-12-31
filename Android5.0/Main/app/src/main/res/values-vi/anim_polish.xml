@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="motion_all_off">Tắt tất cả hiệu ứng</string>
+    <string name="motion_all_off_hint">Được ưu tiên hơn mọi cài đặt hiệu ứng bên dưới: mở và quay lại ứng dụng, danh sách ứng dụng, hộp thoại, phản hồi nút, chuyển chủ đề và chuyển động trên màn hình chính đều diễn ra tức thời. Các công tắc riêng vẫn giữ giá trị đã lưu.</string>
+</resources>

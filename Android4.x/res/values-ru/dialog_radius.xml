@@ -1,0 +1,11 @@
+<resources>
+    <string name="dialog_radius_heading">Радиус скругления диалогов</string>
+    <string name="dialog_radius_hint">Задаёт внешнее скругление углов диалогов настроек. «Независимый» использует ползунок ниже; «Как у плитки» — скругление плитки активной темы; «Как у значка» — пользовательский радиус значков в dp. Внутренние карточки сохраняют небольшое скругление, а в диалогах слишком большие значения ограничиваются 96 dp.</string>
+    <string name="dialog_radius_mode_independent">Независимый</string>
+    <string name="dialog_radius_mode_tile">Как у плитки</string>
+    <string name="dialog_radius_mode_icon">Как у значка</string>
+    <string name="dialog_radius_slider">Радиус скругления</string>
+    <string name="dialog_radius_following">Текущее скругление диалогов: %1$d dp</string>
+    <string name="dialog_corners_disable">Отключить скругление углов окон</string>
+    <string name="dialog_corners_disable_hint">Использовать прямые углы для диалогов и панелей настроек</string>
+</resources>

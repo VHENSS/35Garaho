@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="z_auto_fill">Автозаполнение пустот после удаления</string>
+    <string name="z_bounce">Сила отскока у края</string>
+    <string name="z_drawer_rows">Строки меню приложений</string>
+    <string name="z_gap_link">Связать горизонтальный и вертикальный интервалы</string>
+</resources>

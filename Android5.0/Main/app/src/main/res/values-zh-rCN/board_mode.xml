@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="board_mode">桌面模式</string>
+    <string name="board_infinite">无限空间</string>
+    <string name="board_set_space_home">将当前视野设为主页</string>
+    <string name="board_space_home_saved">已保存主页范围</string>
+    <string name="board_choose_space_home">选择主页范围</string>
+    <string name="board_space_home_hint">拖动画面调整主页范围，选框与网格行列数一致。确认后可向四周扩展。</string>
+    <string name="board_go_space_home">返回主页</string>
+    <string name="board_space_home_invalid">范围内须有磁贴，四边不能切过磁贴。请移动选区。</string>
+    <string name="board_custom_home">自定义主页范围</string>
+    <string name="board_home_x">主页起始列 (X)</string>
+    <string name="board_home_y">主页起始行 (Y)</string>
+</resources>

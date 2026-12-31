@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="dsh_v_modern">モダン</string>
+    <string name="dsh_text_color">ホームの文字色</string>
+    <string name="dsh_text_theme_default">テーマに従う</string>
+    <string name="dsh_text_custom">カスタム RGB</string>
+    <string name="dsh_red">赤</string>
+    <string name="dsh_green">緑</string>
+    <string name="dsh_blue">青</string>
+    <string name="dsh_text_presets">プリセット</string>
+    <string name="dsh_drawer_text">ドロワーの文字色</string>
+    <string name="dsh_follow_home">ホームに従う</string>
+    <string name="dsh_independent">個別設定</string>
+    <string name="dsh_modern_hint">壁紙に透明タイル、アクセントのリングでフォーカスを表示します。</string>
+    <string name="dsh_panel_motion">パネルの動き</string>
+    <string name="dsh_panel_open_style">開くとき</string>
+    <string name="dsh_panel_close_style">閉じるとき</string>
+    <string name="dsh_panel_instant">即時</string>
+    <string name="dsh_panel_slide">下からスライド</string>
+    <string name="dsh_panel_fade">フェード</string>
+    <string name="dsh_panel_duration">時間</string>
+    <string name="dsh_panel_motion_hint">最上位パネルのみ。設定のサブページと選択画面は即時表示です。</string>
+    <string name="dsh_text_hint">自動はテーマの文字色を使用します。カスタムは下の RGB 値を使用します。</string>
+</resources>

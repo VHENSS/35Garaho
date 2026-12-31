@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="v_dark_mode">ダークモード</string>
+    <string name="v_dark_hint">システムに従うか、すべてのテーマ・背景・ダイアログ・ウィジェットをライト／ダークに固定します。ダークモードでは専用の暗い配色を使い、ライトモードの色の選択は保持されます。</string>
+    <string name="v_dark_follow">システムに従う</string>
+    <string name="v_dark_light">ライト</string>
+    <string name="v_dark_dark">ダーク</string>
+    <string name="v_wall_dim">壁紙の暗さ</string>
+    <string name="v_wall_dim_hint">カスタム背景画像にのみ黒いオーバーレイを重ねます（単色・既定の背景・システム壁紙には適用されません）。0% でそのままです。</string>
+    <string name="v_dark_neo_note">ダークモードでは暗いレリーフ配色を使用します。ライトモードのベース選択は保存され、戻すと復元されます。</string>
+</resources>

@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="perm_title">Разрешения и доступ</string>
+    <string name="perm_summary_counts">Выдано %1$d из %2$d необязательных разрешений</string>
+    <string name="perm_summary_all_granted">Все необязательные разрешения выданы: %1$d</string>
+    <string name="perm_status_denied">Не выдано</string>
+</resources>

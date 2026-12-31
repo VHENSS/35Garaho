@@ -1,0 +1,24 @@
+<resources>
+    <string name="native_open_style">起動時の標準アニメ</string>
+    <string name="native_return_style">戻る時の標準アニメ</string>
+    <string name="native_icon_scale">アイコンから拡大</string>
+    <string name="native_icon_reveal">アイコンから展開</string>
+    <string name="native_bottom">下から展開</string>
+    <string name="native_center">中央から拡大</string>
+    <string name="native_system">システム標準</string>
+    <string name="native_home_return">下へスライド</string>
+    <string name="native_task_return">左右に切り替え</string>
+    <string name="native_center_return">中央へ縮小</string>
+    <string name="panel_motion_section">設定・コントロール・通知・編集</string>
+    <string name="panel_open_style">パネルを開く動き</string>
+    <string name="panel_close_style">パネルを閉じる動き</string>
+    <string name="native_bottom_slide">下からスライドイン</string>
+    <string name="panel_slide_in">下からスライド</string>
+    <string name="panel_slide_out">下へスライド</string>
+    <string name="panel_zoom_in">拡大</string>
+    <string name="panel_zoom_out">縮小</string>
+    <string name="panel_fade_in">フェードイン</string>
+    <string name="panel_fade_out">フェードアウト</string>
+    <string name="panel_side_in">左からスライド</string>
+    <string name="panel_side_out">右へスライド</string>
+</resources>

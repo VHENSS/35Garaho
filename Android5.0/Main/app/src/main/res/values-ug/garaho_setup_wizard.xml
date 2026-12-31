@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="wiz2_title_mode">35Garaho غا خۇش كەلدىڭىز</string>
+    <string name="wiz2_lead_mode">قانداق باشلاشنى تاللاڭ. ھەممە تەڭشەكنى كېيىن ئىنچىكە تەڭشەلەيسىز.</string>
+    <string name="wiz2_title_keys">ئۈسكۈنە ۋە كۇنۇپكا</string>
+    <string name="wiz2_lead_keys">بۇ ئۈسكۈنىنىڭ كۇنۇپكا ھەرىكىتىنى تاللاڭ. كۆڭۈلدىكى تەڭشەك كۆپىنچە ياپونىيە يانفونلىرىغا ماس كېلىدۇ.</string>
+    <string name="wiz2_title_home">ئۈستەلئۈستى ئورۇنلاشتۇرمىسى</string>
+    <string name="wiz2_lead_home">كۇنۇپكىڭىزغا ماس كېلىدىغان كاتەكچە تورىنى تاللاڭ.</string>
+    <string name="wiz2_title_tiles">كاتەكچە ئۇسلۇبى</string>
+    <string name="wiz2_lead_tiles">كاتەكچە تەگلىكىنىڭ كۆرۈنۈش دەرىجىسىنى تاللاڭ.</string>
+    <string name="wiz2_title_launcher">كۆڭۈلدىكى ئۈستەلئۈستى ئەپى</string>
+    <string name="wiz2_title_permissions">ھوقۇق</string>
+    <string name="wiz2_title_demo">كۇنۇپكىلارنى سىناڭ</string>
+    <string name="wiz2_lead_demo">يۆنىلىش كۇنۇپكىسى ۋە OK نى بېسىپ ئىنكاسىنى كۆرۈڭ.</string>
+    <string name="wiz2_title_ready">تەييار</string>
+    <string name="wiz2_lead_ready">ھەممىسى تەڭشەلدى. كېيىن تەڭشەكتە ئۆزگەرتەلەيسىز.</string>
+    <string name="wiz2_lead_language">35Garaho دا ئىشلىتىلىدىغان تىلنى تاللاڭ. كېيىن ئالماشتۇرالايسىز.</string>
+    <string name="wiz2_back">قايتىش</string>
+    <string name="wiz2_continue">داۋاملاشتۇرۇش</string>
+    <string name="wiz2_start">35Garaho نى ئىشلىتىشنى باشلاش</string>
+    <string name="wiz2_section_device">ئۈسكۈنە</string>
+    <string name="wiz2_section_keys">كۇنۇپكا</string>
+    <string name="wiz2_section_profile">كۇنۇپكا ئۆلچىمى</string>
+    <string name="wiz2_softkey_layout">يۇمشاق كۇنۇپكا تەرتىپى</string>
+    <string name="wiz2_key_learning">يېتەكلىما كۇنۇپكا ئۆگىنىش</string>
+    <string name="wiz2_key_learning_detail">LT، RT، LB، RB ۋە تازىلاشنى تەرتىپ بىلەن ئۆگىنىڭ.</string>
+    <string name="wiz2_continue_home">داۋام: ئۈستەلئۈستى ئورۇنلاشتۇرمىسى</string>
+    <string name="wiz2_language_keep">نۆۋەتتىكى تىلنى ساقلاش</string>
+    <string name="wiz2_language_change">تىلنى ئالماشتۇرۇش</string>
+    <string name="wiz2_demo_pressed">بېسىلغان كۇنۇپكا</string>
+    <string name="wiz2_demo_waiting">كۇنۇپكا كۈتۈلۈۋاتىدۇ…</string>
+    <string name="wiz2_demo_try_ok">OK كۇنۇپكىسىنى سىناش</string>
+</resources>

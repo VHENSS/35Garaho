@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="softkey_bar_engine">Режим нижней панели клавиш</string>
+    <string name="softkey_engine_custom">Панель приложения (по умолчанию)</string>
+    <string name="softkey_engine_oem">Интеграция с системной панелью</string>
+    <string name="softkey_auto_hide_sys_nav">Скрывать системную навигацию</string>
+    <string name="softkey_oem_detected">Обнаружена системная поддержка: %1$s</string>
+    <string name="softkey_oem_unsupported">Системная панель не поддерживается на этом устройстве; используется панель приложения.</string>
+    <string name="drawer_icon_size">Размер значков в списке</string>
+    <string name="show_shortcut_indicators">Показывать подсказки клавиш</string>
+</resources>

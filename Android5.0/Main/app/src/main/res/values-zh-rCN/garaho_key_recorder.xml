@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="key_recorder_section">按键录制</string>
+    <string name="key_recorder_description">记录用于此动作的实体按键。长按可录制长按绑定；Ctrl、Alt、Shift 与 Meta 会随组合一起记录。</string>
+    <string name="key_recorder_default_tag">机型预设</string>
+    <string name="key_recorder_custom_tag">自定义</string>
+    <string name="key_recorder_capture_title">请按任意按键</string>
+    <string name="key_recorder_capture_hint">请按下任意实体按键。按住 %1$d ms 可录制长按绑定；按返回键取消。</string>
+    <string name="key_recorder_capture_waiting">正在等待按键…</string>
+    <string name="key_recorder_modifier_only">仅按下了修饰键 — 请按住并再按一个按键。</string>
+    <string name="key_recorder_short_press">短按</string>
+    <string name="key_recorder_long_press">长按</string>
+    <string name="key_recorder_technical">键码 %1$d · 扫描码 %2$d</string>
+    <string name="key_recorder_scan_only">扫描码 %1$d</string>
+    <string name="key_recorder_action_record">录制按键</string>
+    <string name="key_recorder_action_clear">清除自定义绑定</string>
+    <string name="key_recorder_action_reset">恢复机型预设</string>
+    <string name="key_recorder_action_save">保存并应用</string>
+    <string name="key_recorder_action_abort">取消录制</string>
+    <string name="key_recorder_soft_record">录制</string>
+    <string name="key_recorder_notice_captured">已录制 %1$s</string>
+    <string name="key_recorder_notice_same">当前已设为 %1$s</string>
+    <string name="key_recorder_notice_rejected">%1$s 保留给录制界面操作，请按其他按键。</string>
+    <string name="key_recorder_notice_conflict_other">已分配给「%1$s」。请先清除该动作，或按其他按键。</string>
+    <string name="key_recorder_notice_conflict_nav">%1$s 用于单键方向导航。请先关闭该功能，或按其他按键。</string>
+    <string name="key_recorder_notice_aborted">已取消录制。</string>
+    <string name="key_recorder_notice_cleared">已清除自定义绑定，将使用机型预设。</string>
+    <string name="key_recorder_notice_nothing_clear">当前已使用机型预设。</string>
+    <string name="key_recorder_notice_reset">所有按键重映射已恢复为机型预设；保存后生效。</string>
+    <string name="key_recorder_notice_inactive">选择日本翻盖机预设时重映射无效。切换到其他设备预设后，已录制的按键才会生效。</string>
+    <string name="key_recorder_hint_edit">上下：选择 · OK：执行 · 返回：取消 · 触屏：点按</string>
+    <string name="key_recorder_mod_ctrl">Ctrl 键</string>
+    <string name="key_recorder_mod_alt">Alt 键</string>
+    <string name="key_recorder_mod_shift">Shift 键</string>
+    <string name="key_recorder_mod_meta">Meta 键</string>
+    <string name="key_recorder_mod_sym">Sym 键</string>
+    <string name="key_recorder_mod_fn">Fn 键</string>
+</resources>

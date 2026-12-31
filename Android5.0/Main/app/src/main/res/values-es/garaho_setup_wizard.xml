@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="wiz2_title_mode">Te damos la bienvenida a 35Garaho</string>
+    <string name="wiz2_lead_mode">Elige cómo empezar. Podrás ajustar todo más tarde.</string>
+    <string name="wiz2_title_keys">Dispositivo y teclas</string>
+    <string name="wiz2_lead_keys">Elige cómo se comporta este dispositivo. El ajuste predeterminado sirve para la mayoría de móviles plegables.</string>
+    <string name="wiz2_title_home">Diseño de inicio</string>
+    <string name="wiz2_lead_home">Elige la cuadrícula que mejor se adapta a tu teclado.</string>
+    <string name="wiz2_title_tiles">Estilo de mosaico</string>
+    <string name="wiz2_lead_tiles">Elige cuánto fondo del mosaico se muestra.</string>
+    <string name="wiz2_title_launcher">App de inicio predeterminada</string>
+    <string name="wiz2_title_permissions">Permisos</string>
+    <string name="wiz2_title_demo">Prueba las teclas</string>
+    <string name="wiz2_lead_demo">Pulsa la cruceta y OK para ver cómo responden.</string>
+    <string name="wiz2_title_ready">Todo listo</string>
+    <string name="wiz2_lead_ready">Todo está configurado. Puedes cambiar esto más tarde en Ajustes.</string>
+    <string name="wiz2_lead_language">Elige el idioma de 35Garaho. Puedes cambiarlo más tarde.</string>
+    <string name="wiz2_back">Atrás</string>
+    <string name="wiz2_continue">Continuar</string>
+    <string name="wiz2_start">Empezar a usar 35Garaho</string>
+    <string name="wiz2_section_device">Dispositivo</string>
+    <string name="wiz2_section_keys">Teclas</string>
+    <string name="wiz2_section_profile">Perfil de teclas</string>
+    <string name="wiz2_softkey_layout">Disposición de teclas</string>
+    <string name="wiz2_key_learning">Aprendizaje guiado</string>
+    <string name="wiz2_key_learning_detail">Aprende LT, RT, LB, RB y Borrar en orden.</string>
+    <string name="wiz2_continue_home">Continuar: diseño de inicio</string>
+    <string name="wiz2_language_keep">Mantener idioma actual</string>
+    <string name="wiz2_language_change">Cambiar idioma</string>
+    <string name="wiz2_demo_pressed">Teclas pulsadas</string>
+    <string name="wiz2_demo_waiting">Esperando una tecla…</string>
+    <string name="wiz2_demo_try_ok">Probar la tecla OK</string>
+</resources>

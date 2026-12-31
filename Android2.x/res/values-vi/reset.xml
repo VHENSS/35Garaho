@@ -1,0 +1,17 @@
+<resources>
+    <string name="reset_default">Khôi phục mặc định</string>
+    <string name="reset_all">Tất cả cài đặt màn hình chính</string>
+    <string name="reset_shadow">Bóng &amp; vùng sáng</string>
+    <string name="reset_grid">Chỉ lưới &amp; khoảng cách</string>
+    <string name="reset_question">Khôi phục mặc định cho mục này? Các cài đặt khác sẽ giữ nguyên.</string>
+    <string name="reset_warning">Đặt lại cả hai màn hình chính, giao diện, ngăn ứng dụng, hiệu ứng, ngôn ngữ và cài đặt tiện ích? Ứng dụng bị ẩn, cách đọc tên, tệp đã nhập, dữ liệu thời tiết và quyền truy cập được giữ nguyên.</string>
+    <string name="reset_layout_warn">Khôi phục lưới, khoảng cách và các ô cho cả hai chế độ màn hình chính? Ứng dụng bị ẩn vẫn bị ẩn.</string>
+    <string name="reset_light_warn">Đặt lại bóng, vùng sáng, ánh sáng và độ sâu khi nhấn? Màu, góc và bố cục giữ nguyên.</string>
+    <string name="reset_drawer_warn">Đặt lại chế độ ngăn ứng dụng, vị trí tùy chỉnh, khoảng cách, lối tắt và hiệu ứng mở?</string>
+    <string name="neo_shadow">Cường độ bóng</string>
+    <string name="neo_gloss">Cường độ vùng sáng</string>
+    <string name="neo_custom">Tùy chỉnh</string>
+    <string name="reset_theme">Khôi phục mặc định chủ đề</string>
+    <string name="reset_lights">Khôi phục mặc định bóng &amp; vùng sáng</string>
+    <string name="reset_board">Khôi phục cả hai bố cục màn hình chính</string>
+</resources>

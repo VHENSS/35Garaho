@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="drawer_all_colors">모든 색상</string>
+    <string name="drawer_color_red">빨간색</string>
+    <string name="drawer_color_orange">주황색</string>
+    <string name="drawer_color_yellow">노란색</string>
+    <string name="drawer_color_lime">라임색</string>
+    <string name="drawer_color_green">초록색</string>
+    <string name="drawer_color_mint">민트색</string>
+    <string name="drawer_color_cyan">청록색</string>
+    <string name="drawer_color_sky">하늘색</string>
+    <string name="drawer_color_blue">파란색</string>
+    <string name="drawer_color_violet">보라색</string>
+    <string name="drawer_color_purple">자주색</string>
+    <string name="drawer_color_rose">장미색</string>
+    <string name="drawer_color_dark">어두운 색</string>
+    <string name="drawer_color_gray">회색</string>
+    <string name="drawer_color_white">흰색</string>
+    <string name="drawer_color_other">기타</string>
+</resources>

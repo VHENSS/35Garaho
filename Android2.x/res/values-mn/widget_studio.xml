@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="widget_studio_title">Гадаад төрх ба харилцан үйлдэл</string>
+    <string name="widget_studio_hint">Энэ бүрэлдэхүүн хэрхэн зурагдах, дарахад юу хийхийг тохируулна. Тохируулга шууд хэрэгжинэ.</string>
+    <string name="widget_studio_open_app">Апп нээх</string>
+    <string name="widget_studio_appearance">Агуулгын хувиргалт</string>
+    <string name="widget_studio_scale">Агуулгын масштаб</string>
+    <string name="widget_studio_dx">Хэвтээ шилжилт</string>
+    <string name="widget_studio_dy">Босоо шилжилт</string>
+    <string name="widget_studio_padding">Дотоод зай…</string>
+    <string name="widget_studio_size">Хавтангийн хэмжээ</string>
+    <string name="widget_studio_edit_content">Агуулга / товчнуудыг засварлах</string>
+    <string name="widget_studio_reset">Масштаб, шилжилт, даралтын талбарыг сэргээх</string>
+    <string name="widget_studio_reset_done">Бүрэлдэхүүний анхны утга сэргээгдлээ</string>
+    <string name="widget_studio_chooser_title">Дарах үйлдэл · %1$s</string>
+    <string name="widget_studio_chooser_hint">Энэ бүрэлдэхүүн дээр дарахад юу хийхийг сонгоно уу. “Автомат” нь суулгасан аппыг санал болгож, тохирохгүй бол системийн бичлэг рүү буцна.</string>
+    <string name="widget_studio_open_none">Үйлдэлгүй</string>
+    <string name="widget_studio_installed_apps">Суулгасан аппууд</string>
+    <string name="widget_studio_no_apps">Суулгасан апп байхгүй</string>
+    <string name="widget_studio_open_auto">Автомат · %1$s</string>
+    <string name="widget_studio_open_auto_none">Автомат · тохирох апп байхгүй</string>
+    <string name="widget_studio_system_alarm">Системийн сэрүүлэг</string>
+    <string name="widget_studio_system_calendar">Системийн хуанли</string>
+    <string name="widget_studio_system_weather">Вэб цаг агаарын хайлт</string>
+    <string name="widget_studio_system_settings">Системийн тохиргоо</string>
+</resources>

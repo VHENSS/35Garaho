@@ -1,0 +1,5 @@
+<resources>
+    <string name="z_widget_edit">Chỉnh sửa tiện ích</string>
+    <string name="z_widget_delete">Xóa tiện ích</string>
+    <string name="z_pinned">Đã thêm vào màn hình chính</string>
+</resources>

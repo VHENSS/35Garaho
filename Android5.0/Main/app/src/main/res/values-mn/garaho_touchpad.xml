@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="touchpad_section_title">Бүрэн гарын самбар ба мэдрэгч хавтан</string>
+    <string name="touchpad_enabled_title">Мэдрэгч хавтан → чиглүүлэгч товч</string>
+    <string name="touchpad_scope_title">Мэдрэгч хавтангийн хүрээ</string>
+    <string name="touchpad_scope_home">Зөвхөн нүүр дэлгэц</string>
+    <string name="touchpad_scope_home_drawer">Нүүр дэлгэц ба аппын шүүгээ</string>
+    <string name="touchpad_scope_global">Garaho-ийн бүх дэлгэц</string>
+    <string name="touchpad_sensitivity_title">Мэдрэгч хавтангийн мэдрэмж</string>
+    <string name="touchpad_sensitivity_low">Бага</string>
+    <string name="touchpad_sensitivity_medium">Дунд</string>
+    <string name="touchpad_sensitivity_high">Өндөр</string>
+    <string name="touchpad_invert_vertical_title">Босоо шудрах чиглэлийг эргүүлэх</string>
+    <string name="touchpad_invert_horizontal_title">Хэвтээ шудрах чиглэлийг эргүүлэх</string>
+</resources>

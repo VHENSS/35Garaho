@@ -1,0 +1,7 @@
+<resources>
+    <string name="motion_opens">传统动画,现代动画,中间展开,向上飞入,翻转磁贴,翻转磁贴Pro</string>
+    <string name="motion_closes">传统动画,现代动画,中间缩回,向下划出,翻转磁贴,翻转磁贴Pro</string>
+    <string name="motion_style_descs">支持图标跟随｜桌面穿透镜深缩放与壁纸微幅联动|支持图标跟随｜动态圆角弹簧卡片与桌面克制沉降|不随图标｜以屏幕正中心为锚点干脆缩放|不随图标｜应用卡片垂直滑入划出，桌面保持静止|翻面较从容，返回时缓起缓落|沿曲线直接翻面，转身更快，轻快落位</string>
+    <string name="motion_show_icon_on_open_mask">开启动画显示遮罩图标</string>
+    <string name="motion_show_icon_on_close_mask">关闭动画显示遮罩图标</string>
+</resources>

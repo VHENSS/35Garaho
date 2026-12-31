@@ -1,0 +1,44 @@
+35Garaho — weather data sources, attribution and disclaimer
+================================================================
+
+This app supports six weather data sources. You choose one provider in the
+weather editor; only that provider receives the saved coordinates (or the JMA
+forecast area code) when the widget refreshes. No analytics, ads or telemetry.
+
+1. Open-Meteo — https://open-meteo.com/
+   Data: Creative Commons Attribution 4.0 International (CC BY 4.0)
+   https://creativecommons.org/licenses/by/4.0/
+   The free Open-Meteo API is intended for non-commercial use; review its
+   terms (https://open-meteo.com/en/terms) before commercial use.
+   City / place search also uses Open-Meteo's geocoding API.
+
+2. Japan Meteorological Agency (JMA) — https://www.jma.go.jp/
+   For locations in Japan, the Japan Meteorological Agency (JMA) is the
+   only permitted forecast source. JMA forecasts are relayed verbatim
+   from the official JMA website without modification; values are not
+   interpolated, averaged or blended with other sources, and missing
+   values stay —. Current conditions, when shown, are official AMeDAS
+   observations kept separate from the forecast. JMA forecasts cover
+   Japan only.
+   Required attribution, shown in the app:
+   出典：気象庁ホームページ (https://www.jma.go.jp/)
+   JMA data usage terms:
+   https://www.jma.go.jp/jma/kishou/info/coment.html
+
+3-5. QWeather, OpenWeatherMap and Seniverse — bring your own key.
+   Requests go only to the provider you selected, with the API key you enter.
+   Each provider's own terms (including billing and rate limits) apply.
+   Keys stay on this device and are never written to logs.
+
+6. Custom JSON — any HTTPS endpoint you configure.
+   The app sends requests only to the URL you enter. Use endpoints you trust.
+
+Disclaimers
+- Weather data comes from third-party public or user-configured sources.
+  Accuracy, completeness and availability are not guaranteed.
+- Do not rely on this app's weather data as the sole basis for severe-weather
+  warnings or safety decisions. Always consult official sources.
+- 35Garaho is independent and is not affiliated with, sponsored by, or
+  endorsed by any of these providers. Their names and trademarks belong to
+  their respective owners.
+- Weather icons and illustrations are original vector drawables by the author.

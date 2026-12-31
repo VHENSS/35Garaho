@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="board_mode">桌面模式</string>
+    <string name="board_regular">常规</string>
+    <string name="board_infinite">无限空间</string>
+    <string name="board_regular_hint">桌面只横向滚动，仅左右边缘有回弹。</string>
+    <string name="board_space_hint">从左上角起向右、向下延伸。开启分页可沿两轴吸附，关闭后自由滑动。滑动快捷手势和自动补位暂停。长按空白处可打开设置或选择主页范围，选定后可向四周扩展，按主页键回到选区。</string>
+    <string name="board_set_space_home">将当前视野设为主页</string>
+    <string name="board_reset_space_home">恢复初始主页</string>
+    <string name="board_reset_space_confirm">将主页恢复到左上角，并恢复初始滑动范围吗？</string>
+    <string name="board_space_home_saved">已保存主页范围</string>
+    <string name="board_space_home_reset">已恢复初始主页</string>
+    <string name="board_choose_space_home">选择主页范围</string>
+    <string name="board_space_home_hint">拖动画面调整主页范围，选框与网格行列数一致。确认后可向四周扩展。</string>
+    <string name="board_go_space_home">返回主页</string>
+    <string name="board_space_home_invalid">范围内须有磁贴，四边不能切过磁贴。请移动选区。</string>
+    <string name="board_custom_home">自定义主页范围</string>
+    <string name="board_home_x">主页起始列 (X)</string>
+    <string name="board_home_y">主页起始行 (Y)</string>
+    <string name="board_space_gestures">无限空间会暂停上滑、下滑和右边缘内滑快捷操作。点抽屉磁贴打开应用列表，长按空白处进入设置。切回常规模式会恢复原来的手势设置。</string>
+</resources>

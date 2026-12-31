@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="board_mode">홈 화면 모드</string>
+    <string name="board_infinite">무한 공간</string>
+    <string name="board_set_space_home">현재 화면을 홈으로 설정</string>
+    <string name="board_space_home_saved">홈 영역을 저장했습니다</string>
+    <string name="board_choose_space_home">홈 영역 선택</string>
+    <string name="board_space_home_hint">고정된 격자 크기의 틀에 맞춰 화면을 드래그하세요. 확인 후 네 방향으로 확장됩니다.</string>
+    <string name="board_go_space_home">홈으로 돌아가기</string>
+    <string name="board_space_home_invalid">타일을 하나 이상 포함하고 네 변이 타일을 자르지 않도록 영역을 이동하세요.</string>
+    <string name="board_custom_home">사용자 지정 홈 영역</string>
+    <string name="board_home_x">홈 시작 열 (X)</string>
+    <string name="board_home_y">홈 시작 행 (Y)</string>
+</resources>

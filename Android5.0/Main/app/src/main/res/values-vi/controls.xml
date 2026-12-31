@@ -1,0 +1,28 @@
+<resources>
+    <string name="ctrl_settings">Điều khiển nhạc &amp; thiết bị</string>
+    <string name="ctrl_album_radius">Bán kính góc ảnh bìa album</string>
+    <string name="ctrl_enable_media">Bật thông tin album</string>
+    <string name="ctrl_media">Truy cập media</string>
+    <string name="ctrl_media_info">Để xem album và ảnh bìa hiện tại, hãy cho phép 35Garaho truy cập thông báo. Chỉ các phiên media được sử dụng. Nội dung thông báo không được đọc hay lưu. Các phím phát nhạc vẫn hoạt động khi không có quyền trên những trình phát được hỗ trợ.</string>
+    <string name="ctrl_brightness">Thay đổi độ sáng màn hình</string>
+    <string name="ctrl_brightness_info">Hai nút mặt trời điều chỉnh độ sáng màn hình trong mọi ứng dụng. Chỉ các nút này cần quyền sửa cài đặt hệ thống. Ba nút còn lại thay đổi âm lượng media.</string>
+    <string name="ctrl_auto">Tắt độ sáng tự động để đặt mức độ sáng thủ công cho thiết bị này?</string>
+    <string name="ctrl_idle">Không có nhạc đang phát</string>
+    <string name="ctrl_denied">Điều khiển này không khả dụng trên thiết bị này.</string>
+    <string name="ctrl_fixed">Âm lượng media được cố định trên thiết bị này.</string>
+    <string name="ctrl_enabled">Đã cho phép</string>
+    <string name="ctrl_level_layout">Bố cục độ sáng &amp; âm lượng</string>
+    <string name="ctrl_level_layout_row">Một hàng đều nhau</string>
+    <string name="ctrl_level_layout_grid">Lưới hai hàng</string>
+    <string name="ctrl_level_layout_compact">Gọn gàng căn giữa</string>
+    <string name="ctrl_level_layout_hint">Chọn cách tiện ích độ sáng và âm lượng 4×2 sắp xếp các nút. Thứ tự giữ nguyên: giảm độ sáng, tăng độ sáng, giảm âm lượng, tăng âm lượng, tắt tiếng.</string>
+    <string name="ctrl_level_buttons">Nút hiển thị</string>
+    <string name="ctrl_level_buttons_hint">Chỉ giữ những chức năng bạn cần. Phải còn ít nhất một nút hiển thị.</string>
+    <string name="ctrl_level_keep_one">Phải còn ít nhất một nút hiển thị.</string>
+    <string name="ctrl_level_bright_down">Giảm độ sáng</string>
+    <string name="ctrl_level_bright_up">Tăng độ sáng</string>
+    <string name="ctrl_level_volume_down">Giảm âm lượng</string>
+    <string name="ctrl_level_volume_up">Tăng âm lượng</string>
+    <string name="ctrl_level_mute">Tắt / bật tiếng</string>
+    <string name="ctrl_music_text">Văn bản nhạc</string>
+</resources>

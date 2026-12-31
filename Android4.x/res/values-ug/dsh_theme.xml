@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="dsh_v_modern">مودېرن</string>
+    <string name="dsh_text_color">ئۆي تېكىست رەڭگى</string>
+    <string name="dsh_text_theme_default">تېما ئۆلچەملىك</string>
+    <string name="dsh_text_custom">ئۆزلۈكىدىن RGB</string>
+    <string name="dsh_red">قىزىل</string>
+    <string name="dsh_green">يېشىل</string>
+    <string name="dsh_blue">كۆك</string>
+    <string name="dsh_text_presets">ئالدىن بەلگىلەنگەن</string>
+    <string name="dsh_drawer_text">تارتمىسى تېكىست رەڭگى</string>
+    <string name="dsh_follow_home">ئۆيگە ئەگىشىش</string>
+    <string name="dsh_independent">مۇستەقىل</string>
+    <string name="dsh_modern_hint">تەگلىك رەسىمى ئۈستىدە سۈزۈك تاختىچە ۋە ساددە دىققەت ھالقىسى.</string>
+    <string name="dsh_panel_motion">تاختىچە ھەرىكىتى</string>
+    <string name="dsh_panel_open_style">ئېچىش ئۇسلۇبى</string>
+    <string name="dsh_panel_close_style">يېپىش ئۇسلۇبى</string>
+    <string name="dsh_panel_instant">دەرھال</string>
+    <string name="dsh_panel_slide">ئاستىدىن سىيرىلىش</string>
+    <string name="dsh_panel_fade">سۇسلىشىش</string>
+    <string name="dsh_panel_duration">ۋاقىت</string>
+    <string name="dsh_panel_motion_hint">پەقەت ئەڭ ئۈستى قاتلامدىكى ئاساسىي تاختىچىلەر؛ تەڭشەك ئاستى بەتلىرى ۋە تاللاشلار دەرھال ئېچىلىدۇ.</string>
+    <string name="dsh_text_hint">ئاپتوماتىك تېما تېكىست رەڭگىنى ساقلايدۇ. ئۆزلۈكىدىن ئاستىدىكى RGB قىممەتلىرىنى ئىشلىتىدۇ.</string>
+</resources>

@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="perm_title">権限とアクセス状況</string>
+    <string name="perm_summary_counts">%2$d 件中 %1$d 件の任意権限を許可済み</string>
+    <string name="perm_summary_all_granted">%1$d 件の任意権限をすべて許可済み</string>
+    <string name="perm_status_denied">未許可</string>
+</resources>

@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="key_recorder_section">Enregistrement de touche</string>
+    <string name="key_recorder_description">Enregistrez la touche physique de cette action. Maintenez une touche pour une affectation par appui long ; Ctrl, Alt, Shift et Meta sont capturés avec la combinaison.</string>
+    <string name="key_recorder_default_tag">Préréglage de l’appareil</string>
+    <string name="key_recorder_custom_tag">Personnalisée</string>
+    <string name="key_recorder_capture_title">Appuyez sur une touche</string>
+    <string name="key_recorder_capture_hint">Appuyez sur une touche physique. Maintenez %1$d ms pour un appui long. Retour annule.</string>
+    <string name="key_recorder_capture_waiting">En attente d’une touche…</string>
+    <string name="key_recorder_modifier_only">Modificateurs seuls — maintenez-les et appuyez sur une touche.</string>
+    <string name="key_recorder_short_press">Appui court</string>
+    <string name="key_recorder_long_press">Appui long</string>
+    <string name="key_recorder_technical">Code touche %1$d · code scan %2$d</string>
+    <string name="key_recorder_scan_only">Code scan %1$d</string>
+    <string name="key_recorder_action_record">Enregistrer une touche</string>
+    <string name="key_recorder_action_clear">Effacer l’affectation personnalisée</string>
+    <string name="key_recorder_action_reset">Rétablir les préréglages de l’appareil</string>
+    <string name="key_recorder_action_save">Enregistrer et appliquer</string>
+    <string name="key_recorder_action_abort">Annuler l’enregistrement</string>
+    <string name="key_recorder_soft_record">Enregistrer</string>
+    <string name="key_recorder_notice_captured">%1$s enregistrée</string>
+    <string name="key_recorder_notice_same">Déjà défini sur %1$s</string>
+    <string name="key_recorder_notice_rejected">%1$s est réservée aux commandes d’enregistrement. Appuyez sur une autre touche.</string>
+    <string name="key_recorder_notice_conflict_other">Déjà affectée à « %1$s ». Effacez d’abord cette action ou appuyez sur une autre touche.</string>
+    <string name="key_recorder_notice_conflict_nav">%1$s sert à la navigation à touche unique. Désactivez-la d’abord ou appuyez sur une autre touche.</string>
+    <string name="key_recorder_notice_aborted">Enregistrement annulé.</string>
+    <string name="key_recorder_notice_cleared">Affectation personnalisée effacée ; le préréglage de l’appareil s’applique.</string>
+    <string name="key_recorder_notice_nothing_clear">Le préréglage de l’appareil est déjà utilisé.</string>
+    <string name="key_recorder_notice_reset">Toutes les réaffectations ont été rétablies aux préréglages de l’appareil. Enregistrez pour appliquer.</string>
+    <string name="key_recorder_notice_inactive">La réaffectation est inactive avec le préréglage de téléphone à clapet japonais. Les touches enregistrées prennent effet après avoir choisi un autre préréglage d’appareil.</string>
+    <string name="key_recorder_hint_edit">Haut/Bas : choisir · OK : exécuter · Retour : annuler · Tactile : toucher</string>
+    <string name="key_recorder_mod_ctrl">Ctrl</string>
+    <string name="key_recorder_mod_alt">Alt</string>
+    <string name="key_recorder_mod_shift">Maj</string>
+    <string name="key_recorder_mod_meta">Méta</string>
+    <string name="key_recorder_mod_sym">Sym</string>
+    <string name="key_recorder_mod_fn">Fn</string>
+</resources>

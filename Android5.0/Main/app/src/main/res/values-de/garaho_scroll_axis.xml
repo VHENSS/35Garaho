@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="scroll_axis_home_direction">Startbildschirm-Scrollrichtung</string>
+    <string name="scroll_axis_drawer_direction">App-Schublade-Scrollrichtung</string>
+    <string name="scroll_axis_down">Unendlich nach unten</string>
+    <string name="scroll_axis_right">Unendlich nach rechts</string>
+</resources>

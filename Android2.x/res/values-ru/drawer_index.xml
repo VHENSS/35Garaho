@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="drawer_all_colors">Все цвета</string>
+    <string name="drawer_color_red">Красный</string>
+    <string name="drawer_color_orange">Оранжевый</string>
+    <string name="drawer_color_yellow">Жёлтый</string>
+    <string name="drawer_color_lime">Лаймовый</string>
+    <string name="drawer_color_green">Зелёный</string>
+    <string name="drawer_color_mint">Мятный</string>
+    <string name="drawer_color_cyan">Бирюзовый</string>
+    <string name="drawer_color_sky">Небесно-голубой</string>
+    <string name="drawer_color_blue">Синий</string>
+    <string name="drawer_color_violet">Фиолетовый</string>
+    <string name="drawer_color_purple">Пурпурный</string>
+    <string name="drawer_color_rose">Розовый</string>
+    <string name="drawer_color_dark">Тёмный</string>
+    <string name="drawer_color_gray">Серый</string>
+    <string name="drawer_color_white">Белый</string>
+    <string name="drawer_color_other">Другие</string>
+</resources>

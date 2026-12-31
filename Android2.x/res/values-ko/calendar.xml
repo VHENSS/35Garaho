@@ -1,0 +1,24 @@
+<resources>
+    <string name="cal_heading">캘린더 제목</string>
+    <string name="cal_year">연도 표시</string>
+    <string name="cal_month">월 표시</string>
+    <string name="cal_size">제목 크기</string>
+    <string name="cal_edge">제목 위치</string>
+    <string name="cal_edges">위,아래,왼쪽,오른쪽</string>
+    <string name="cal_align">가로 정렬</string>
+    <string name="cal_aligns">왼쪽,가운데,오른쪽</string>
+    <string name="cal_offset_x">가로 이동</string>
+    <string name="cal_offset_y">세로 이동</string>
+    <string name="cal_list">일정 목록 표시</string>
+    <string name="cal_list_hint">목록을 숨기면 달력이 넓어지고 일정 표시는 유지됩니다.</string>
+    <string name="cal_dates">주 및 휴일</string>
+    <string name="cal_preview">미리보기 크기</string>
+    <string name="cal_all_off">두 항목을 모두 끄면 제목이 숨겨집니다.</string>
+    <string name="cal_events">일정</string>
+    <string name="cal_wide_mode">4 × 2 내용</string>
+    <string name="cal_wide_calendar">달력만</string>
+    <string name="cal_wide_agenda">일정만</string>
+    <string name="cal_wide_hint">4 × 2는 달력 또는 일정 목록 중 하나만 표시합니다. 일정만을 선택하면 시스템 일정과 일정 목록도 함께 켜집니다. 일정 목록 표시는 일정만 4 × 2와 4 × 4에 적용되며 2 × 2는 그대로입니다.</string>
+    <string name="calendar_language">달력 언어</string>
+    <string name="calendar_language_follow">앱 언어 따르기</string>
+</resources>

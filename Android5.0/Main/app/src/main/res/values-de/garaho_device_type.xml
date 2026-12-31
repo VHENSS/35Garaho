@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="device_type_title">Telefontyp</string>
+    <string name="device_type_summary">Die Optionen für diesen Telefontyp werden automatisch angewendet.</string>
+    <string name="device_type_custom_summary">Alle Optionen sind freigeschaltet. Bestehende Einstellungen bleiben unverändert.</string>
+    <string name="device_type_garaho_flip">Japanisches Klapphandy · 4 Softkeys</string>
+    <string name="device_type_keypad_t9_soft">9-Tasten-Telefon · linke / rechte Softkeys</string>
+    <string name="device_type_keypad_t9_no_soft">9-Tasten-Telefon · keine Softkeys (Touch oder Tasten)</string>
+    <string name="device_type_qwerty_dpad">Volltastatur · Steuerkreuz</string>
+    <string name="device_type_qwerty_no_dpad">Volltastatur · kein Steuerkreuz</string>
+    <string name="device_type_custom">Benutzerdefiniert · alle Optionen freischalten</string>
+    <string name="device_type_section_qwerty">QWERTY-Optionen</string>
+    <string name="device_type_section_touch">Touch-Optionen</string>
+    <string name="device_type_touchpad">Touchpad → Steuerkreuz</string>
+    <string name="device_type_touch_gestures">Home-Wischgesten</string>
+</resources>

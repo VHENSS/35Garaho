@@ -1,0 +1,5 @@
+<resources>
+    <string name="z_gestures">Жесты смахивания</string>
+    <string name="z_swipe_drawer">Смахнуть вверх — открыть меню приложений</string>
+    <string name="z_swipe_settings">Смахнуть вниз — открыть настройки</string>
+</resources>

@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="device_type_title">Тип телефона</string>
+    <string name="device_type_summary">Параметры для этого типа телефона применяются автоматически.</string>
+    <string name="device_type_custom_summary">Все параметры доступны. Текущие настройки не изменяются.</string>
+    <string name="device_type_garaho_flip">Японский раскладной телефон · 4 софт-клавиши</string>
+    <string name="device_type_keypad_t9_soft">Телефон с 9 клавишами · левая / правая софт-клавиши</string>
+    <string name="device_type_keypad_t9_no_soft">Телефон с 9 клавишами · без софт-клавиш (сенсор или клавиши)</string>
+    <string name="device_type_qwerty_dpad">Полная клавиатура · крестовина</string>
+    <string name="device_type_qwerty_no_dpad">Полная клавиатура · без крестовины</string>
+    <string name="device_type_custom">Пользовательский · открыть все параметры</string>
+    <string name="device_type_section_qwerty">Параметры QWERTY</string>
+    <string name="device_type_section_touch">Сенсорные параметры</string>
+    <string name="device_type_touchpad">Тачпад → крестовина</string>
+    <string name="device_type_touch_gestures">Жесты смахивания на главном экране</string>
+</resources>

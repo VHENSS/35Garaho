@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="widget_host_add">Add third-party widget</string>
+    <string name="widget_host_experimental">Third-party widgets can be moved, resized and removed like other tiles, and their buttons are interactive. Some widgets may not render correctly.</string>
+    <string name="widget_host_failed">Widget could not be added</string>
+    <string name="widget_host_tile">App widget · %1$s</string>
+</resources>

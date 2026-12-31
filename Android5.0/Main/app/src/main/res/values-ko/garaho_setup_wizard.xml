@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="wiz2_title_mode">35Garaho 시작하기</string>
+    <string name="wiz2_lead_mode">시작 방법을 선택합니다. 나중에 모든 항목을 세부 조정할 수 있습니다.</string>
+    <string name="wiz2_title_keys">기기 및 키</string>
+    <string name="wiz2_lead_keys">이 기기의 키 동작을 선택합니다. 기본 설정은 대부분의 폴더폰에 적합합니다.</string>
+    <string name="wiz2_title_home">홈 레이아웃</string>
+    <string name="wiz2_lead_home">키 사용 방식에 맞는 타일 그리드를 선택합니다.</string>
+    <string name="wiz2_title_tiles">타일 스타일</string>
+    <string name="wiz2_lead_tiles">타일 배경의 표시 정도를 선택합니다.</string>
+    <string name="wiz2_title_launcher">기본 홈 앱</string>
+    <string name="wiz2_title_permissions">권한</string>
+    <string name="wiz2_title_demo">키 눌러 보기</string>
+    <string name="wiz2_lead_demo">방향키와 OK를 눌러 반응을 확인하세요.</string>
+    <string name="wiz2_title_ready">준비 완료</string>
+    <string name="wiz2_lead_ready">모든 설정이 끝났습니다. 나중에 설정에서 변경할 수 있습니다.</string>
+    <string name="wiz2_lead_language">35Garaho에서 사용할 언어를 선택합니다. 나중에 변경할 수 있습니다.</string>
+    <string name="wiz2_back">뒤로</string>
+    <string name="wiz2_continue">계속</string>
+    <string name="wiz2_start">35Garaho 사용 시작</string>
+    <string name="wiz2_section_device">기기</string>
+    <string name="wiz2_section_keys">키</string>
+    <string name="wiz2_section_profile">키 배열</string>
+    <string name="wiz2_softkey_layout">소프트키 구성</string>
+    <string name="wiz2_key_learning">유도 키 학습</string>
+    <string name="wiz2_key_learning_detail">LT, RT, LB, RB, 지우기 키를 순서대로 학습합니다.</string>
+    <string name="wiz2_continue_home">계속: 홈 레이아웃</string>
+    <string name="wiz2_language_keep">현재 언어 유지</string>
+    <string name="wiz2_language_change">언어 변경</string>
+    <string name="wiz2_demo_pressed">누른 키</string>
+    <string name="wiz2_demo_waiting">키를 누르세요…</string>
+    <string name="wiz2_demo_try_ok">OK 키 눌러 보기</string>
+</resources>

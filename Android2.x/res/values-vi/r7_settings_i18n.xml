@@ -1,0 +1,205 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+<string name="r7_35garaho_settings" formatted="false">Cài đặt 35Garaho</string>
+
+<string name="r7_64_local_presets" formatted="false">Mẫu bố cục/giao diện cục bộ</string>
+
+<string name="r7_app_drawer" formatted="false">Danh sách ứng dụng</string>
+
+<string name="r7_app_open_close_motion_mask_color" formatted="false">Hiệu ứng mở/đóng ứng dụng &amp; mặt nạ</string>
+
+<string name="r7_appearance_theme" formatted="false">Giao diện &amp; chủ đề</string>
+
+<string name="r7_apply_preset_3x4_app_first" formatted="false">Áp dụng mẫu: Ưu tiên ứng dụng</string>
+
+<string name="r7_apply_preset_3x4_clock_first" formatted="false">Áp dụng mẫu: Ưu tiên đồng hồ (Mặc định)</string>
+
+<string name="r7_apply_preset_minimal_transparent" formatted="false">Áp dụng mẫu: Tối giản trong suốt</string>
+
+<string name="r7_back" formatted="false">Quay lại</string>
+
+<string name="r7_backup_language" formatted="false">Sao lưu &amp; di chuyển</string>
+
+<string name="r7_backup_migration_presets" formatted="false">Sao lưu &amp; di chuyển</string>
+
+<string name="r7_classic_settings_panel_language_more" formatted="false">Classic Settings Panel (Language &amp; more)</string>
+
+<string name="r7_clock_layout_editor" formatted="false">Bố cục đồng hồ</string>
+
+<string name="r7_columns_1_8" formatted="false">Số cột tùy chọn (1–8)</string>
+
+<string name="r7_combo" formatted="false">Tổ hợp phím (*+#)</string>
+
+<string name="r7_control_center" formatted="false">Trung tâm điều khiển</string>
+
+<string name="r7_default_view" formatted="false">Default View</string>
+
+<string name="r7_desktop_layout" formatted="false">Bố cục màn hình chính</string>
+
+<string name="r7_digit_direct_launch" formatted="false">Mở trực tiếp bằng phím số</string>
+
+<string name="r7_disable_all_animations" formatted="false">Tắt tất cả hiệu ứng</string>
+
+<string name="r7_disable_window_rounded_corners_legacy" formatted="false">Disable Window Rounded Corners (Legacy)</string>
+
+<string name="r7_double_ok" formatted="false">Nhấn đúp OK</string>
+
+<string name="r7_dual" formatted="false">Hai phím</string>
+
+<string name="r7_dynamic_color" formatted="false">Màu động</string>
+
+<string name="r7_enable_keypad_lock_screen_non_security" formatted="false">Khóa màn hình bàn phím (trang trí)</string>
+
+<string name="r7_flat" formatted="false">Phẳng</string>
+
+<string name="r7_focus_navigation" formatted="false">Điều hướng &amp; di chuyển tiêu điểm</string>
+
+<string name="r7_focus_navigation_2" formatted="false">Điều hướng &amp; di chuyển tiêu điểm</string>
+
+<string name="r7_focus_color" formatted="false">Màu tiêu điểm (RGB/Hex)</string>
+
+<string name="r7_focus_color_rgb_hex" formatted="false">Màu tiêu điểm (RGB/Hex)</string>
+
+<string name="r7_focus_style_navigation" formatted="false">Kiểu khung tiêu điểm (8 kiểu)</string>
+
+<string name="r7_focus_style_0_7" formatted="false">Kiểu khung tiêu điểm (8 kiểu)</string>
+
+<string name="r7_focus_style" formatted="false">Kiểu khung tiêu điểm (8 kiểu)</string>
+
+<string name="r7_follow_system" formatted="false">Theo hệ thống</string>
+
+<string name="r7_glass" formatted="false">Glassmorphism</string>
+
+<string name="r7_grid" formatted="false">Lưới</string>
+
+<string name="r7_grid_presets" formatted="false">Mẫu lưới nhanh</string>
+
+<string name="r7_grid_columns" formatted="false">Số cột lưới danh sách ứng dụng (Xem trước)</string>
+
+<string name="r7_hidden" formatted="false">Ẩn</string>
+
+<string name="r7_hidden_apps_manager" formatted="false">Quản lý ứng dụng ẩn</string>
+
+<string name="r7_hide_all_icons_text_only" formatted="false">Ẩn toàn bộ biểu tượng ứng dụng</string>
+
+<string name="r7_hide_ui_full_screen_live_preview" formatted="false">Xem trước toàn màn hình trực tiếp</string>
+
+<string name="r7_icon_label_opacity" formatted="false">Biểu tượng &amp; nhãn</string>
+
+<string name="r7_icon_pack_shapes" formatted="false">Gói biểu tượng, hình dạng &amp; kích thước</string>
+
+<string name="r7_jp_gojuon_mode_0_2" formatted="false">Chế độ trộn bảng 50 âm tiếng Nhật (3 kiểu)</string>
+
+<string name="r7_keypad_unlock_method" formatted="false">Cách mở khóa bàn phím</string>
+
+<string name="r7_keys_interaction" formatted="false">Phím &amp; thanh phím mềm</string>
+
+<string name="r7_keys_softkeys" formatted="false">Phím &amp; thanh phím mềm</string>
+
+<string name="r7_landscape" formatted="false">Khóa ngang</string>
+
+<string name="r7_layout" formatted="false">Bố cục</string>
+
+<string name="r7_learn_left_bottom_softkey" formatted="false">Học phím: Phím mềm dưới trái</string>
+
+<string name="r7_learn_right_bottom_softkey" formatted="false">Học phím: Phím mềm dưới phải</string>
+
+<string name="r7_list" formatted="false">Danh sách</string>
+
+<string name="r7_live_preview" formatted="false">Xem trước trực tiếp</string>
+
+<string name="r7_lock_screen_wizard" formatted="false">Màn hình khóa</string>
+
+<string name="r7_long_ok" formatted="false">Nhấn giữ OK</string>
+
+<string name="r7_low_perf" formatted="false">Tiết kiệm</string>
+
+<string name="r7_low_spec_performance_mode" formatted="false">Chế độ tiết kiệm hiệu năng</string>
+
+<string name="r7_modern" formatted="false">Hiện đại</string>
+
+<string name="r7_motion_smoothness" formatted="false">Chuyển động &amp; độ mượt</string>
+
+<string name="r7_notifications_controls_lock_screen" formatted="false">Thông báo &amp; điều khiển</string>
+
+<string name="r7_numeric_keys_status_bar" formatted="false">Ẩn thanh trạng thái</string>
+
+<string name="r7_oem_key_profile_4" formatted="false">Hồ sơ phím OEM (4 mẫu)</string>
+
+<string name="r7_off" formatted="false">Tắt</string>
+
+<string name="r7_ok_l_r" formatted="false">OK / L-R</string>
+
+<string name="r7_on" formatted="false">Bật</string>
+
+<string name="r7_opacity" formatted="false">Độ mờ</string>
+
+<string name="r7_open_full_screen_control_center" formatted="false">Mở Trung tâm điều khiển toàn màn hình</string>
+
+<string name="r7_open_live_key_tester" formatted="false">Mở trình kiểm tra phím trực tiếp</string>
+
+<string name="r7_permissions_diagnostics" formatted="false">Quyền &amp; Chẩn đoán</string>
+
+<string name="r7_portrait" formatted="false">Khóa dọc</string>
+
+<string name="r7_quad" formatted="false">Bốn phím</string>
+
+<string name="r7_quick_live_preview" formatted="false">Xem trước trực tiếp</string>
+
+<string name="r7_re_run_8_step_setup_wizard" formatted="false">Chạy lại trình hướng dẫn 8 bước</string>
+
+<string name="r7_relief" formatted="false">Neumorphism</string>
+
+<string name="r7_reset" formatted="false">Đặt lại</string>
+
+<string name="r7_reset_all_settings" formatted="false">Đặt lại toàn bộ cài đặt</string>
+
+<string name="r7_reset_key_defaults" formatted="false">Khôi phục mặc định phím bấm</string>
+
+<string name="r7_rows_1_8" formatted="false">Số hàng mỗi màn hình (1–8)</string>
+
+<string name="r7_screen_orientation_portrait_default" formatted="false">Hướng màn hình</string>
+
+<string name="r7_show_numeric_badges" formatted="false">Show Numeric Badges</string>
+
+<string name="r7_softkey_bar_mode" formatted="false">Chế độ thanh phím mềm</string>
+<string name="r7_softkey_auto_hide_idle" formatted="false">Tự ẩn thanh dưới khi chờ</string>
+
+<string name="r7_sorting" formatted="false">Sắp xếp</string>
+
+<string name="r7_standard" formatted="false">Bảng tiêu chuẩn</string>
+
+<string name="r7_style" formatted="false">Style </string>
+
+<string name="r7_swap_status_bar_short_long_ok" formatted="false">Đổi OK/giữ OK thanh trạng thái</string>
+
+<string name="r7_system_permissions" formatted="false">Quyền</string>
+
+<string name="r7_system_language_backup" formatted="false">Hệ thống &amp; sao lưu</string>
+
+<string name="r7_text_icons" formatted="false">Biểu tượng &amp; nhãn</string>
+
+<string name="r7_text_shadow" formatted="false">Bóng chữ</string>
+
+<string name="r7_text_stroke" formatted="false">Viền nét chữ</string>
+
+<string name="r7_theme" formatted="false">Theo chủ đề</string>
+
+<string name="r7_theme_icons" formatted="false">Chủ đề &amp; màu nhấn</string>
+
+<string name="r7_theme_material_wallpaper" formatted="false">Chất liệu chủ đề, sáng/tối &amp; hình nền</string>
+
+<string name="r7_tile_background_opacity_0_transparent" formatted="false">Nền &amp; độ mờ ô</string>
+
+<string name="r7_tile_transparency_3_layer_style" formatted="false">Độ mờ &amp; hiển thị từng ô</string>
+
+<string name="r7_tiles_corners" formatted="false">Hình dạng &amp; góc</string>
+
+<string name="r7_undo" formatted="false">Hoàn tác</string>
+
+<string name="r7_undone" formatted="false">Đã hoàn tác</string>
+
+<string name="r7_weather_location_source_6_sources" formatted="false">Nguồn dữ liệu &amp; vị trí thời tiết (6 nguồn hợp lệ)</string>
+
+<string name="r7_widgets_tiles" formatted="false">Tiện ích màn hình chính</string>
+</resources>

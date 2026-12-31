@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="softkey_bar_engine">Mode de barre de touches</string>
+    <string name="softkey_engine_custom">Barre personnalisée (par défaut)</string>
+    <string name="softkey_engine_oem">Intégration barre système</string>
+    <string name="softkey_auto_hide_sys_nav">Masquer la barre système</string>
+    <string name="softkey_oem_detected">Prise en charge détectée : %1$s</string>
+    <string name="softkey_oem_unsupported">La barre système native n\'est pas prise en charge sur cet appareil ; retour à la barre personnalisée.</string>
+    <string name="drawer_icon_size">Taille des icônes de la liste</string>
+    <string name="show_shortcut_indicators">Afficher les raccourcis clavier</string>
+</resources>

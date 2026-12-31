@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="dsh_v_modern">Современная</string>
+    <string name="dsh_text_color">Цвет текста главного экрана</string>
+    <string name="dsh_text_theme_default">По теме</string>
+    <string name="dsh_text_custom">Свой RGB</string>
+    <string name="dsh_red">Красный</string>
+    <string name="dsh_green">Зелёный</string>
+    <string name="dsh_blue">Синий</string>
+    <string name="dsh_text_presets">Пресеты</string>
+    <string name="dsh_drawer_text">Цвет текста меню приложений</string>
+    <string name="dsh_follow_home">Как на главном</string>
+    <string name="dsh_independent">Независимо</string>
+    <string name="dsh_modern_hint">Прозрачные плитки на обоях и аккуратная рамка фокуса.</string>
+    <string name="dsh_panel_motion">Анимация панелей</string>
+    <string name="dsh_panel_open_style">Открытие</string>
+    <string name="dsh_panel_close_style">Закрытие</string>
+    <string name="dsh_panel_instant">Мгновенно</string>
+    <string name="dsh_panel_slide">Слайд снизу</string>
+    <string name="dsh_panel_fade">Затухание</string>
+    <string name="dsh_panel_duration">Длительность</string>
+    <string name="dsh_panel_motion_hint">Только главные панели; подстраницы и списки настроек открываются мгновенно.</string>
+    <string name="dsh_text_hint">Авто использует цвет темы. Свой вариант использует значения RGB ниже.</string>
+</resources>

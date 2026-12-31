@@ -1,0 +1,11 @@
+<resources>
+    <string name="dialog_radius_heading">设置弹窗圆角</string>
+    <string name="dialog_radius_hint">用于设置类弹窗的外框圆角。「独立」由滑块直接设定；「跟随磁贴圆角」使用当前主题的磁贴圆角；「跟随图标圆角」把图标自定义圆角的数值按 dp 跟随。内部卡片的小圆角不受影响；数值过大时，弹窗圆角最多为 96 dp。</string>
+    <string name="dialog_radius_mode_independent">独立</string>
+    <string name="dialog_radius_mode_tile">跟随磁贴圆角</string>
+    <string name="dialog_radius_mode_icon">跟随图标圆角</string>
+    <string name="dialog_radius_slider">弹窗圆角半径</string>
+    <string name="dialog_radius_following">当前弹窗圆角：%1$d dp</string>
+    <string name="dialog_corners_disable">关闭窗口圆角</string>
+    <string name="dialog_corners_disable_hint">弹窗与设置窗口恢复直角</string>
+</resources>

@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="widget_studio_title">Оформление и взаимодействие</string>
+    <string name="widget_studio_open_app">Открыть приложение</string>
+    <string name="widget_studio_scale">Масштаб содержимого</string>
+    <string name="widget_studio_dx">Горизонтальное смещение</string>
+    <string name="widget_studio_dy">Вертикальное смещение</string>
+    <string name="widget_studio_size">Размер плитки</string>
+    <string name="widget_studio_chooser_title">Действие при нажатии · %1$s</string>
+    <string name="widget_studio_open_none">Без действия</string>
+    <string name="widget_studio_no_apps">Нет доступных установленных приложений</string>
+    <string name="widget_studio_open_auto">Автоматически · %1$s</string>
+    <string name="widget_studio_open_auto_none">Автоматически · подходящего приложения нет</string>
+    <string name="widget_studio_system_alarm">Системный будильник</string>
+    <string name="widget_studio_system_calendar">Системный календарь</string>
+    <string name="widget_studio_system_settings">Системные настройки</string>
+</resources>

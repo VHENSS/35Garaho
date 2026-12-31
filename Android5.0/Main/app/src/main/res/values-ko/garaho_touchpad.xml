@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="touchpad_section_title">전체 키보드 및 터치패드</string>
+    <string name="touchpad_enabled_title">터치패드 → 방향키</string>
+    <string name="touchpad_scope_title">터치패드 범위</string>
+    <string name="touchpad_scope_home">홈 화면만</string>
+    <string name="touchpad_scope_home_drawer">홈 + 앱 서랍</string>
+    <string name="touchpad_scope_global">모든 Garaho 화면</string>
+    <string name="touchpad_sensitivity_title">터치패드 민감도</string>
+    <string name="touchpad_sensitivity_low">낮음</string>
+    <string name="touchpad_sensitivity_medium">보통</string>
+    <string name="touchpad_sensitivity_high">높음</string>
+    <string name="touchpad_invert_vertical_title">세로 스와이프 반전</string>
+    <string name="touchpad_invert_horizontal_title">가로 스와이프 반전</string>
+</resources>

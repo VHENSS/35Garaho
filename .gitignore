@@ -1,0 +1,28 @@
+# Build outputs
+**/build/
+**/.gradle/
+**/.kotlin/
+**/.idea/
+*.iml
+**/dist/
+.sync_tmp/
+
+# Local configuration and signing material (never commit)
+local.properties
+keystore.properties
+signing.properties
+*.jks
+*.keystore
+*.p12
+
+# Release binaries (published through GitHub Releases, not in git)
+*.apk
+*.aab
+release_assets/
+
+# Backups, logs, OS clutter
+*.vhlbackup
+*.vhlbackup.zip
+*.log
+*.hprof
+.DS_Store

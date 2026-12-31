@@ -1,0 +1,24 @@
+<resources>
+    <string name="native_open_style">Estilo de apertura nativa</string>
+    <string name="native_return_style">Estilo de regreso nativo</string>
+    <string name="native_icon_scale">Ampliar desde el icono</string>
+    <string name="native_icon_reveal">Desplegar desde el icono</string>
+    <string name="native_bottom">Desplegar desde abajo</string>
+    <string name="native_center">Ampliar desde el centro</string>
+    <string name="native_system">Predeterminado del sistema</string>
+    <string name="native_home_return">Transición a Inicio</string>
+    <string name="native_task_return">Cambio de tarea</string>
+    <string name="native_center_return">Reducir al centro</string>
+    <string name="panel_motion_section">Ajustes, controles, avisos y edición</string>
+    <string name="panel_open_style">Apertura del panel</string>
+    <string name="panel_close_style">Cierre del panel</string>
+    <string name="native_bottom_slide">Deslizar desde abajo</string>
+    <string name="panel_slide_in">Deslizar hacia arriba</string>
+    <string name="panel_slide_out">Deslizar hacia abajo</string>
+    <string name="panel_zoom_in">Ampliar</string>
+    <string name="panel_zoom_out">Reducir</string>
+    <string name="panel_fade_in">Fundido de entrada</string>
+    <string name="panel_fade_out">Fundido de salida</string>
+    <string name="panel_side_in">Deslizar desde la izquierda</string>
+    <string name="panel_side_out">Deslizar hacia la derecha</string>
+</resources>

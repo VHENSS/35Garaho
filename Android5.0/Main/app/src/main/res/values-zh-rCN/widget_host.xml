@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="widget_host_add">添加第三方小组件</string>
+    <string name="widget_host_failed">未能添加小组件</string>
+</resources>

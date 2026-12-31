@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="widget_parts_title">要素と位置</string>
+    <string name="widget_parts_intro">各要素は個別に表示・非表示、移動、拡大縮小でき、変更はタイルに即時反映されます。時計のブロックは時計エディターで、パーツ別フォントは「パーツ別フォント」で設定します。</string>
+    <string name="widget_parts_show">この要素を表示</string>
+    <string name="widget_parts_dx">左右のオフセット</string>
+    <string name="widget_parts_dy">上下のオフセット</string>
+    <string name="widget_parts_scale">要素のサイズ</string>
+    <string name="widget_parts_hidden">非表示</string>
+    <string name="widget_parts_reset">この要素をリセット</string>
+    <string name="widget_parts_reset_all">すべての要素をリセット</string>
+    <string name="widget_parts_reset_done">要素のレイアウトをリセットしました</string>
+    <string name="widget_parts_icon">アイコン</string>
+    <string name="widget_parts_cover">カバーアート</string>
+    <string name="widget_parts_prev">前の曲ボタン</string>
+    <string name="widget_parts_play">再生 / 一時停止</string>
+    <string name="widget_parts_next">次の曲ボタン</string>
+    <string name="widget_parts_bright_down">明るさを下げる</string>
+    <string name="widget_parts_bright_up">明るさを上げる</string>
+    <string name="widget_parts_vol_down">音量を下げる</string>
+    <string name="widget_parts_vol_up">音量を上げる</string>
+    <string name="widget_parts_mute">ミュート / 解除</string>
+    <string name="widget_parts_forecast">予報</string>
+    <string name="widget_parts_align">配置</string>
+    <string name="widget_parts_align_follow">プリセットに従う</string>
+    <string name="widget_parts_align_left">左寄せ</string>
+    <string name="widget_parts_align_center">中央</string>
+    <string name="widget_parts_align_right">右寄せ</string>
+    <string name="widget_parts_line_hint">行間は複数行・複数列の要素にだけ影響します。1 行の文字には影響しません。</string>
+    <string name="widget_parts_line">行間</string>
+</resources>

@@ -1,0 +1,17 @@
+<resources>
+    <string name="reset_default">Restore defaults</string>
+    <string name="reset_all">All desktop settings</string>
+    <string name="reset_shadow">Shadows and highlights</string>
+    <string name="reset_grid">Grid and spacing only</string>
+    <string name="reset_question">Restore defaults for this section? Other settings will stay as they are.</string>
+    <string name="reset_warning">Reset both desktops, appearance, drawer, animations, language and widget settings? Hidden apps, readings, imported files, weather data and permissions are kept.</string>
+    <string name="reset_layout_warn">Restore the grid, spacing and tiles for both desktop modes? Hidden apps will stay hidden.</string>
+    <string name="reset_light_warn">Reset shadow, highlight, lighting and press depth? Color, corners and layout stay unchanged.</string>
+    <string name="reset_drawer_warn">Reset drawer mode, custom positions, spacing, shortcuts and opening animation?</string>
+    <string name="neo_shadow">Shadow intensity</string>
+    <string name="neo_gloss">Highlight intensity</string>
+    <string name="neo_custom">Custom</string>
+    <string name="reset_theme">Restore theme defaults</string>
+    <string name="reset_lights">Restore shadow and highlight defaults</string>
+    <string name="reset_board">Restore both desktop layouts</string>
+</resources>

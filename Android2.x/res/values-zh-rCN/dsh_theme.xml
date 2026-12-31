@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="dsh_v_modern">现代</string>
+    <string name="dsh_text_color">桌面文字颜色</string>
+    <string name="dsh_text_theme_default">跟随主题</string>
+    <string name="dsh_text_custom">自定义 RGB</string>
+    <string name="dsh_red">红</string>
+    <string name="dsh_green">绿</string>
+    <string name="dsh_blue">蓝</string>
+    <string name="dsh_text_presets">预设</string>
+    <string name="dsh_drawer_text">抽屉文字颜色</string>
+    <string name="dsh_follow_home">跟随桌面</string>
+    <string name="dsh_independent">独立设置</string>
+    <string name="dsh_modern_hint">壁纸上的透明磁贴与简洁的强调色焦点环。</string>
+    <string name="dsh_panel_motion">面板动效</string>
+    <string name="dsh_panel_open_style">打开样式</string>
+    <string name="dsh_panel_close_style">关闭样式</string>
+    <string name="dsh_panel_instant">即时</string>
+    <string name="dsh_panel_slide">从底部滑入</string>
+    <string name="dsh_panel_fade">淡入淡出</string>
+    <string name="dsh_panel_duration">时长</string>
+    <string name="dsh_panel_motion_hint">仅用于顶层主面板；设置子页面与选择器保持即时显示。</string>
+    <string name="dsh_text_hint">自动沿用主题文字色；自定义使用下方 RGB 数值。</string>
+</resources>

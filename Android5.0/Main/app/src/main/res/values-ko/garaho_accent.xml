@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 35Garaho MD2 dual-polarity accent presets (14-language, keep key sets identical) -->
+<resources>
+    <string name="accent_preset_cobalt">코발트 블루</string>
+    <string name="accent_preset_graphite">흑연</string>
+    <string name="accent_preset_turquoise">터콰이즈</string>
+    <string name="accent_preset_forest">포레스트</string>
+    <string name="accent_preset_dusk_indigo">황혼 인디고</string>
+    <string name="accent_preset_mist_orchid">미스트 오키드</string>
+    <string name="accent_preset_warm_terracotta">웜 테라코타</string>
+    <string name="accent_preset_quiet_violet">콰이어트 바이올렛</string>
+    <string name="backup_accent_dark">다크 모드 강조색</string>
+</resources>

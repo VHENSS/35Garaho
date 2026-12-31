@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="v_dark_mode">Dark mode</string>
+    <string name="v_dark_hint">Follow the system or force light/dark for every theme, background, dialog and widget. Dark mode uses its own dark surface palette; light-mode color choices are kept.</string>
+    <string name="v_dark_follow">Follow system</string>
+    <string name="v_dark_light">Light</string>
+    <string name="v_dark_dark">Dark</string>
+    <string name="v_wall_dim">Wallpaper dimming</string>
+    <string name="v_wall_dim_hint">Adds a black overlay over the custom background image only (not solid colors, default backgrounds or the system wallpaper). 0% leaves the image untouched.</string>
+    <string name="v_dark_neo_note">Dark mode uses the dark relief palette; the light-mode neo base choice is kept for when you switch back.</string>
+</resources>

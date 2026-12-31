@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="we_hide_element">Hide element</string>
+    <string name="we_show_element">Show element</string>
+    <string name="we_add_element">Add element</string>
+    <string name="we_restore_defaults">Restore default elements</string>
+    <string name="we_element_time">Hours &amp; minutes</string>
+    <string name="we_element_seconds">Seconds</string>
+    <string name="we_element_ampm">AM/PM</string>
+    <string name="we_element_date">Date</string>
+    <string name="we_element_weekday">Weekday</string>
+    <string name="we_element_year">Year</string>
+    <string name="we_element_full_date">Full date</string>
+    <string name="we_element_custom">Custom text</string>
+    <string name="we_hidden_element_fmt">%1$s (hidden)</string>
+    <string name="we_add_element_hint">Choose a hidden element to restore it with its saved position and style, or add a new element.</string>
+    <string name="we_elements_all_present">All elements are already shown.</string>
+    <string name="we_elements_title">Elements</string>
+    <string name="we_elements_hint">Elements can be hidden and restored without losing their position. Changes apply immediately.</string>
+    <string name="we_restore_defaults_msg">Shows the default elements and hides the others. Hidden elements, their position and style are kept, and Undo is available.</string>
+    <string name="we_toast_element_hidden">Element hidden — its position and style are kept. Restore it from Add element.</string>
+    <string name="we_toast_element_restored">Element restored</string>
+    <string name="we_toast_element_added">Element added</string>
+    <string name="we_toast_defaults_restored">Default elements restored — Undo is available</string>
+    <string name="we_toast_defaults_unchanged">The default elements are already shown</string>
+    <string name="we_toast_last_visible">At least one element must stay visible</string>
+</resources>

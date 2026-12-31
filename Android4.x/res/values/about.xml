@@ -1,0 +1,26 @@
+<resources>
+    <string name="about_tag">100% physical-keypad portrait tile launcher for Garaho flip phones.</string>
+    <string name="about_intro">A pure-tile, 100% physical-keypad Android launcher designed for Japanese Garaho flip phones and non-touchscreen keypad phones. Vertical continuous scrolling, 3x4 default grid, 3-layer tile transparency, dynamic softkey bar, built-in Control Center, Music Control, and fine-grained .vhlbackup with tablet migration.</string>
+    <string name="about_free">Free to use. No ads, tracking, background analytics or cloud sync.</string>
+    <string name="about_permission">Privacy and permissions</string>
+    <string name="about_calendar">Calendar access displays events from your device. The alarm tile reads the next system alarm and opens the clock app.</string>
+    <string name="about_location">Optional one-time location sets a weather point. Open-Meteo receives city searches. A forecast request sends the selected area or coordinates to your provider.</string>
+    <string name="about_private">Custom URLs, headers and API keys are stored locally. Layout JSON backups exclude them; a fine-grained .vhlbackup includes them only when the sensitive BYOK item is selected. Requests send credentials only to the weather service you select. Use trusted HTTPS endpoints.</string>
+    <string name="about_music">Optional notification access lets the music tile find active media sessions, show album art and control playback. Notification messages are not saved.</string>
+    <string name="about_controls">Changing system settings allows the brightness buttons to adjust the display. Audio controls change or mute media volume.</string>
+    <string name="about_files">The system picker opens only the fonts, wallpaper, icons and layout files you select. Installed app names and icons are read locally.</string>
+    <string name="about_weather">Weather data</string>
+    <string name="about_attribution">Open-Meteo data is provided under the Creative Commons Attribution 4.0 International license (CC BY 4.0); its free API is intended for non-commercial use — review its terms before commercial use. For locations in Japan, the Japan Meteorological Agency (JMA) is the only permitted forecast source. JMA forecasts are relayed verbatim from the official JMA website without modification; current conditions, when shown, are official AMeDAS observations kept separate from the forecast. JMA forecasts cover Japan only. Values are not interpolated, averaged or blended with other sources; missing values stay as “—”. 出典：気象庁ホームページ (https://www.jma.go.jp/)</string>
+    <string name="about_terms">JMA data usage terms</string>
+    <string name="about_repo">Project on GitHub</string>
+    <string name="about_unpublished">This build does not include a public repository link. Licensing and redistribution details are set out in the bundled LICENSE file.</string>
+    <string name="about_project">Project and licenses</string>
+    <string name="about_license">Licensing</string>
+    <string name="about_status">35Garaho is an independent project. Licensing and redistribution details follow the bundled LICENSE file and the project repository.</string>
+    <string name="about_font">VHENSSans is the author’s original typeface. Its copyright is held separately from the source code; font redistribution requires separate permission.</string>
+    <string name="about_icons">Supports third-party icon pack formats. Icons belong to their respective creators.</string>
+    <string name="about_third">Third-party licenses</string>
+    <string name="about_dependencies">Runtime dependencies and their versions. The Apache License below applies to the listed components.</string>
+    <string name="about_independent">35Garaho is an independent project. It has no affiliation, sponsorship or endorsement relationship with any company.</string>
+    <string name="about_weather_disclaimer">Weather data comes from third-party public or user-configured sources. Accuracy, completeness and availability are not guaranteed; do not rely on it as the sole basis for severe-weather warnings or safety decisions.</string>
+</resources>

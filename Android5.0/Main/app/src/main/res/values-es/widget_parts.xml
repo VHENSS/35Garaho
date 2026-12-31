@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="widget_parts_title">Elementos y posiciones</string>
+    <string name="widget_parts_dx">Desplazamiento horizontal</string>
+    <string name="widget_parts_dy">Desplazamiento vertical</string>
+    <string name="widget_parts_text_size">Tamaño del texto</string>
+    <string name="widget_parts_reset">Restablecer este elemento</string>
+    <string name="widget_parts_reset_done">Disposición de elementos restablecida</string>
+    <string name="widget_parts_icon">Icono</string>
+    <string name="widget_parts_cover">Carátula</string>
+    <string name="widget_parts_prev">Botón anterior</string>
+    <string name="widget_parts_play">Reproducir / pausar</string>
+    <string name="widget_parts_next">Botón siguiente</string>
+    <string name="widget_parts_bright_down">Bajar brillo</string>
+    <string name="widget_parts_bright_up">Subir brillo</string>
+    <string name="widget_parts_vol_down">Bajar volumen</string>
+    <string name="widget_parts_vol_up">Subir volumen</string>
+    <string name="widget_parts_mute">Silenciar / reactivar</string>
+    <string name="widget_parts_forecast">Previsión</string>
+</resources>

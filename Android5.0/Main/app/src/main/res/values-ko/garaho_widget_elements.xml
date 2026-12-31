@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="we_hide_element">요소 숨기기</string>
+    <string name="we_show_element">요소 표시</string>
+    <string name="we_add_element">요소 추가</string>
+    <string name="we_restore_defaults">기본 요소 복원</string>
+    <string name="we_element_time">시·분</string>
+    <string name="we_element_seconds">초</string>
+    <string name="we_element_ampm">오전/오후</string>
+    <string name="we_element_date">날짜</string>
+    <string name="we_element_weekday">요일</string>
+    <string name="we_element_year">연도</string>
+    <string name="we_element_full_date">전체 날짜</string>
+    <string name="we_element_custom">사용자 지정 텍스트</string>
+    <string name="we_hidden_element_fmt">%1$s (숨김)</string>
+    <string name="we_add_element_hint">숨긴 요소를 선택하면 저장된 위치와 스타일 그대로 복원되고, 새 요소를 추가할 수도 있습니다.</string>
+    <string name="we_elements_all_present">모든 요소가 이미 표시되어 있습니다.</string>
+    <string name="we_elements_title">요소</string>
+    <string name="we_elements_hint">요소는 위치를 유지한 채 숨기거나 복원할 수 있습니다. 변경 사항은 즉시 적용됩니다.</string>
+    <string name="we_restore_defaults_msg">기본 요소를 표시하고 나머지는 숨깁니다. 숨긴 요소와 위치·스타일은 유지되며 실행 취소할 수 있습니다.</string>
+    <string name="we_toast_element_hidden">요소를 숨겼습니다. 위치와 스타일은 유지되며 [요소 추가]에서 복원할 수 있습니다.</string>
+    <string name="we_toast_element_restored">요소를 복원했습니다</string>
+    <string name="we_toast_element_added">요소를 추가했습니다</string>
+    <string name="we_toast_defaults_restored">기본 요소를 복원했습니다. 실행 취소할 수 있습니다.</string>
+    <string name="we_toast_defaults_unchanged">기본 요소가 이미 표시되어 있습니다.</string>
+    <string name="we_toast_last_visible">요소는 하나 이상 표시해야 합니다.</string>
+</resources>

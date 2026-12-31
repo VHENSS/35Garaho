@@ -1,0 +1,7 @@
+<resources>
+    <string name="z_tile_opacity">Непрозрачность плитки</string>
+    <string name="z_tile_opacity_following">Как общая непрозрачность (%1$d%%)</string>
+    <string name="z_tile_opacity_value">Своя непрозрачность: %1$d%%</string>
+    <string name="z_tile_opacity_hint">Плитка с собственной непрозрачностью игнорирует последующие изменения общего ползунка. Выберите «Как общая непрозрачность», чтобы вернуть её к общему значению.</string>
+    <string name="z_follow_global">Как общая непрозрачность</string>
+</resources>

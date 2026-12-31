@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="widget_studio_title">外观与交互</string>
+    <string name="widget_studio_open_app">点击打开</string>
+    <string name="widget_studio_scale">内容缩放</string>
+    <string name="widget_studio_dx">水平偏移</string>
+    <string name="widget_studio_dy">垂直偏移</string>
+    <string name="widget_studio_size">磁贴尺寸</string>
+    <string name="widget_studio_chooser_title">点击动作 · %1$s</string>
+    <string name="widget_studio_open_none">不执行操作</string>
+    <string name="widget_studio_no_apps">没有可用的已安装应用</string>
+    <string name="widget_studio_open_auto">自动推荐 · %1$s</string>
+    <string name="widget_studio_open_auto_none">自动推荐 · 没有匹配的应用</string>
+    <string name="widget_studio_system_alarm">系统闹钟</string>
+    <string name="widget_studio_system_calendar">系统日历</string>
+    <string name="widget_studio_system_settings">系统设置</string>
+</resources>

@@ -1,0 +1,17 @@
+<resources>
+    <string name="reset_default">Восстановить значения по умолчанию</string>
+    <string name="reset_all">Все настройки рабочего стола</string>
+    <string name="reset_shadow">Тени и блики</string>
+    <string name="reset_grid">Только сетка и отступы</string>
+    <string name="reset_question">Восстановить значения по умолчанию для этого раздела? Остальные настройки останутся без изменений.</string>
+    <string name="reset_warning">Сбросить оба режима рабочего стола, оформление, меню приложений, анимации, язык и настройки виджетов? Скрытые приложения, произношения, импортированные файлы, данные погоды и разрешения сохранятся.</string>
+    <string name="reset_layout_warn">Восстановить сетку, отступы и плитки для обоих режимов рабочего стола? Скрытые приложения останутся скрытыми.</string>
+    <string name="reset_light_warn">Сбросить тени, блики, освещение и глубину нажатия? Цвета, скругления и макет останутся без изменений.</string>
+    <string name="reset_drawer_warn">Сбросить режим меню приложений, пользовательские позиции, промежутки, ярлыки и анимацию открытия?</string>
+    <string name="neo_shadow">Интенсивность тени</string>
+    <string name="neo_gloss">Интенсивность блика</string>
+    <string name="neo_custom">Свой</string>
+    <string name="reset_theme">Восстановить тему по умолчанию</string>
+    <string name="reset_lights">Восстановить тени и блики по умолчанию</string>
+    <string name="reset_board">Восстановить оба макета рабочего стола</string>
+</resources>

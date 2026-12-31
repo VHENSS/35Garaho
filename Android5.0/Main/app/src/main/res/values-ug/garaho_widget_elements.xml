@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="we_hide_element">ئېلېمېنتنى يوشۇرۇش</string>
+    <string name="we_show_element">ئېلېمېنتنى كۆرسىتىش</string>
+    <string name="we_add_element">ئېلېمېنت قوشۇش</string>
+    <string name="we_restore_defaults">سۈكۈتتىكى ئېلېمېنتلارنى ئەسلىگە كەلتۈرۈش</string>
+    <string name="we_element_time">سائەت ۋە مىنۇت</string>
+    <string name="we_element_seconds">سېكۇنت</string>
+    <string name="we_element_ampm">چۈشتىن بۇرۇن/كېيىن</string>
+    <string name="we_element_date">چېسلا</string>
+    <string name="we_element_weekday">ھەپتە كۈنى</string>
+    <string name="we_element_year">يىل</string>
+    <string name="we_element_full_date">تولۇق چېسلا</string>
+    <string name="we_element_custom">ئىختىيارىي تېكىست</string>
+    <string name="we_hidden_element_fmt">%1$s (يوشۇرۇلغان)</string>
+    <string name="we_add_element_hint">يوشۇرۇلغان ئېلېمېنتنى تاللاپ ساقلانغان ئورنى ۋە ئۇسلۇبى بويىچە ئەسلىگە كەلتۈرۈڭ ياكى يېڭى ئېلېمېنت قوشۇڭ.</string>
+    <string name="we_elements_all_present">بارلىق ئېلېمېنتلار ئاللىقاچان كۆرسىتىلدى.</string>
+    <string name="we_elements_title">ئېلېمېنتلار</string>
+    <string name="we_elements_hint">ئېلېمېنتلارنى ئورنىنى يوقاتماي يوشۇرۇش ۋە ئەسلىگە كەلتۈرۈش مۇمكىن. ئۆزگەرتىش دەرھال ئۈنۈملۈك بولىدۇ.</string>
+    <string name="we_restore_defaults_msg">سۈكۈتتىكى ئېلېمېنتلارنى كۆرسىتىپ قالغانلىرىنى يوشۇرىدۇ. يوشۇرۇلغان ئېلېمېنتلار، ئورنى ۋە ئۇسلۇبى ساقلىنىدۇ، يېنىۋېلىش مۇمكىن.</string>
+    <string name="we_toast_element_hidden">ئېلېمېنت يوشۇرۇلدى — ئورنى ۋە ئۇسلۇبى ساقلاندى. «ئېلېمېنت قوشۇش» ئارقىلىق ئەسلىگە كەلتۈرۈڭ.</string>
+    <string name="we_toast_element_restored">ئېلېمېنت ئەسلىگە كەلتۈرۈلدى</string>
+    <string name="we_toast_element_added">ئېلېمېنت قوشۇلدى</string>
+    <string name="we_toast_defaults_restored">سۈكۈتتىكى ئېلېمېنتلار ئەسلىگە كەلتۈرۈلدى — يېنىۋېلىش مۇمكىن</string>
+    <string name="we_toast_defaults_unchanged">سۈكۈتتىكى ئېلېمېنتلار ئاللىقاچان كۆرسىتىلدى</string>
+    <string name="we_toast_last_visible">كەم دېگەندە بىر ئېلېمېنت كۆرۈنۈشى كېرەك</string>
+</resources>

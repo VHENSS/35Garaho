@@ -1,0 +1,7 @@
+<resources>
+    <string name="widget_padding_title">小组件内部边距</string>
+    <string name="widget_padding_hint">边距会让小组件内容在磁贴内缩进。可逐个组件自定义，也可一键跟随另一个组件，两者实时共用同一组边距。</string>
+    <string name="widget_padding_independent">独立边距</string>
+    <string name="widget_padding_follow">跟随：%1$s</string>
+    <string name="widget_padding_following">正在跟随「%1$s」，其边距会实时套用；选择「独立边距」后可编辑本组件自己的数值。</string>
+</resources>

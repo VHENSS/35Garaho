@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="wle_title">Изменить %1$s</string>
+    <string name="wle_hint">Перетащите маркер на сетке — он привязывается к сетке, центру и другим элементам. Нажмите на маркер или выберите элемент из списка выше.</string>
+    <string name="wle_snap">Привязка к сетке и элементам</string>
+    <string name="wle_align_tile">Выровнять по плитке</string>
+    <string name="wle_left">Слева</string>
+    <string name="wle_center">По центру</string>
+    <string name="wle_right">Справа</string>
+    <string name="wle_top">Сверху</string>
+    <string name="wle_middle">Посередине</string>
+    <string name="wle_bottom">Снизу</string>
+    <string name="wle_font">Шрифт для этого элемента</string>
+    <string name="wle_content">Содержимое, кнопки и переключатели…</string>
+    <string name="wle_whole">Весь виджет</string>
+    <string name="wle_whole_hint">Влияет на все элементы вместе; смещения отдельных элементов остаются независимыми.</string>
+    <string name="wle_reset_layout">Сбросить макет</string>
+    <string name="wle_reset_done">Макет сброшен</string>
+    <string name="wle_not_drawn">Этот элемент не отображается в текущем макете плитки. Его настройки сохранены и применятся, когда макет содержимого покажет его.</string>
+</resources>

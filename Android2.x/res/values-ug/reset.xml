@@ -1,0 +1,17 @@
+<resources>
+    <string name="reset_default">سۈكۈتتىكىلەرنى ئەسلىگە كەلتۈرۈش</string>
+    <string name="reset_all">بارلىق ئۈستەلئۈستى تەڭشەكلىرى</string>
+    <string name="reset_shadow">سايىلەر ۋە يورۇتۇشلار</string>
+    <string name="reset_grid">پەقەت تور ۋە ئارىلىق</string>
+    <string name="reset_question">بۇ بۆلەكنىڭ سۈكۈتتىكى قىممەتلىرى ئەسلىگە كەلتۈرۈلسۇنمۇ؟ باشقا تەڭشەكلەر ئۆز پېتى قالىدۇ.</string>
+    <string name="reset_warning">ئىككى ئۈستەلئۈستى، كۆرۈنۈش، تارتىما، ھەرىكەتلەر، تىل ۋە ۋىجېت تەڭشەكلىرى قايتا تەڭشەلسۇنمۇ؟ يوشۇرۇلغان ئەپلەر، ئوقۇلۇشلار، ئەكىرىلگەن ھۆججەتلەر، ھاۋارايى سانلىق مەلۇماتلىرى ۋە ئىجازەتلەر ساقلىنىپ قالىدۇ.</string>
+    <string name="reset_layout_warn">ئىككى ئۈستەلئۈستى ھالىتىنىڭ تورى، ئارىلىقلىرى ۋە كاتەكچىلىرى ئەسلىگە كەلتۈرۈلسۇنمۇ؟ يوشۇرۇلغان ئەپلەر يوشۇرۇلغان پېتى قالىدۇ.</string>
+    <string name="reset_light_warn">سايە، يورۇتۇش، نۇرلاندۇرۇش ۋە بېسىش چوڭقۇرلۇقى قايتا تەڭشەلسۇنمۇ؟ رەڭ، بۇرجەكلەر ۋە ئورۇنلاشتۇرما ئۆزگەرمەيدۇ.</string>
+    <string name="reset_drawer_warn">تارتىما ھالىتى، ئىختىيارىي ئورۇنلار، ئارىلىق، تېز يوللار ۋە ئېچىلىش ھەرىكىتى قايتا تەڭشەلسۇنمۇ؟</string>
+    <string name="neo_shadow">سايە كۈچى</string>
+    <string name="neo_gloss">يورۇتۇش كۈچى</string>
+    <string name="neo_custom">ئىختىيارىي</string>
+    <string name="reset_theme">تېما سۈكۈتتىكىلىرىنى ئەسلىگە كەلتۈرۈش</string>
+    <string name="reset_lights">سايە ۋە يورۇتۇش سۈكۈتتىكىلىرىنى ئەسلىگە كەلتۈرۈش</string>
+    <string name="reset_board">ئىككى ئۈستەلئۈستى ئورۇنلاشتۇرمىسىنى ئەسلىگە كەلتۈرۈش</string>
+</resources>

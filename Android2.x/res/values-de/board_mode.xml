@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="board_mode">Desktopmodus</string>
+    <string name="board_regular">Standard</string>
+    <string name="board_infinite">Unendlicher Raum</string>
+    <string name="board_regular_hint">Horizontal scrollen. Nur der linke und rechte Rand federn zurück.</string>
+    <string name="board_space_hint">Von links oben nach rechts und unten erweitern. Seiten rasten auf beiden Achsen ein. Ohne Einrasten ist die Bewegung frei. Wischkürzel und automatisches Auffüllen pausieren. Halte eine freie Stelle gedrückt, um die Einstellungen zu öffnen oder einen Startbereich zu wählen. Danach kannst du in alle Richtungen erweitern und mit der Starttaste zurückkehren.</string>
+    <string name="board_set_space_home">Aktuellen Ausschnitt als Startbereich festlegen</string>
+    <string name="board_reset_space_home">Startbereich zurücksetzen</string>
+    <string name="board_reset_space_confirm">Den Startbereich nach links oben verschieben und die ursprünglichen Scrollgrenzen wiederherstellen?</string>
+    <string name="board_space_home_saved">Startbereich gespeichert</string>
+    <string name="board_space_home_reset">Startbereich zurückgesetzt</string>
+    <string name="board_choose_space_home">Startbereich wählen</string>
+    <string name="board_space_home_hint">Verschiebe das Raster unter dem festen Rahmen. Nach Bestätigung kannst du in alle Richtungen erweitern.</string>
+    <string name="board_go_space_home">Zum Startbereich</string>
+    <string name="board_space_home_invalid">Wähle mindestens eine ganze Kachel aus. Verschiebe den Rahmen so, dass kein Rand eine Kachel schneidet.</string>
+    <string name="board_custom_home">Eigener Startbereich</string>
+    <string name="board_home_x">Startspalte (X)</string>
+    <string name="board_home_y">Startzeile (Y)</string>
+    <string name="board_space_gestures">Im unendlichen Raum pausieren Wischkürzel nach oben, nach unten und vom rechten Rand. Tippe auf die Schubladenkachel für die Apps. Halte eine freie Stelle für die Einstellungen gedrückt. Im Standardmodus gelten wieder deine bisherigen Gesten.</string>
+</resources>

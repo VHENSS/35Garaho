@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="qwerty_title">Atajos QWERTY</string>
+    <string name="qwerty_subtitle">Mantén pulsada una letra o un número en Inicio para abrir una app o ejecutar una acción.</string>
+    <string name="qwerty_section_general">Ajustes de atajos</string>
+    <string name="qwerty_enable">Atajos con pulsación larga</string>
+    <string name="qwerty_value_on">Activado</string>
+    <string name="qwerty_value_off">Desactivado</string>
+    <string name="qwerty_value_on_default">Activado · valor predeterminado</string>
+    <string name="qwerty_value_off_default">Desactivado · valor predeterminado</string>
+    <string name="qwerty_threshold">Duración de pulsación larga</string>
+    <string name="qwerty_value_ms">%1$d ms</string>
+    <string name="qwerty_drawer_search">Búsqueda directa en el cajón</string>
+    <string name="qwerty_drawer_search_note">Escribe una letra o un número en el cajón de apps para buscar al instante. Retroceso borra y sale al vaciar la búsqueda; Esc también sale.</string>
+    <string name="qwerty_section_bindings">Tecla → atajo</string>
+    <string name="qwerty_add_binding">Añadir asignación</string>
+    <string name="qwerty_no_bindings">Aún no hay atajos asignados.</string>
+    <string name="qwerty_main_note">Cada tecla admite un solo atajo. Si eliges otra vez una tecla asignada, se sustituye su destino.</string>
+    <string name="qwerty_binding_value">%1$s → %2$s</string>
+    <string name="qwerty_key_picker_title">Elige una tecla</string>
+    <string name="qwerty_key_picker_hint">A–Z y 0–9. Las teclas con • ya tienen atajo; al elegirlas se editan.</string>
+    <string name="qwerty_key_reserved">Reservada para la navegación con una sola tecla</string>
+    <string name="qwerty_key_replace_hint">%1$s ya está asignada a %2$s. Si eliges un destino nuevo, se sustituye.</string>
+    <string name="qwerty_target_title">Elige un destino</string>
+    <string name="qwerty_target_hint">Elige una acción o una app instalada para esta tecla.</string>
+    <string name="qwerty_section_actions">Acciones</string>
+    <string name="qwerty_section_apps">Apps</string>
+    <string name="qwerty_action_pick_app">Elegir una app…</string>
+    <string name="qwerty_action_clear">Quitar esta asignación</string>
+    <string name="qwerty_app_picker_title">Elige una app</string>
+    <string name="qwerty_app_picker_hint">Apps instaladas. Al elegir una, se asigna a esta tecla.</string>
+    <string name="qwerty_app_picker_empty">No se encontraron apps que se puedan abrir.</string>
+    <string name="qwerty_action_control_center">Centro de control</string>
+    <string name="qwerty_action_notifications">Notificaciones</string>
+    <string name="qwerty_action_settings">Ajustes</string>
+    <string name="qwerty_action_wifi">Wi-Fi</string>
+    <string name="qwerty_action_bluetooth">Bluetooth</string>
+    <string name="qwerty_action_flashlight">Linterna</string>
+    <string name="qwerty_action_mute">Silenciar</string>
+    <string name="qwerty_action_lock_screen">Pantalla de bloqueo</string>
+    <string name="qwerty_action_drawer">Cajón de apps</string>
+    <string name="qwerty_action_search">Búsqueda de apps</string>
+    <string name="qwerty_soft_close">Cerrar</string>
+    <string name="qwerty_soft_select">Elegir</string>
+    <string name="qwerty_soft_back">Atrás</string>
+    <string name="qwerty_soft_cancel">Cancelar</string>
+</resources>

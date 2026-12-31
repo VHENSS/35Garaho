@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="qwerty_title">Сочетания QWERTY</string>
+    <string name="qwerty_subtitle">Удерживайте букву или цифру на главном экране, чтобы открыть приложение или выполнить действие.</string>
+    <string name="qwerty_section_general">Настройки сочетаний</string>
+    <string name="qwerty_enable">Сочетания по долгому нажатию</string>
+    <string name="qwerty_value_on">Вкл.</string>
+    <string name="qwerty_value_off">Выкл.</string>
+    <string name="qwerty_value_on_default">Вкл. · по умолчанию</string>
+    <string name="qwerty_value_off_default">Выкл. · по умолчанию</string>
+    <string name="qwerty_threshold">Длительность долгого нажатия</string>
+    <string name="qwerty_value_ms">%1$d мс</string>
+    <string name="qwerty_drawer_search">Поиск сразу при вводе в меню приложений</string>
+    <string name="qwerty_drawer_search_note">Введите букву или цифру в меню приложений, чтобы сразу начать поиск. Backspace удаляет символ, а при пустом запросе закрывает поиск; Esc также закрывает.</string>
+    <string name="qwerty_section_bindings">Клавиша → сочетание</string>
+    <string name="qwerty_add_binding">Добавить привязку</string>
+    <string name="qwerty_no_bindings">Сочетания ещё не заданы.</string>
+    <string name="qwerty_main_note">За клавишей можно закрепить только одно сочетание. Повторный выбор уже привязанной клавиши заменяет её цель.</string>
+    <string name="qwerty_binding_value">%1$s → %2$s</string>
+    <string name="qwerty_key_picker_title">Выберите клавишу</string>
+    <string name="qwerty_key_picker_hint">A–Z и 0–9. Клавиши с • уже привязаны; выберите их, чтобы изменить.</string>
+    <string name="qwerty_key_reserved">Зарезервировано для навигации одной клавишей</string>
+    <string name="qwerty_key_replace_hint">Клавиша %1$s уже привязана к %2$s. Выбор новой цели заменит привязку.</string>
+    <string name="qwerty_target_title">Выберите цель</string>
+    <string name="qwerty_target_hint">Выберите действие или установленное приложение для этой клавиши.</string>
+    <string name="qwerty_section_actions">Действия</string>
+    <string name="qwerty_section_apps">Приложения</string>
+    <string name="qwerty_action_pick_app">Выбрать приложение…</string>
+    <string name="qwerty_action_clear">Удалить привязку</string>
+    <string name="qwerty_app_picker_title">Выберите приложение</string>
+    <string name="qwerty_app_picker_hint">Установленные приложения. Выбор привяжет приложение к этой клавише.</string>
+    <string name="qwerty_app_picker_empty">Запускаемые приложения не найдены.</string>
+    <string name="qwerty_action_control_center">Центр управления</string>
+    <string name="qwerty_action_notifications">Уведомления</string>
+    <string name="qwerty_action_settings">Настройки</string>
+    <string name="qwerty_action_wifi">Wi-Fi</string>
+    <string name="qwerty_action_bluetooth">Bluetooth</string>
+    <string name="qwerty_action_flashlight">Фонарик</string>
+    <string name="qwerty_action_mute">Без звука</string>
+    <string name="qwerty_action_lock_screen">Экран блокировки</string>
+    <string name="qwerty_action_drawer">Меню приложений</string>
+    <string name="qwerty_action_search">Поиск приложений</string>
+    <string name="qwerty_soft_close">Закрыть</string>
+    <string name="qwerty_soft_select">Выбрать</string>
+    <string name="qwerty_soft_back">Назад</string>
+    <string name="qwerty_soft_cancel">Отмена</string>
+</resources>

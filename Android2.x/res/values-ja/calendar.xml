@@ -1,0 +1,24 @@
+<resources>
+    <string name="cal_heading">カレンダーの見出し</string>
+    <string name="cal_year">年を表示</string>
+    <string name="cal_month">月を表示</string>
+    <string name="cal_size">見出しの大きさ</string>
+    <string name="cal_edge">表示位置</string>
+    <string name="cal_edges">上,下,左,右</string>
+    <string name="cal_align">横位置</string>
+    <string name="cal_aligns">左揃え,中央,右揃え</string>
+    <string name="cal_offset_x">左右の調整</string>
+    <string name="cal_offset_y">上下の調整</string>
+    <string name="cal_list">予定リストを表示</string>
+    <string name="cal_list_hint">予定リストを隠すと月表示が広がり、予定の印は残ります。</string>
+    <string name="cal_dates">週と休日</string>
+    <string name="cal_preview">プレビューサイズ</string>
+    <string name="cal_all_off">両方をオフにすると見出しが消えます。</string>
+    <string name="cal_events">予定</string>
+    <string name="cal_wide_mode">4 × 2 の内容</string>
+    <string name="cal_wide_calendar">カレンダーのみ</string>
+    <string name="cal_wide_agenda">予定のみ</string>
+    <string name="cal_wide_hint">4 × 2 は月表示か予定リストのどちらか一方のみを表示します。予定のみを選ぶと端末の予定と予定リストもオンになります。「予定リストを表示」は予定のみの 4 × 2 と 4 × 4 に適用され、2 × 2 は従来どおりです。</string>
+    <string name="calendar_language">カレンダーの言語</string>
+    <string name="calendar_language_follow">アプリの言語に従う</string>
+</resources>

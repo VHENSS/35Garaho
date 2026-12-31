@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="wle_title">编辑 %1$s</string>
+    <string name="wle_hint">拖动网格上的手柄——会磁吸到网格、中心和其他元素；也可点手柄或从上方列表选择元素。</string>
+    <string name="wle_snap">磁吸到网格与其他元素</string>
+    <string name="wle_align_tile">对齐到磁贴</string>
+    <string name="wle_left">左</string>
+    <string name="wle_center">居中</string>
+    <string name="wle_right">右</string>
+    <string name="wle_top">上</string>
+    <string name="wle_middle">中</string>
+    <string name="wle_bottom">下</string>
+    <string name="wle_font">此元素的字体</string>
+    <string name="wle_content">内容、按钮与开关…</string>
+    <string name="wle_whole">整个组件</string>
+    <string name="wle_whole_hint">同时影响所有元素；各元素偏移独立保存。</string>
+    <string name="wle_reset_layout">重置布局</string>
+    <string name="wle_reset_done">布局已重置</string>
+    <string name="wle_not_drawn">这个元素在当前磁贴布局中不会绘制；它的设置会保存，在内容布局显示它时生效。</string>
+</resources>

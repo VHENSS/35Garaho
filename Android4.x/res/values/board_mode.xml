@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="board_mode">Desktop mode</string>
+    <string name="board_regular">Regular</string>
+    <string name="board_infinite">Infinite space</string>
+    <string name="board_regular_hint">Scroll horizontally. Only the left and right edges bounce.</string>
+    <string name="board_space_hint">Start at the top left and expand right and down. Snap on both axes or turn paging off to move freely. Swipe shortcuts and auto-fill pause. Long-press empty space to open settings or choose a home area. Press Home to return there. Once set, you can expand in all four directions.</string>
+    <string name="board_set_space_home">Set current view as home</string>
+    <string name="board_reset_space_home">Restore original home</string>
+    <string name="board_reset_space_confirm">Return home to the top-left corner and restore the original scrolling limits?</string>
+    <string name="board_space_home_saved">Home area saved</string>
+    <string name="board_space_home_reset">Original home restored</string>
+    <string name="board_choose_space_home">Choose home area</string>
+    <string name="board_space_home_hint">Drag the grid under the fixed frame. Confirm to expand in all four directions.</string>
+    <string name="board_go_space_home">Return home</string>
+    <string name="board_space_home_invalid">Include at least one tile and keep every tile clear of the frame edges. Move the selection and try again.</string>
+    <string name="board_custom_home">Custom home area</string>
+    <string name="board_home_x">Home column (X)</string>
+    <string name="board_home_y">Home row (Y)</string>
+    <string name="board_space_gestures">In infinite space, swipe up, swipe down and right-edge shortcuts pause. Tap the drawer tile to open apps. Long-press empty space for settings. Regular mode restores your swipe preferences.</string>
+</resources>

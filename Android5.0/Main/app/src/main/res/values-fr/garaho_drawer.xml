@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="drawer_anim_section">Animations de la liste</string>
+    <string name="drawer_hide_hint">Afficher l\'indice en haut de la liste</string>
+    <string name="drawer_open_anim">Animation d\'ouverture</string>
+    <string name="drawer_open_anim_hint">Affiche la liste des applications en fondu et glissement à l’ouverture.</string>
+    <string name="drawer_close_anim">Animation de fermeture</string>
+    <string name="drawer_close_anim_hint">Fait disparaître la liste des applications en fondu avant de revenir à l’écran d’accueil.</string>
+    <string name="drawer_anim_all_off">Animations désactivées</string>
+</resources>

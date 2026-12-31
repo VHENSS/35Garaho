@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="board_mode">ホームの表示モード</string>
+    <string name="board_infinite">無限スペース</string>
+    <string name="board_set_space_home">現在の表示をホームに設定</string>
+    <string name="board_space_home_saved">ホーム範囲を保存しました</string>
+    <string name="board_choose_space_home">ホーム範囲を選択</string>
+    <string name="board_space_home_hint">画面をドラッグしてグリッドと同じ行数・列数の枠に合わせます。確定後は四方向に広がります。</string>
+    <string name="board_go_space_home">ホームに戻る</string>
+    <string name="board_space_home_invalid">タイルを少なくとも 1 枚含め、枠の四辺がタイルを横切らないように範囲を移動してください。</string>
+    <string name="board_custom_home">カスタムホーム範囲</string>
+    <string name="board_home_x">ホーム開始列 (X)</string>
+    <string name="board_home_y">ホーム開始行 (Y)</string>
+</resources>

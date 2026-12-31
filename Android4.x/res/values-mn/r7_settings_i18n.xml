@@ -1,0 +1,205 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+<string name="r7_35garaho_settings" formatted="false">35Garaho тохиргоо</string>
+
+<string name="r7_64_local_presets" formatted="false">Локал байрлал/гадаад төрхийн урьдчилан тохируулга</string>
+
+<string name="r7_app_drawer" formatted="false">Апп жагсаалт</string>
+
+<string name="r7_app_open_close_motion_mask_color" formatted="false">Апп нээх/хаах хөдөлгөөн ба маск</string>
+
+<string name="r7_appearance_theme" formatted="false">Гадаад төрх ба загвар</string>
+
+<string name="r7_apply_preset_3x4_app_first" formatted="false">Загвар хэрэглэх: Апп тэргүүн</string>
+
+<string name="r7_apply_preset_3x4_clock_first" formatted="false">Загвар хэрэглэх: Цаг тэргүүн (Анхдагч)</string>
+
+<string name="r7_apply_preset_minimal_transparent" formatted="false">Загвар хэрэглэх: Хэт цэвэр тунгалаг</string>
+
+<string name="r7_back" formatted="false">Буцах</string>
+
+<string name="r7_backup_language" formatted="false">Нөөцлөлт ба шилжилт</string>
+
+<string name="r7_backup_migration_presets" formatted="false">Нөөцлөлт ба шилжилт</string>
+
+<string name="r7_classic_settings_panel_language_more" formatted="false">Classic Settings Panel (Language &amp; more)</string>
+
+<string name="r7_clock_layout_editor" formatted="false">Цагны байрлал</string>
+
+<string name="r7_columns_1_8" formatted="false">Баганын тоо (1–8)</string>
+
+<string name="r7_combo" formatted="false">Хослол (*+#)</string>
+
+<string name="r7_control_center" formatted="false">Удирдлагын төв</string>
+
+<string name="r7_default_view" formatted="false">Default View</string>
+
+<string name="r7_desktop_layout" formatted="false">Нүүр дэлгэцийн байрлал</string>
+
+<string name="r7_digit_direct_launch" formatted="false">Тоон товчоор шууд нээх</string>
+
+<string name="r7_disable_all_animations" formatted="false">Бүх анимацийг унтраах</string>
+
+<string name="r7_disable_window_rounded_corners_legacy" formatted="false">Disable Window Rounded Corners (Legacy)</string>
+
+<string name="r7_double_ok" formatted="false">OK давхар дарах</string>
+
+<string name="r7_dual" formatted="false">Хос</string>
+
+<string name="r7_dynamic_color" formatted="false">Динамик өнгө</string>
+
+<string name="r7_enable_keypad_lock_screen_non_security" formatted="false">Товчлуурын түгжээ</string>
+
+<string name="r7_flat" formatted="false">Хавтгай</string>
+
+<string name="r7_focus_navigation" formatted="false">Фокусын навигаци ба зөөлт</string>
+
+<string name="r7_focus_navigation_2" formatted="false">Фокусын навигаци ба зөөлт</string>
+
+<string name="r7_focus_color" formatted="false">Фокусын өнгө (RGB/Hex)</string>
+
+<string name="r7_focus_color_rgb_hex" formatted="false">Фокусын өнгө (RGB/Hex)</string>
+
+<string name="r7_focus_style_navigation" formatted="false">Фокусын хүрээний загвар (8 төрөл)</string>
+
+<string name="r7_focus_style_0_7" formatted="false">Фокусын хүрээний загвар (8 төрөл)</string>
+
+<string name="r7_focus_style" formatted="false">Фокусын хүрээний загвар (8 төрөл)</string>
+
+<string name="r7_follow_system" formatted="false">Системийг дагах</string>
+
+<string name="r7_glass" formatted="false">Глассморфизм</string>
+
+<string name="r7_grid" formatted="false">Тор</string>
+
+<string name="r7_grid_presets" formatted="false">Торны хурдан загвар</string>
+
+<string name="r7_grid_columns" formatted="false">Апп жагсаалтын торны багана (Шууд харах)</string>
+
+<string name="r7_hidden" formatted="false">Нууц</string>
+
+<string name="r7_hidden_apps_manager" formatted="false">Нууцлагдсан апп удирдлага</string>
+
+<string name="r7_hide_all_icons_text_only" formatted="false">Бүх аппын дүрсийг нуух</string>
+
+<string name="r7_hide_ui_full_screen_live_preview" formatted="false">Бүтэн дэлгэцийн шууд урьдчилсан харагдац</string>
+
+<string name="r7_icon_label_opacity" formatted="false">Дүрс ба шошго</string>
+
+<string name="r7_icon_pack_shapes" formatted="false">Дүрсийн багц, хэлбэр ба хэмжээ</string>
+
+<string name="r7_jp_gojuon_mode_0_2" formatted="false">Япон Гожүон холимог горим (3 төрөл)</string>
+
+<string name="r7_keypad_unlock_method" formatted="false">Товчлуурын түгжээ тайлах арга</string>
+
+<string name="r7_keys_interaction" formatted="false">Товчлуур ба зөөлөн товчны мөр</string>
+
+<string name="r7_keys_softkeys" formatted="false">Товчлуур ба зөөлөн товчны мөр</string>
+
+<string name="r7_landscape" formatted="false">Хэвтээ түгжих</string>
+
+<string name="r7_layout" formatted="false">Байрлал</string>
+
+<string name="r7_learn_left_bottom_softkey" formatted="false">Сургалт: Зүүн доод зөөлөн товч</string>
+
+<string name="r7_learn_right_bottom_softkey" formatted="false">Сургалт: Баруун доод зөөлөн товч</string>
+
+<string name="r7_list" formatted="false">Жагсаалт</string>
+
+<string name="r7_live_preview" formatted="false">Шууд урьдчилан харах</string>
+
+<string name="r7_lock_screen_wizard" formatted="false">Түгжээний дэлгэц</string>
+
+<string name="r7_long_ok" formatted="false">OK удаан дарах</string>
+
+<string name="r7_low_perf" formatted="false">Хэмнэлт</string>
+
+<string name="r7_low_spec_performance_mode" formatted="false">Бага хүчин чадлын горим</string>
+
+<string name="r7_modern" formatted="false">Орчин үеийн</string>
+
+<string name="r7_motion_smoothness" formatted="false">Хөдөлгөөн ба жигд байдал</string>
+
+<string name="r7_notifications_controls_lock_screen" formatted="false">Мэдэгдэл ба удирдлага</string>
+
+<string name="r7_numeric_keys_status_bar" formatted="false">Төлөвийн мөрийг нуух</string>
+
+<string name="r7_oem_key_profile_4" formatted="false">OEM товчны загвар (4 төрөл)</string>
+
+<string name="r7_off" formatted="false">Унтраалттай</string>
+
+<string name="r7_ok_l_r" formatted="false">OK / L-R</string>
+
+<string name="r7_on" formatted="false">Асаалттай</string>
+
+<string name="r7_opacity" formatted="false">Тунгалалт</string>
+
+<string name="r7_open_full_screen_control_center" formatted="false">Бүтэн дэлгэцийн Удирдлагын төв нээх</string>
+
+<string name="r7_open_live_key_tester" formatted="false">Товчны шууд шалгагч нээх</string>
+
+<string name="r7_permissions_diagnostics" formatted="false">Зөвшөөрөл ба оношилгоо</string>
+
+<string name="r7_portrait" formatted="false">Босоо түгжих</string>
+
+<string name="r7_quad" formatted="false">Дөрөв</string>
+
+<string name="r7_quick_live_preview" formatted="false">Шууд урьдчилан харах</string>
+
+<string name="r7_re_run_8_step_setup_wizard" formatted="false">8 алхамт анхны тохиргооны мастерийг дахин ажиллуулах</string>
+
+<string name="r7_relief" formatted="false">Неоморфизм</string>
+
+<string name="r7_reset" formatted="false">Сэргээх</string>
+
+<string name="r7_reset_all_settings" formatted="false">Бүх тохиргоог анхдагч болгох</string>
+
+<string name="r7_reset_key_defaults" formatted="false">Товчны анхдагч тохиргоог сэргээх</string>
+
+<string name="r7_rows_1_8" formatted="false">Дэлгэцийн мөр (1–8)</string>
+
+<string name="r7_screen_orientation_portrait_default" formatted="false">Дэлгэцийн чиглэл</string>
+
+<string name="r7_show_numeric_badges" formatted="false">Show Numeric Badges</string>
+
+<string name="r7_softkey_bar_mode" formatted="false">Доод зөөлөн товчлуурын горим</string>
+<string name="r7_softkey_auto_hide_idle" formatted="false">Хүлээлтэд доод мөр нуух</string>
+
+<string name="r7_sorting" formatted="false">Эрэмбэ</string>
+
+<string name="r7_standard" formatted="false">Стандарт самбар</string>
+
+<string name="r7_style" formatted="false">Style </string>
+
+<string name="r7_swap_status_bar_short_long_ok" formatted="false">Төлөвийн мөрийн OK солих</string>
+
+<string name="r7_system_permissions" formatted="false">Зөвшөөрөл</string>
+
+<string name="r7_system_language_backup" formatted="false">Систем ба нөөцлөлт</string>
+
+<string name="r7_text_icons" formatted="false">Дүрс ба шошго</string>
+
+<string name="r7_text_shadow" formatted="false">Текстийн сүүдэр</string>
+
+<string name="r7_text_stroke" formatted="false">Текстийн хүрээ</string>
+
+<string name="r7_theme" formatted="false">Загварыг дагах</string>
+
+<string name="r7_theme_icons" formatted="false">Загвар ба онцлох өнгө</string>
+
+<string name="r7_theme_material_wallpaper" formatted="false">Загварын материал, гэрэл/харанхуй ба ханын зураг</string>
+
+<string name="r7_tile_background_opacity_0_transparent" formatted="false">Хавтангийн дэвсгэр ба тунгалаг</string>
+
+<string name="r7_tile_transparency_3_layer_style" formatted="false">Хавтангийн тунгалаг ба давхарга</string>
+
+<string name="r7_tiles_corners" formatted="false">Хэлбэр ба булан</string>
+
+<string name="r7_undo" formatted="false">Буцаах</string>
+
+<string name="r7_undone" formatted="false">Буцаасан</string>
+
+<string name="r7_weather_location_source_6_sources" formatted="false">Цаг агаарын өгөгдлийн эх ба хот (6 эх)</string>
+
+<string name="r7_widgets_tiles" formatted="false">Нүүр дэлгэцийн виджетүүд</string>
+</resources>

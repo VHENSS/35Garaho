@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="touchpad_section_title">Bàn phím đầy đủ và touchpad</string>
+    <string name="touchpad_enabled_title">Touchpad → phím điều hướng</string>
+    <string name="touchpad_scope_title">Phạm vi touchpad</string>
+    <string name="touchpad_scope_home">Chỉ màn hình chính</string>
+    <string name="touchpad_scope_home_drawer">Màn hình chính + ngăn ứng dụng</string>
+    <string name="touchpad_scope_global">Tất cả màn hình Garaho</string>
+    <string name="touchpad_sensitivity_title">Độ nhạy touchpad</string>
+    <string name="touchpad_sensitivity_low">Thấp</string>
+    <string name="touchpad_sensitivity_medium">Trung bình</string>
+    <string name="touchpad_sensitivity_high">Cao</string>
+    <string name="touchpad_invert_vertical_title">Đảo chiều vuốt dọc</string>
+    <string name="touchpad_invert_horizontal_title">Đảo chiều vuốt ngang</string>
+</resources>

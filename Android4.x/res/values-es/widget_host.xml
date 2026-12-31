@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="widget_host_add">Añadir widget de terceros</string>
+    <string name="widget_host_experimental">Los widgets de terceros se pueden mover, redimensionar y quitar como las demás baldosas, y sus botones son interactivos. Es posible que algunos widgets no se muestren correctamente.</string>
+    <string name="widget_host_failed">No se pudo añadir el widget</string>
+    <string name="widget_host_tile">Widget de app · %1$s</string>
+</resources>

@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="qwerty_title">QWERTY 快捷键</string>
+    <string name="qwerty_subtitle">在桌面上长按字母或数字，即可打开应用或执行操作。</string>
+    <string name="qwerty_section_general">快捷键设置</string>
+    <string name="qwerty_enable">长按快捷启动</string>
+    <string name="qwerty_value_on">开</string>
+    <string name="qwerty_value_off">关</string>
+    <string name="qwerty_value_on_default">开 · 预设默认</string>
+    <string name="qwerty_value_off_default">关 · 预设默认</string>
+    <string name="qwerty_threshold">长按时长</string>
+    <string name="qwerty_value_ms">%1$d 毫秒</string>
+    <string name="qwerty_drawer_search">抽屉即打即搜</string>
+    <string name="qwerty_drawer_search_note">在应用抽屉中直接输入字母或数字即可搜索。退格键先删除，删完后退出；Esc 退出。</string>
+    <string name="qwerty_section_bindings">按键 → 快捷方式</string>
+    <string name="qwerty_add_binding">添加绑定</string>
+    <string name="qwerty_no_bindings">尚未绑定快捷方式。</string>
+    <string name="qwerty_main_note">每个按键只能绑定一个快捷方式。再次选择已绑定的按键会替换其目标。</string>
+    <string name="qwerty_binding_value">%1$s → %2$s</string>
+    <string name="qwerty_key_picker_title">选择按键</string>
+    <string name="qwerty_key_picker_hint">A–Z 与 0–9。带 • 的按键已有快捷方式；选择即可编辑。</string>
+    <string name="qwerty_key_reserved">已被单键导航占用</string>
+    <string name="qwerty_key_replace_hint">%1$s 已绑定到 %2$s。选择新的目标将替换它。</string>
+    <string name="qwerty_target_title">选择目标</string>
+    <string name="qwerty_target_hint">为此按键选择操作或已安装的应用。</string>
+    <string name="qwerty_section_actions">操作</string>
+    <string name="qwerty_section_apps">应用</string>
+    <string name="qwerty_action_pick_app">选择应用…</string>
+    <string name="qwerty_action_clear">移除此绑定</string>
+    <string name="qwerty_app_picker_title">选择应用</string>
+    <string name="qwerty_app_picker_hint">已安装的应用。选择后将绑定到此按键。</string>
+    <string name="qwerty_app_picker_empty">未找到可启动的应用。</string>
+    <string name="qwerty_action_control_center">控制中心</string>
+    <string name="qwerty_action_notifications">通知中心</string>
+    <string name="qwerty_action_settings">设置</string>
+    <string name="qwerty_action_wifi">Wi-Fi</string>
+    <string name="qwerty_action_bluetooth">蓝牙</string>
+    <string name="qwerty_action_flashlight">手电筒</string>
+    <string name="qwerty_action_mute">静音</string>
+    <string name="qwerty_action_lock_screen">锁屏</string>
+    <string name="qwerty_action_drawer">应用抽屉</string>
+    <string name="qwerty_action_search">应用搜索</string>
+    <string name="qwerty_soft_close">关闭</string>
+    <string name="qwerty_soft_select">选择</string>
+    <string name="qwerty_soft_back">返回</string>
+    <string name="qwerty_soft_cancel">取消</string>
+</resources>

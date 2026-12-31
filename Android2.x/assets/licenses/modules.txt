@@ -1,0 +1,5 @@
+# Legacy pure-Java build — no third-party runtime libraries
+Android platform APIs only: pure Java 6/7, no Kotlin, AndroidX, Coroutines or third-party JARs/AARs
+VHENSSans fonts — original typeface by the author (separate copyright)
+Unicode Unihan 18.0.0 readings — Unicode License v3 (readings/LICENSE.txt, readings/NOTICE.txt)
+Weather data attributions — Open-Meteo CC BY 4.0, JMA terms, BYOK providers (licenses/WEATHER-SOURCES.txt)

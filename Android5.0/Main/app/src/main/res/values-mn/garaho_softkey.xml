@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="softkey_bar_engine">Доод зөөлөн товчлуурын горим</string>
+    <string name="softkey_engine_custom">Аппын тусгай мөр (Анхдагч)</string>
+    <string name="softkey_engine_oem">Системийн үндсэн мөртэй холбох</string>
+    <string name="softkey_auto_hide_sys_nav">Системийн доод мөр нуух</string>
+    <string name="softkey_oem_detected">Системийн дэмжлэг илэрсэн: %1$s</string>
+    <string name="softkey_oem_unsupported">Энэ төхөөрөмж системийн мөрийг дэмжихгүй тул аппын тусгай мөрийг ашиглана.</string>
+    <string name="drawer_icon_size">Апп жагсаалтын дүрсний хэмжээ</string>
+    <string name="show_shortcut_indicators">Товчлуурын заагч харуулах</string>
+</resources>

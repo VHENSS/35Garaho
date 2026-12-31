@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="v_dark_mode">深色模式</string>
+    <string name="v_dark_hint">跟隨系統，或強制所有主題、背景、彈窗與小元件使用淺色/深色。深色模式使用自己的深色材質配色，淺色模式下的顏色選擇會保留。</string>
+    <string name="v_dark_follow">跟隨系統</string>
+    <string name="v_dark_light">淺色</string>
+    <string name="v_dark_dark">深色</string>
+    <string name="v_wall_dim">桌布壓暗</string>
+    <string name="v_wall_dim_hint">僅對自定義背景圖片疊加黑色遮罩（不作用於純色、預設背景或系統桌布）；0% 表示不處理。</string>
+    <string name="v_dark_neo_note">深色模式使用深色浮雕配色；淺色模式下的新擬態底色選擇會保留，切回淺色即恢復。</string>
+</resources>

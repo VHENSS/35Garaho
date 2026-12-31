@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="garaho_wx_jma_attribution">出典：気象庁ホームページ (https://www.jma.go.jp/)</string>
+    <string name="garaho_wx_jma_verbatim">气象厅预报按原文转载，未作修改。</string>
+    <string name="garaho_wx_jma_source_title">日本气象厅（JMA）</string>
+    <string name="garaho_wx_jma_about">日本境内的地点仅允许使用日本气象厅（JMA）作为预报来源。气象厅预报从官方网站在不改动的情况下原文转载；显示当前状况时，会与预报分开标明为气象厅 AMeDAS 实况观测。气象厅预报仅覆盖日本。</string>
+    <string name="garaho_wx_jma_forecast_heading">气象厅预报原文（日语）</string>
+    <string name="garaho_wx_jma_overview_heading">气象厅概况原文（日语）</string>
+    <string name="garaho_wx_jma_pop_heading">降水概率（气象厅）</string>
+    <string name="garaho_wx_jma_observation_heading">实况观测（アメダス · 日语原文）</string>
+    <string name="garaho_wx_jma_issued">发布机关 · 发布时间（日本时间）</string>
+    <string name="garaho_wx_jma_observation_temp">气温</string>
+    <string name="garaho_wx_jma_title">日本预报仅使用气象厅</string>
+    <string name="garaho_wx_jma_blocked">对于日本境内的地点，仅允许使用日本气象厅（JMA）作为预报来源。此来源不用于日本。请切换到气象厅以继续。</string>
+    <string name="garaho_wx_jma_switch">切换到气象厅</string>
+    <string name="garaho_wx_jma_change_location">选择其他地点</string>
+    <string name="garaho_wx_jma_japan_only">气象厅预报仅覆盖日本。请选择气象厅预报区域。</string>
+    <string name="garaho_wx_jma_required">日本境内地点 · 需使用气象厅预报</string>
+    <string name="garaho_wx_jma_rate_limited">天气请求已暂停。请在 %1$d 秒后重试。</string>
+</resources>

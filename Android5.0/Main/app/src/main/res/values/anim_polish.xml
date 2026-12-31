@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="motion_all_off">Disable all animations</string>
+    <string name="motion_all_off_hint">Overrides the animation settings below: app opening and return, the drawer, dialogs, button feedback, theme fades and board motion become instantaneous. Individual switches keep their saved values.</string>
+</resources>

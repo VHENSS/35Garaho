@@ -1,0 +1,7 @@
+<resources>
+    <string name="z_tile_opacity">磁贴不透明度</string>
+    <string name="z_tile_opacity_following">跟随统一不透明度（%1$d%%）</string>
+    <string name="z_tile_opacity_value">单独不透明度：%1$d%%</string>
+    <string name="z_tile_opacity_hint">单独调整过的磁贴不会被后续统一滑杆改动，点「跟随统一不透明度」可恢复跟随。</string>
+    <string name="z_follow_global">跟随统一不透明度</string>
+</resources>

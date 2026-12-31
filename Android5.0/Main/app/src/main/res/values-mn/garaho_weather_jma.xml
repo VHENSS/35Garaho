@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="garaho_wx_jma_attribution">出典：気象庁ホームページ (https://www.jma.go.jp/)</string>
+    <string name="garaho_wx_jma_verbatim">JMA-ын урьдчилсан мэдээг өөрчлөлтгүйгээр, эх бичвэрээр нь дамжуулна.</string>
+    <string name="garaho_wx_jma_source_title">Японы цаг уурын агентлаг (JMA)</string>
+    <string name="garaho_wx_jma_about">Япон дахь газруудад Японы цаг уурын агентлаг (JMA) л урьдчилсан мэдээний цорын ганц зөвшөөрөгдсөн эх сурвалж юм. JMA-ын урьдчилсан мэдээг албан ёсны вэбсайтаас өөрчлөлтгүйгээр эх бичвэрээр нь дамжуулна; одоогийн нөхцөл байдлыг харуулахдаа урьдчилсан мэдээгээс тусдаа албан ёсны AMeDAS ажиглалт гэж тэмдэглэнэ. JMA-ын урьдчилсан мэдээ зөвхөн Японыг хамарна.</string>
+    <string name="garaho_wx_jma_forecast_heading">JMA-ын албан ёсны урьдчилсан мэдээний эх бичвэр</string>
+    <string name="garaho_wx_jma_overview_heading">JMA-ын албан ёсны ерөнхий тодорхойлолт</string>
+    <string name="garaho_wx_jma_pop_heading">Хур тунадасны магадлал (албан ёсны)</string>
+    <string name="garaho_wx_jma_observation_heading">Ажиглалт · 実況 (AMeDAS)</string>
+    <string name="garaho_wx_jma_issued">Хэвлэсэн байгууллага · тайлангийн цаг</string>
+    <string name="garaho_wx_jma_observation_temp">Температур</string>
+    <string name="garaho_wx_jma_title">Японы урьдчилсан мэдээнд зөвхөн JMA-г ашиглана</string>
+    <string name="garaho_wx_jma_blocked">Япон дахь газруудад Японы цаг уурын агентлаг (JMA) л урьдчилсан мэдээний цорын ганц зөвшөөрөгдсөн эх сурвалж юм. Энэ эх сурвалжийг Японд ашиглахгүй. Үргэлжлүүлэхийн тулд JMA руу шилжинэ үү.</string>
+    <string name="garaho_wx_jma_switch">JMA руу шилжих</string>
+    <string name="garaho_wx_jma_change_location">Өөр байршил сонгох</string>
+    <string name="garaho_wx_jma_japan_only">JMA-ын урьдчилсан мэдээ зөвхөн Японыг хамарна. JMA-ын урьдчилсан мэдээний бүсийг сонгоно уу.</string>
+    <string name="garaho_wx_jma_required">Япон дахь байршил · JMA-ын урьдчилсан мэдээ шаардлагатай</string>
+    <string name="garaho_wx_jma_rate_limited">Цаг агаарын хүсэлт түр зогссон. %1$d секундын дараа дахин оролдоно уу.</string>
+</resources>

@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="perm_title">Зөвшөөрөл ба хандалт</string>
+    <string name="perm_summary_counts">Нэмэлт зөвшөөрөл %1$d / %2$d олгогдсон</string>
+    <string name="perm_summary_all_granted">%1$d нэмэлт зөвшөөрөл бүгд олгогдсон</string>
+    <string name="perm_status_denied">Зөвшөөрөөгүй</string>
+</resources>

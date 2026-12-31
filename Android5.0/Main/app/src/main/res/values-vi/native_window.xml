@@ -1,0 +1,24 @@
+<resources>
+    <string name="native_open_style">Kiểu mở Native</string>
+    <string name="native_return_style">Kiểu quay lại Native</string>
+    <string name="native_icon_scale">Phóng to từ biểu tượng</string>
+    <string name="native_icon_reveal">Mở rộng từ biểu tượng</string>
+    <string name="native_bottom">Mở từ dưới lên</string>
+    <string name="native_center">Phóng to từ giữa</string>
+    <string name="native_system">Mặc định hệ thống</string>
+    <string name="native_home_return">Chuyển về màn hình chính</string>
+    <string name="native_task_return">Chuyển ứng dụng</string>
+    <string name="native_center_return">Thu nhỏ về giữa</string>
+    <string name="panel_motion_section">Cài đặt, điều khiển, thông báo và chỉnh sửa</string>
+    <string name="panel_open_style">Kiểu mở bảng</string>
+    <string name="panel_close_style">Kiểu đóng bảng</string>
+    <string name="native_bottom_slide">Trượt vào từ dưới</string>
+    <string name="panel_slide_in">Trượt lên</string>
+    <string name="panel_slide_out">Trượt xuống</string>
+    <string name="panel_zoom_in">Phóng to</string>
+    <string name="panel_zoom_out">Thu nhỏ</string>
+    <string name="panel_fade_in">Hiện dần</string>
+    <string name="panel_fade_out">Mờ dần</string>
+    <string name="panel_side_in">Trượt từ trái</string>
+    <string name="panel_side_out">Trượt sang phải</string>
+</resources>

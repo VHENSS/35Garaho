@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="perm_title">Permisos y acceso</string>
+    <string name="perm_summary_counts">%1$d de %2$d permisos opcionales concedidos</string>
+    <string name="perm_summary_all_granted">Todos los %1$d permisos opcionales concedidos</string>
+    <string name="perm_status_denied">No concedido</string>
+</resources>

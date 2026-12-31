@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="garaho_wx_jma_attribution">出典：気象庁ホームページ (https://www.jma.go.jp/)</string>
+    <string name="garaho_wx_jma_verbatim">JMA ئالدىن مۆلچەرى ئۆزگەرتىلمەي، ئەسلى ئىبارىسى بويىچە يەتكۈزۈلىدۇ.</string>
+    <string name="garaho_wx_jma_source_title">ژاپونىيە مېتېئورولوگىيە ئىدارىسى (JMA)</string>
+    <string name="garaho_wx_jma_about">ژاپونىيەدىكى ئورۇنلار ئۈچۈن ژاپونىيە مېتېئورولوگىيە ئىدارىسى (JMA) پەقەتلا رۇخسەت قىلىنغان ئالدىن مۆلچەر مەنبەسى. JMA ئالدىن مۆلچەرى رەسمىي تور بېتىدىن ئۆزگەرتىلمەي ئەسلىچە يەتكۈزۈلىدۇ؛ ھازىرقى ھالەت كۆرسىتىلگەندە ئالدىن مۆلچەردىن ئايرىم AMeDAS كۆزىتىشى بولىدۇ. JMA ئالدىن مۆلچەرى پەقەت ژاپونىيەنى قاپلايدۇ.</string>
+    <string name="garaho_wx_jma_forecast_heading">رەسمىي JMA ئالدىن مۆلچەر ئەسلى تېكىستى</string>
+    <string name="garaho_wx_jma_overview_heading">رەسمىي JMA ئومۇمىي بايان</string>
+    <string name="garaho_wx_jma_pop_heading">يامغۇر ئېھتىماللىقى (رەسمىي)</string>
+    <string name="garaho_wx_jma_observation_heading">كۆزىتىش · 実況 (AMeDAS)</string>
+    <string name="garaho_wx_jma_issued">ئېلان قىلغۇچى ئورگان · دوكلات ۋاقتى</string>
+    <string name="garaho_wx_jma_observation_temp">تېمپېراتۇرا</string>
+    <string name="garaho_wx_jma_title">ژاپونىيە ئالدىن مۆلچەرى پەقەت JMA بىلەن</string>
+    <string name="garaho_wx_jma_blocked">ژاپونىيەدىكى ئورۇنلار ئۈچۈن پەقەت ژاپونىيە مېتېئورولوگىيە ئىدارىسى (JMA) ئالدىن مۆلچەر مەنبەسى بولالايدۇ. بۇ مەنبە ژاپونىيەدە ئىشلىتىلمەيدۇ. داۋاملاشتۇرۇش ئۈچۈن JMA غا ئۆتۈڭ.</string>
+    <string name="garaho_wx_jma_switch">JMA غا ئۆتۈش</string>
+    <string name="garaho_wx_jma_change_location">باشقا ئورۇن تاللاش</string>
+    <string name="garaho_wx_jma_japan_only">JMA ئالدىن مۆلچەرى پەقەت ژاپونىيەنى قاپلايدۇ. JMA ئالدىن مۆلچەر رايونىنى تاللاڭ.</string>
+    <string name="garaho_wx_jma_required">ژاپونىيە ئورنى · JMA ئالدىن مۆلچەرى زۆرۈر</string>
+    <string name="garaho_wx_jma_rate_limited">ھاۋارايى تەلىپى توختىتىلدى. %1$d سېكۇنتتىن كېيىن قايتا سىناڭ.</string>
+</resources>

@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="qwerty_title">QWERTY 단축키</string>
+    <string name="qwerty_subtitle">홈에서 문자나 숫자를 길게 눌러 앱을 열거나 동작을 실행합니다.</string>
+    <string name="qwerty_section_general">단축키 설정</string>
+    <string name="qwerty_enable">길게 누르기 단축키</string>
+    <string name="qwerty_value_on">켬</string>
+    <string name="qwerty_value_off">끔</string>
+    <string name="qwerty_value_on_default">켬 · 프리셋 기본값</string>
+    <string name="qwerty_value_off_default">끔 · 프리셋 기본값</string>
+    <string name="qwerty_threshold">길게 누르기 시간</string>
+    <string name="qwerty_value_ms">%1$d ms</string>
+    <string name="qwerty_drawer_search">드로어 즉시 검색</string>
+    <string name="qwerty_drawer_search_note">앱 드로어에서 문자나 숫자를 입력하면 바로 검색됩니다. Backspace는 글자를 지우며 모두 지우면 종료되고, Esc로도 종료합니다.</string>
+    <string name="qwerty_section_bindings">키 → 단축키</string>
+    <string name="qwerty_add_binding">바인딩 추가</string>
+    <string name="qwerty_no_bindings">아직 설정된 단축키가 없습니다.</string>
+    <string name="qwerty_main_note">키 하나에는 단축키 하나만 설정할 수 있습니다. 이미 바인딩된 키를 다시 선택하면 대상이 바뀝니다.</string>
+    <string name="qwerty_binding_value">%1$s → %2$s</string>
+    <string name="qwerty_key_picker_title">키 선택</string>
+    <string name="qwerty_key_picker_hint">A–Z와 0–9. • 표시가 있는 키는 이미 바인딩되어 있으며, 선택하면 편집합니다.</string>
+    <string name="qwerty_key_reserved">단일 키 탐색에 예약됨</string>
+    <string name="qwerty_key_replace_hint">%1$s은(는) %2$s에 바인딩되어 있습니다. 새 대상을 선택하면 교체됩니다.</string>
+    <string name="qwerty_target_title">대상 선택</string>
+    <string name="qwerty_target_hint">이 키에 실행할 동작 또는 설치된 앱을 선택하세요.</string>
+    <string name="qwerty_section_actions">동작</string>
+    <string name="qwerty_section_apps">앱</string>
+    <string name="qwerty_action_pick_app">앱 선택…</string>
+    <string name="qwerty_action_clear">이 바인딩 삭제</string>
+    <string name="qwerty_app_picker_title">앱 선택</string>
+    <string name="qwerty_app_picker_hint">설치된 앱입니다. 선택하면 이 키에 바인딩됩니다.</string>
+    <string name="qwerty_app_picker_empty">실행할 수 있는 앱이 없습니다.</string>
+    <string name="qwerty_action_control_center">제어 센터</string>
+    <string name="qwerty_action_notifications">알림</string>
+    <string name="qwerty_action_settings">설정</string>
+    <string name="qwerty_action_wifi">Wi-Fi</string>
+    <string name="qwerty_action_bluetooth">블루투스</string>
+    <string name="qwerty_action_flashlight">손전등</string>
+    <string name="qwerty_action_mute">음소거</string>
+    <string name="qwerty_action_lock_screen">잠금 화면</string>
+    <string name="qwerty_action_drawer">앱 드로어</string>
+    <string name="qwerty_action_search">앱 검색</string>
+    <string name="qwerty_soft_close">닫기</string>
+    <string name="qwerty_soft_select">선택</string>
+    <string name="qwerty_soft_back">뒤로</string>
+    <string name="qwerty_soft_cancel">취소</string>
+</resources>

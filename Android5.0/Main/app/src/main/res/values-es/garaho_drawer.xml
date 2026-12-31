@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="drawer_anim_section">Animaciones del cajón</string>
+    <string name="drawer_hide_hint">Mostrar aviso superior del cajón</string>
+    <string name="drawer_open_anim">Animación de apertura</string>
+    <string name="drawer_open_anim_hint">Muestra el cajón de aplicaciones con un fundido y deslizamiento al abrirlo.</string>
+    <string name="drawer_close_anim">Animación de cierre</string>
+    <string name="drawer_close_anim_hint">Desvanece el cajón de aplicaciones antes de volver a la pantalla de inicio.</string>
+    <string name="drawer_anim_all_off">Animaciones desactivadas</string>
+</resources>

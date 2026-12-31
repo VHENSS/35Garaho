@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="settings_section_reset">重置</string>
+    <string name="settings_theme_shape">形狀與圓角</string>
+    <string name="settings_theme_surface">表面</string>
+    <string name="settings_theme_lighting">浮雕與光影</string>
+    <string name="settings_theme_frost">磨砂與模糊</string>
+</resources>

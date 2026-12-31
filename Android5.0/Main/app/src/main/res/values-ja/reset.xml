@@ -1,0 +1,12 @@
+<resources>
+    <string name="reset_default">初期設定に戻す</string>
+    <string name="reset_all">ホームの全設定</string>
+    <string name="reset_shadow">影と光沢</string>
+    <string name="reset_grid">グリッドと間隔のみ</string>
+    <string name="reset_question">この項目を初期設定に戻しますか？ほかの項目は変更しません。</string>
+    <string name="neo_shadow">影の強さ</string>
+    <string name="neo_gloss">光沢の強さ</string>
+    <string name="neo_custom">カスタム</string>
+    <string name="reset_theme">テーマを初期設定に戻す</string>
+    <string name="reset_lights">影と光沢を初期設定に戻す</string>
+</resources>

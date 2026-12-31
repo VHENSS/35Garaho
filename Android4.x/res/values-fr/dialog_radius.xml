@@ -1,0 +1,11 @@
+<resources>
+    <string name="dialog_radius_heading">Rayon d\'angle des boîtes de dialogue</string>
+    <string name="dialog_radius_hint">Règle les angles extérieurs des boîtes de dialogue de réglages. Indépendant utilise le curseur ci-dessous ; Suivre la tuile reprend l\'angle de tuile du thème actif ; Suivre l\'icône utilise la valeur d\'angle d\'icône personnalisée en dp. Les cartes internes gardent leurs petits angles, et les boîtes de dialogue plafonnent les très grandes valeurs à 96 dp.</string>
+    <string name="dialog_radius_mode_independent">Indépendant</string>
+    <string name="dialog_radius_mode_tile">Suivre l\'angle de tuile</string>
+    <string name="dialog_radius_mode_icon">Suivre l\'angle d\'icône</string>
+    <string name="dialog_radius_slider">Rayon d\'angle</string>
+    <string name="dialog_radius_following">Angle actuel des boîtes de dialogue : %1$d dp</string>
+    <string name="dialog_corners_disable">Désactiver les coins arrondis des fenêtres</string>
+    <string name="dialog_corners_disable_hint">Utiliser des coins droits pour les boîtes de dialogue et les panneaux de réglages</string>
+</resources>

@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="board_mode">Desktop mode</string>
+    <string name="board_infinite">Infinite space</string>
+    <string name="board_set_space_home">Set current view as home</string>
+    <string name="board_space_home_saved">Home area saved</string>
+    <string name="board_choose_space_home">Choose home area</string>
+    <string name="board_space_home_hint">Drag the grid under the fixed frame. Confirm to expand in all four directions.</string>
+    <string name="board_go_space_home">Return home</string>
+    <string name="board_space_home_invalid">Include at least one tile and keep every tile clear of the frame edges. Move the selection and try again.</string>
+    <string name="board_custom_home">Custom home area</string>
+    <string name="board_home_x">Home column (X)</string>
+    <string name="board_home_y">Home row (Y)</string>
+</resources>

@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="motion_all_off">Desactivar todas las animaciones</string>
+    <string name="motion_all_off_hint">Tiene prioridad sobre todos los ajustes de animación siguientes: la apertura y la vuelta de las aplicaciones, el cajón, los diálogos, la respuesta de los botones, los fundidos de tema y el movimiento del tablero pasan a ser instantáneos. Cada interruptor conserva su valor guardado.</string>
+</resources>

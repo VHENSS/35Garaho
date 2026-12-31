@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="perm_title">권한 및 접근 상태</string>
+    <string name="perm_summary_counts">선택 권한 %1$d / %2$d 허용됨</string>
+    <string name="perm_summary_all_granted">선택 권한 %1$d개 모두 허용됨</string>
+    <string name="perm_status_denied">허용 안 됨</string>
+</resources>

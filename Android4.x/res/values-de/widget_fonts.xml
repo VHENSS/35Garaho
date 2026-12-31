@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="widget_fonts_title">Schriften pro Element</string>
+    <string name="widget_fonts_intro">Jede Textrolle kann eine eigene Schriftart unabhängig von der globalen Schrift nutzen. Elemente ohne eigene Auswahl folgen der globalen Schrift.</string>
+    <string name="widget_fonts_clock_note">Uhrtexte werden im Uhr-Editor pro Block bearbeitet (Schriftfamilie, Stärke und Größe).</string>
+    <string name="widget_fonts_calendar">Kalender</string>
+    <string name="widget_fonts_weather">Wetter</string>
+    <string name="widget_fonts_alarm">Wecker</string>
+    <string name="widget_fonts_music">Musik</string>
+    <string name="widget_fonts_cal_title">Titel</string>
+    <string name="widget_fonts_cal_weekday">Wochentage</string>
+    <string name="widget_fonts_cal_day">Tageszahlen</string>
+    <string name="widget_fonts_cal_agenda">Agenda</string>
+    <string name="widget_fonts_wx_value">Temperatur</string>
+    <string name="widget_fonts_wx_city">Ort</string>
+    <string name="widget_fonts_wx_status">Wetterlage / Status</string>
+    <string name="widget_fonts_wx_details">Details &amp; Vorhersage</string>
+    <string name="widget_fonts_alarm_time">Uhrzeit</string>
+    <string name="widget_fonts_alarm_weekday">Wochentag</string>
+    <string name="widget_fonts_alarm_countdown">Countdown</string>
+    <string name="widget_fonts_music_caption">Musikbeschriftung</string>
+    <string name="widget_fonts_follow">Globale Schriftart verwenden</string>
+    <string name="widget_fonts_builtin">VHENSSans</string>
+    <string name="widget_fonts_sans">System-Sans-Serif</string>
+    <string name="widget_fonts_serif">System-Serif</string>
+    <string name="widget_fonts_mono">System-Monospace</string>
+    <string name="widget_fonts_imported">Importierte Schrift</string>
+    <string name="widget_fonts_imported_missing">Importierte Schrift nicht verfügbar (folgt der globalen Schrift)</string>
+    <string name="widget_fonts_reset">Alle Element-Schriften zurücksetzen</string>
+    <string name="widget_fonts_pick">Schriftart für %1$s wählen</string>
+</resources>

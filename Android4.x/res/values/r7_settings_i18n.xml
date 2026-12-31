@@ -1,0 +1,205 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+<string name="r7_35garaho_settings" formatted="false">35Garaho Settings</string>
+
+<string name="r7_64_local_presets" formatted="false">64 Local Presets</string>
+
+<string name="r7_app_drawer" formatted="false">App Drawer</string>
+
+<string name="r7_app_open_close_motion_mask_color" formatted="false">App Open/Close Motion &amp; Mask Color</string>
+
+<string name="r7_appearance_theme" formatted="false">Appearance &amp; Theme</string>
+
+<string name="r7_apply_preset_3x4_app_first" formatted="false">Apply Preset: 3×4 App-First</string>
+
+<string name="r7_apply_preset_3x4_clock_first" formatted="false">Apply Preset: 3×4 Clock-First</string>
+
+<string name="r7_apply_preset_minimal_transparent" formatted="false">Apply Preset: Minimal Transparent</string>
+
+<string name="r7_back" formatted="false">Back</string>
+
+<string name="r7_backup_language" formatted="false">Backup &amp; language</string>
+
+<string name="r7_backup_migration_presets" formatted="false">Backup, Migration &amp; Presets</string>
+
+<string name="r7_classic_settings_panel_language_more" formatted="false">Classic Settings Panel (Language &amp; more)</string>
+
+<string name="r7_clock_layout_editor" formatted="false">Clock Layout Editor</string>
+
+<string name="r7_columns_1_8" formatted="false">Columns (1–8)</string>
+
+<string name="r7_combo" formatted="false">Combo (*+#)</string>
+
+<string name="r7_control_center" formatted="false">Control center</string>
+
+<string name="r7_default_view" formatted="false">Default View</string>
+
+<string name="r7_desktop_layout" formatted="false">Desktop Layout</string>
+
+<string name="r7_digit_direct_launch" formatted="false">Digit Direct Launch</string>
+
+<string name="r7_disable_all_animations" formatted="false">Disable All Animations</string>
+
+<string name="r7_disable_window_rounded_corners_legacy" formatted="false">Disable Window Rounded Corners (Legacy)</string>
+
+<string name="r7_double_ok" formatted="false">Double OK</string>
+
+<string name="r7_dual" formatted="false">Dual</string>
+
+<string name="r7_dynamic_color" formatted="false">Dynamic color</string>
+
+<string name="r7_enable_keypad_lock_screen_non_security" formatted="false">Enable Keypad Lock Screen (Non-Security)</string>
+
+<string name="r7_flat" formatted="false">Flat</string>
+
+<string name="r7_focus_navigation" formatted="false">Focus &amp; Navigation</string>
+
+<string name="r7_focus_navigation_2" formatted="false">Focus &amp; navigation</string>
+
+<string name="r7_focus_color" formatted="false">Focus Color</string>
+
+<string name="r7_focus_color_rgb_hex" formatted="false">Focus Color (RGB/Hex)</string>
+
+<string name="r7_focus_style_navigation" formatted="false">Focus Style &amp; Navigation</string>
+
+<string name="r7_focus_style_0_7" formatted="false">Focus Style (0–7)</string>
+
+<string name="r7_focus_style" formatted="false">Focus style</string>
+
+<string name="r7_follow_system" formatted="false">Follow system</string>
+
+<string name="r7_glass" formatted="false">Glass</string>
+
+<string name="r7_grid" formatted="false">Grid</string>
+
+<string name="r7_grid_presets" formatted="false">Grid &amp; presets</string>
+
+<string name="r7_grid_columns" formatted="false">Grid Columns</string>
+
+<string name="r7_hidden" formatted="false">Hidden</string>
+
+<string name="r7_hidden_apps_manager" formatted="false">Hidden Apps Manager</string>
+
+<string name="r7_hide_all_icons_text_only" formatted="false">Hide All Icons (Text Only)</string>
+
+<string name="r7_hide_ui_full_screen_live_preview" formatted="false">Hide-UI Full-Screen Live Preview</string>
+
+<string name="r7_icon_label_opacity" formatted="false">Icon &amp; Label Opacity</string>
+
+<string name="r7_icon_pack_shapes" formatted="false">Icon Pack &amp; Shapes</string>
+
+<string name="r7_jp_gojuon_mode_0_2" formatted="false">JP Gojuon Mode (0–2)</string>
+
+<string name="r7_keypad_unlock_method" formatted="false">Keypad Unlock Method</string>
+
+<string name="r7_keys_interaction" formatted="false">Keys &amp; Interaction</string>
+
+<string name="r7_keys_softkeys" formatted="false">Keys &amp; softkeys</string>
+
+<string name="r7_landscape" formatted="false">Landscape</string>
+
+<string name="r7_layout" formatted="false">Layout</string>
+
+<string name="r7_learn_left_bottom_softkey" formatted="false">Learn: Left-Bottom Softkey</string>
+
+<string name="r7_learn_right_bottom_softkey" formatted="false">Learn: Right-Bottom Softkey</string>
+
+<string name="r7_list" formatted="false">List</string>
+
+<string name="r7_live_preview" formatted="false">Live preview</string>
+
+<string name="r7_lock_screen_wizard" formatted="false">Lock screen &amp; wizard</string>
+
+<string name="r7_long_ok" formatted="false">Long OK</string>
+
+<string name="r7_low_perf" formatted="false">Low-Perf</string>
+
+<string name="r7_low_spec_performance_mode" formatted="false">Low-Spec Performance Mode</string>
+
+<string name="r7_modern" formatted="false">Modern</string>
+
+<string name="r7_motion_smoothness" formatted="false">Motion &amp; Smoothness</string>
+
+<string name="r7_notifications_controls_lock_screen" formatted="false">Notifications, Controls &amp; Lock Screen</string>
+
+<string name="r7_numeric_keys_status_bar" formatted="false">Numeric keys &amp; status bar</string>
+
+<string name="r7_oem_key_profile_4" formatted="false">OEM Key Profile (4)</string>
+
+<string name="r7_off" formatted="false">OFF</string>
+
+<string name="r7_ok_l_r" formatted="false">OK / L-R</string>
+
+<string name="r7_on" formatted="false">ON</string>
+
+<string name="r7_opacity" formatted="false">Opacity</string>
+
+<string name="r7_open_full_screen_control_center" formatted="false">Open Full-Screen Control Center</string>
+
+<string name="r7_open_live_key_tester" formatted="false">Open Live Key Tester</string>
+
+<string name="r7_permissions_diagnostics" formatted="false">Permissions &amp; Diagnostics</string>
+
+<string name="r7_portrait" formatted="false">Portrait</string>
+
+<string name="r7_quad" formatted="false">Quad</string>
+
+<string name="r7_quick_live_preview" formatted="false">Quick Live Preview</string>
+
+<string name="r7_re_run_8_step_setup_wizard" formatted="false">Re-run 8-Step Setup Wizard</string>
+
+<string name="r7_relief" formatted="false">Relief</string>
+
+<string name="r7_reset" formatted="false">Reset</string>
+
+<string name="r7_reset_all_settings" formatted="false">Reset All Settings</string>
+
+<string name="r7_reset_key_defaults" formatted="false">Reset Key Defaults</string>
+
+<string name="r7_rows_1_8" formatted="false">Rows (1–8)</string>
+
+<string name="r7_screen_orientation_portrait_default" formatted="false">Screen Orientation (Portrait default)</string>
+
+<string name="r7_show_numeric_badges" formatted="false">Show Numeric Badges</string>
+
+<string name="r7_softkey_bar_mode" formatted="false">Softkey Bar Mode</string>
+<string name="r7_softkey_auto_hide_idle" formatted="false">Auto-hide bottom bar when idle</string>
+
+<string name="r7_sorting" formatted="false">Sorting</string>
+
+<string name="r7_standard" formatted="false">Standard</string>
+
+<string name="r7_style" formatted="false">Style </string>
+
+<string name="r7_swap_status_bar_short_long_ok" formatted="false">Swap Status Bar Short/Long OK</string>
+
+<string name="r7_system_permissions" formatted="false">System &amp; permissions</string>
+
+<string name="r7_system_language_backup" formatted="false">System, Language &amp; Backup</string>
+
+<string name="r7_text_icons" formatted="false">Text &amp; icons</string>
+
+<string name="r7_text_shadow" formatted="false">Text Shadow</string>
+
+<string name="r7_text_stroke" formatted="false">Text Stroke</string>
+
+<string name="r7_theme" formatted="false">Theme</string>
+
+<string name="r7_theme_icons" formatted="false">Theme &amp; icons</string>
+
+<string name="r7_theme_material_wallpaper" formatted="false">Theme Material &amp; Wallpaper</string>
+
+<string name="r7_tile_background_opacity_0_transparent" formatted="false">Tile Background Opacity (0% = transparent)</string>
+
+<string name="r7_tile_transparency_3_layer_style" formatted="false">Tile Transparency &amp; 3-Layer Style</string>
+
+<string name="r7_tiles_corners" formatted="false">Tiles &amp; corners</string>
+
+<string name="r7_undo" formatted="false">Undo</string>
+
+<string name="r7_undone" formatted="false">Undone</string>
+
+<string name="r7_weather_location_source_6_sources" formatted="false">Weather Location &amp; Source (6 Sources)</string>
+
+<string name="r7_widgets_tiles" formatted="false">Widgets &amp; Tiles</string>
+</resources>

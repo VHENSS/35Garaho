@@ -1,0 +1,18 @@
+Offline pronunciation index for 35Garaho
+
+ja.bin, zh.bin and ko.bin are derived from Unihan_Readings.txt in Unicode 18.0.0.
+Copyright © 1991-2026 Unicode, Inc. Distributed under Unicode License v3.
+See LICENSE.txt in this directory for the complete copyright and permission notice.
+Source: https://www.unicode.org/Public/18.0.0/ucd/Unihan.zip
+SHA-256: 4c93ea9c1f636451729a840978f1667a53886af37ba854fdcce109721c63d43e
+Documentation: https://www.unicode.org/reports/tr38/
+
+Each data table takes the first reading in kJapanese (with kana conversion of
+kJapaneseOn or kJapaneseKun only for missing characters), kMandarin (tone marks
+removed) or kHangul (syllable only). This is an offline sort aid, not a
+language model. Unlisted proper names and ambiguous compounds may have a
+different pronunciation. The TSV files contain separately authored overrides.
+
+Binary layout: big-endian u16 reading count, each reading as u16 byte length
+and UTF-8 bytes, then u32 record count and sorted u32 records. A record stores
+the code point in its high 20 bits and the reading index in the low 12 bits.

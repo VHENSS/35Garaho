@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="scroll_axis_home_direction">Sens de défilement de l\'accueil</string>
+    <string name="scroll_axis_drawer_direction">Sens de défilement du tiroir d\'applications</string>
+    <string name="scroll_axis_down">Infini vers le bas</string>
+    <string name="scroll_axis_right">Infini vers la droite</string>
+</resources>

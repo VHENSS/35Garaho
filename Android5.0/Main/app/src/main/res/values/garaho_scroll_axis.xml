@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="scroll_axis_home_direction">Home scroll direction</string>
+    <string name="scroll_axis_drawer_direction">App drawer scroll direction</string>
+    <string name="scroll_axis_down">Infinite downward</string>
+    <string name="scroll_axis_right">Infinite rightward</string>
+</resources>

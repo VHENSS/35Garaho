@@ -1,0 +1,11 @@
+<resources>
+    <string name="dialog_radius_heading">Radio de esquina de los diálogos</string>
+    <string name="dialog_radius_hint">Define las esquinas exteriores de los diálogos de ajustes. Independiente usa el deslizador inferior; Seguir el mosaico usa la esquina de mosaico del tema activo; Seguir el icono usa el valor de esquina de icono personalizado como dp. Las tarjetas internas conservan sus esquinas pequeñas, y los diálogos limitan los valores muy grandes a 96 dp.</string>
+    <string name="dialog_radius_mode_independent">Independiente</string>
+    <string name="dialog_radius_mode_tile">Seguir la esquina del mosaico</string>
+    <string name="dialog_radius_mode_icon">Seguir la esquina del icono</string>
+    <string name="dialog_radius_slider">Radio de esquina</string>
+    <string name="dialog_radius_following">Esquina del diálogo actual: %1$d dp</string>
+    <string name="dialog_corners_disable">Desactivar esquinas redondeadas de ventana</string>
+    <string name="dialog_corners_disable_hint">Usar esquinas rectas en diálogos y paneles de ajustes</string>
+</resources>

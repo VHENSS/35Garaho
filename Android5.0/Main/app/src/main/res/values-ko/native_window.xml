@@ -1,0 +1,24 @@
+<resources>
+    <string name="native_open_style">기본 실행 효과</string>
+    <string name="native_return_style">기본 복귀 효과</string>
+    <string name="native_icon_scale">아이콘에서 확대</string>
+    <string name="native_icon_reveal">아이콘에서 펼치기</string>
+    <string name="native_bottom">아래에서 펼치기</string>
+    <string name="native_center">중앙에서 확대</string>
+    <string name="native_system">시스템 기본값</string>
+    <string name="native_home_return">아래로 밀기</string>
+    <string name="native_task_return">좌우 전환</string>
+    <string name="native_center_return">중앙으로 축소</string>
+    <string name="panel_motion_section">설정, 제어 센터, 알림 및 편집</string>
+    <string name="panel_open_style">패널 열기 효과</string>
+    <string name="panel_close_style">패널 닫기 효과</string>
+    <string name="native_bottom_slide">아래에서 밀어 올리기</string>
+    <string name="panel_slide_in">아래에서 슬라이드</string>
+    <string name="panel_slide_out">아래로 슬라이드</string>
+    <string name="panel_zoom_in">확대</string>
+    <string name="panel_zoom_out">축소</string>
+    <string name="panel_fade_in">페이드 인</string>
+    <string name="panel_fade_out">페이드 아웃</string>
+    <string name="panel_side_in">왼쪽에서 슬라이드</string>
+    <string name="panel_side_out">오른쪽으로 슬라이드</string>
+</resources>

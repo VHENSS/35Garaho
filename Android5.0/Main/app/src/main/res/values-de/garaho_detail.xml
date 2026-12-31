@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="detail_month_fmt">‹ %1$s ›   (* / #)</string>
+    <string name="detail_today">Heute</string>
+    <string name="detail_tomorrow">Morgen</string>
+    <string name="detail_yesterday">Gestern</string>
+    <string name="detail_in_days">In %1$d Tagen</string>
+    <string name="detail_days_ago">Vor %1$d Tagen</string>
+    <string name="detail_agenda">Termine</string>
+    <string name="detail_view_agenda">Tagesagenda</string>
+    <string name="detail_refresh">Agenda aktualisieren</string>
+    <string name="detail_no_events">Keine Termine</string>
+    <string name="detail_empty_hint">0 Heute · Linke Softtaste: Systemkalender</string>
+    <string name="detail_all_day">Ganztägig</string>
+    <string name="detail_prev_month">* Voriger Monat</string>
+    <string name="detail_next_month"># Nächster Monat</string>
+    <string name="detail_system_calendar">Systemkalender</string>
+    <string name="detail_back">Zurück</string>
+</resources>

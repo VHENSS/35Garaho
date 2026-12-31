@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="touchpad_section_title">Full keyboard &amp; touchpad</string>
+    <string name="touchpad_enabled_title">Touchpad → D-pad</string>
+    <string name="touchpad_scope_title">Touchpad scope</string>
+    <string name="touchpad_scope_home">Home only</string>
+    <string name="touchpad_scope_home_drawer">Home + app drawer</string>
+    <string name="touchpad_scope_global">All Garaho screens</string>
+    <string name="touchpad_sensitivity_title">Touchpad sensitivity</string>
+    <string name="touchpad_sensitivity_low">Low</string>
+    <string name="touchpad_sensitivity_medium">Medium</string>
+    <string name="touchpad_sensitivity_high">High</string>
+    <string name="touchpad_invert_vertical_title">Invert vertical swipe</string>
+    <string name="touchpad_invert_horizontal_title">Invert horizontal swipe</string>
+</resources>

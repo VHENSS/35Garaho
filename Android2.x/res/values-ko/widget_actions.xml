@@ -1,0 +1,5 @@
+<resources>
+    <string name="z_widget_edit">위젯 편집</string>
+    <string name="z_widget_delete">위젯 삭제</string>
+    <string name="z_pinned">홈에 추가했습니다</string>
+</resources>

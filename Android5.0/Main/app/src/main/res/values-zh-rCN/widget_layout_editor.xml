@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="wle_whole">整个组件</string>
+    <string name="wle_reset_layout">重置布局</string>
+    <string name="wle_reset_done">布局已重置</string>
+</resources>

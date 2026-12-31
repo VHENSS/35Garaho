@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="board_mode">Chế độ màn hình chính</string>
+    <string name="board_regular">Thông thường</string>
+    <string name="board_infinite">Không gian vô hạn</string>
+    <string name="board_regular_hint">Cuộn ngang, chỉ nảy lại ở cạnh trái và phải.</string>
+    <string name="board_space_hint">Mở rộng từ góc trên bên trái sang phải và xuống dưới. Căn trang theo cả hai trục hoặc tắt để cuộn tự do. Tạm dừng cử chỉ vuốt nhanh và tự lấp chỗ trống. Nhấn giữ chỗ trống để mở cài đặt hoặc chọn vùng chính. Sau đó bạn có thể mở rộng theo bốn hướng và nhấn nút Trang chủ để quay lại.</string>
+    <string name="board_set_space_home">Đặt vùng hiện tại làm trang chủ</string>
+    <string name="board_reset_space_home">Khôi phục trang chủ ban đầu</string>
+    <string name="board_reset_space_confirm">Đưa trang chủ về góc trên bên trái và khôi phục giới hạn cuộn ban đầu?</string>
+    <string name="board_space_home_saved">Đã lưu vùng chính</string>
+    <string name="board_space_home_reset">Đã khôi phục trang chủ</string>
+    <string name="board_choose_space_home">Chọn vùng chính</string>
+    <string name="board_space_home_hint">Kéo lưới bên dưới khung cố định. Xác nhận để mở rộng theo bốn hướng.</string>
+    <string name="board_go_space_home">Về trang chủ</string>
+    <string name="board_space_home_invalid">Phải có ít nhất một ô trong vùng. Di chuyển vùng chọn để không cạnh nào cắt qua ô.</string>
+    <string name="board_custom_home">Vùng chính tùy chỉnh</string>
+    <string name="board_home_x">Cột bắt đầu (X)</string>
+    <string name="board_home_y">Hàng bắt đầu (Y)</string>
+    <string name="board_space_gestures">Không gian vô hạn tạm dừng lối tắt vuốt lên, xuống và từ cạnh phải. Chạm vào ô ngăn ứng dụng để xem danh sách, nhấn giữ chỗ trống để mở cài đặt. Chế độ thông thường khôi phục các cử chỉ trước đó.</string>
+</resources>

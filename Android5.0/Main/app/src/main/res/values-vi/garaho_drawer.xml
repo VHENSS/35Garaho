@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="drawer_anim_section">Hiệu ứng danh sách ứng dụng</string>
+    <string name="drawer_hide_hint">Hiện gợi ý đầu danh sách ứng dụng</string>
+    <string name="drawer_open_anim">Hiệu ứng mở</string>
+    <string name="drawer_open_anim_hint">Hiện danh sách ứng dụng bằng hiệu ứng mờ dần và trượt khi mở.</string>
+    <string name="drawer_close_anim">Hiệu ứng đóng</string>
+    <string name="drawer_close_anim_hint">Mờ dần danh sách ứng dụng trước khi trở về màn hình chính.</string>
+    <string name="drawer_anim_all_off">Đã tắt mọi chuyển động</string>
+</resources>

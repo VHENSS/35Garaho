@@ -1,0 +1,26 @@
+<resources>
+    <string name="about_tag">100% 實體按鍵操作的摺機直向磁貼桌面。</string>
+    <string name="about_intro">專為摺疊按鍵手機與無觸控 Android 裝置打造的純磁貼桌面。支援單頁直向捲動、預設 3×4 網格、三層獨立透明度、動態軟鍵欄、全螢幕控制中心及 .vhlbackup 備份遷移。</string>
+    <string name="about_free">免費使用，無廣告、無追蹤，不在後台收集使用數據，也不提供雲同步。</string>
+    <string name="about_permission">隱私與權限</string>
+    <string name="about_calendar">讀取日曆用於在本機顯示日程。鬧鐘磁貼讀取下一個系統鬧鐘並打開時鐘應用。</string>
+    <string name="about_location">可選的單次定位用於設定天氣地點。城市搜索詞發給 Open-Meteo，查詢天氣時將所選地區或座標發給對應的天氣服務。</string>
+    <string name="about_private">自定義網址、請求頭與 API 密鑰僅保存在本機。舊版佈局 JSON 備份不包含它們；僅在細粒度 .vhlbackup 中勾選敏感 BYOK 項時才會打包。請求時，憑據只發給你選擇的天氣服務。請使用可信的 HTTPS 地址。</string>
+    <string name="about_music">可選的通知使用權用於查找活躍媒體會話、顯示專輯信息與封面、控制播放。不保存通知正文。</string>
+    <string name="about_controls">修改系統設置權限用於調節屏幕亮度。音量按鍵調整媒體音量或靜音。</string>
+    <string name="about_files">通過系統文件選擇器讀取你選定的字體、壁紙、圖標和佈局文件。已安裝應用的名稱和圖標均在本機讀取。</string>
+    <string name="about_weather">天氣數據</string>
+    <string name="about_attribution">Open-Meteo 數據按 CC BY 4.0 提供，其免費 API 供非商業使用；商業使用前請先查看其條款。日本境內的地點只可使用日本氣象廳（JMA）作為預報來源。氣象廳預報由官方網站在不作改動下原文轉載；顯示現時狀況時，會與預報分開標明為氣象廳 AMeDAS 實況觀測。氣象廳預報只涵蓋日本。數值不做插值、平均或與其他來源混合；缺少的數值維持為「—」。出典：気象庁ホームページ (https://www.jma.go.jp/)</string>
+    <string name="about_terms">日本氣象廳數據使用條款</string>
+    <string name="about_repo">GitHub 項目主頁</string>
+    <string name="about_unpublished">許可與再分發資訊請以隨附的 LICENSE 檔案和項目倉庫為準。</string>
+    <string name="about_project">項目與許可</string>
+    <string name="about_license">許可與再分發</string>
+    <string name="about_status">35Garaho 是獨立項目。許可與再分發資訊以隨附的 LICENSE 檔案和項目倉庫為準。</string>
+    <string name="about_font">VHENSSans 為作者原創字體，其版權由作者單獨持有，與源碼許可分開；再分發字體需另行許可。</string>
+    <string name="about_icons">支持第三方圖標包格式，圖標版權歸各自創作者所有。</string>
+    <string name="about_third">第三方開源組件許可</string>
+    <string name="about_dependencies">以下列出運行時依賴與版本。此處的 Apache 許可僅對應所列組件。</string>
+    <string name="about_independent">35Garaho 是獨立項目，與任何公司均無隸屬、贊助或背書關係。</string>
+    <string name="about_weather_disclaimer">天氣數據來自第三方公開或用戶配置的數據源，其準確性、完整性與可用性不作保證；請勿將其作為災害性天氣預警或安全決策的唯一依據。</string>
+</resources>

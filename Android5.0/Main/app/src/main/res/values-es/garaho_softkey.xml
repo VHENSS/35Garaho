@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="softkey_bar_engine">Modo de barra de teclas</string>
+    <string name="softkey_engine_custom">Barra propia (predeterminado)</string>
+    <string name="softkey_engine_oem">Integración con barra del sistema</string>
+    <string name="softkey_auto_hide_sys_nav">Ocultar barra de navegación</string>
+    <string name="softkey_oem_detected">Soporte nativo detectado: %1$s</string>
+    <string name="softkey_oem_unsupported">Este dispositivo no admite la barra nativa del sistema; se usará la barra propia.</string>
+    <string name="drawer_icon_size">Tamaño de iconos del cajón</string>
+    <string name="show_shortcut_indicators">Mostrar indicadores de teclas</string>
+</resources>

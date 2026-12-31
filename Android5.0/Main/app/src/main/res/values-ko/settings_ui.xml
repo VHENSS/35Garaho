@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="settings_section_reset">초기화</string>
+    <string name="settings_theme_shape">모양 및 모서리</string>
+    <string name="settings_theme_surface">표면</string>
+    <string name="settings_theme_lighting">입체감 및 빛</string>
+    <string name="settings_theme_frost">프로스트 및 흐림</string>
+</resources>

@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="settings_section_reset">Réinitialisation</string>
+    <string name="settings_theme_shape">Forme &amp; angles</string>
+    <string name="settings_theme_surface">Surface</string>
+    <string name="settings_theme_lighting">Relief &amp; lumière</string>
+    <string name="settings_theme_frost">Givre &amp; flou</string>
+</resources>

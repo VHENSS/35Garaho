@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="device_type_title">휴대폰 유형</string>
+    <string name="device_type_summary">이 휴대폰 유형에 맞는 옵션이 자동으로 적용됩니다.</string>
+    <string name="device_type_custom_summary">모든 옵션이 열리며 기존 설정은 변경되지 않습니다.</string>
+    <string name="device_type_garaho_flip">일본식 플립폰 · 소프트키 4개</string>
+    <string name="device_type_keypad_t9_soft">9키 · 좌우 소프트키</string>
+    <string name="device_type_keypad_t9_no_soft">9키 · 소프트키 없음(터치 또는 키패드)</string>
+    <string name="device_type_qwerty_dpad">풀 키보드 · 방향키</string>
+    <string name="device_type_qwerty_no_dpad">풀 키보드 · 방향키 없음</string>
+    <string name="device_type_custom">사용자 지정 · 모든 옵션 열기</string>
+    <string name="device_type_section_qwerty">QWERTY 옵션</string>
+    <string name="device_type_section_touch">터치 옵션</string>
+    <string name="device_type_touchpad">터치패드 → 방향키</string>
+    <string name="device_type_touch_gestures">홈 스와이프 동작</string>
+</resources>

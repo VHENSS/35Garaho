@@ -1,0 +1,5 @@
+<resources>
+    <string name="z_gestures">스와이프 동작</string>
+    <string name="z_swipe_drawer">위로 스와이프하여 서랍 열기</string>
+    <string name="z_swipe_settings">아래로 스와이프하여 설정 열기</string>
+</resources>

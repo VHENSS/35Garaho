@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="softkey_bar_engine">Chế độ thanh phím mềm</string>
+    <string name="softkey_engine_custom">Thanh tùy chỉnh của ứng dụng (Mặc định)</string>
+    <string name="softkey_engine_oem">Tích hợp thanh phím mềm hệ thống</string>
+    <string name="softkey_auto_hide_sys_nav">Tự ẩn thanh điều hướng hệ thống</string>
+    <string name="softkey_oem_detected">Đã phát hiện hỗ trợ hệ thống: %1$s</string>
+    <string name="softkey_oem_unsupported">Thiết bị này không hỗ trợ thanh phím mềm hệ thống; tự chuyển về thanh tùy chỉnh.</string>
+    <string name="drawer_icon_size">Kích thước biểu tượng danh sách ứng dụng</string>
+    <string name="show_shortcut_indicators">Hiển thị chỉ báo phím tắt</string>
+</resources>

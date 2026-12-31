@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="z_auto_fill">제거 후 자동 채우기</string>
+    <string name="z_bounce">가장자리 오버스크롤 반동</string>
+    <string name="z_drawer_rows">서랍 행 수</string>
+    <string name="z_gap_link">가로·세로 간격 연동</string>
+</resources>

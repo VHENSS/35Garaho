@@ -1,0 +1,11 @@
+<resources>
+    <string name="dialog_radius_heading">設定彈窗圓角</string>
+    <string name="dialog_radius_hint">用於設定類彈窗的外框圓角。「獨立」由滑塊直接設定；「跟隨磁貼圓角」使用當前主題的磁貼圓角；「跟隨圖示圓角」把圖示自定義圓角的數值按 dp 跟隨。內部卡片的小圓角不受影響；數值過大時，彈窗圓角最多為 96 dp。</string>
+    <string name="dialog_radius_mode_independent">獨立</string>
+    <string name="dialog_radius_mode_tile">跟隨磁貼圓角</string>
+    <string name="dialog_radius_mode_icon">跟隨圖示圓角</string>
+    <string name="dialog_radius_slider">彈窗圓角半徑</string>
+    <string name="dialog_radius_following">當前彈窗圓角：%1$d dp</string>
+    <string name="dialog_corners_disable">關閉視窗圓角</string>
+    <string name="dialog_corners_disable_hint">彈出視窗與設定視窗恢復直角</string>
+</resources>

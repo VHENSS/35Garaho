@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="device_type_title">Phone type</string>
+    <string name="device_type_summary">Options for this phone type are applied automatically.</string>
+    <string name="device_type_custom_summary">All options are unlocked. Existing settings are left unchanged.</string>
+    <string name="device_type_garaho_flip">Japanese flip phone · 4 softkeys</string>
+    <string name="device_type_keypad_t9_soft">9-key phone · left / right softkeys</string>
+    <string name="device_type_keypad_t9_no_soft">9-key phone · no softkeys (touch or keypad)</string>
+    <string name="device_type_qwerty_dpad">QWERTY keyboard · D-pad</string>
+    <string name="device_type_qwerty_no_dpad">QWERTY keyboard · no D-pad</string>
+    <string name="device_type_custom">Custom · unlock all options</string>
+    <string name="device_type_section_qwerty">QWERTY options</string>
+    <string name="device_type_section_touch">Touch options</string>
+    <string name="device_type_touchpad">Touchpad → D-pad</string>
+    <string name="device_type_touch_gestures">Home touch gestures</string>
+</resources>

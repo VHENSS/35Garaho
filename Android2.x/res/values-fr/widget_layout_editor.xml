@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="wle_title">Modifier %1$s</string>
+    <string name="wle_hint">Fais glisser une poignée sur la grille — elle s\'aimante sur la grille, le centre et les autres éléments. Touche une poignée ou choisis un élément dans la liste ci-dessus.</string>
+    <string name="wle_snap">Aligner sur la grille &amp; les éléments</string>
+    <string name="wle_align_tile">Aligner sur la tuile</string>
+    <string name="wle_left">Gauche</string>
+    <string name="wle_center">Centre</string>
+    <string name="wle_right">Droite</string>
+    <string name="wle_top">Haut</string>
+    <string name="wle_middle">Milieu</string>
+    <string name="wle_bottom">Bas</string>
+    <string name="wle_font">Police de cet élément</string>
+    <string name="wle_content">Contenu, boutons &amp; interrupteurs…</string>
+    <string name="wle_whole">Widget entier</string>
+    <string name="wle_whole_hint">Affecte tous les éléments ensemble ; les décalages par élément restent séparés.</string>
+    <string name="wle_reset_layout">Réinitialiser la disposition</string>
+    <string name="wle_reset_done">Disposition réinitialisée</string>
+    <string name="wle_not_drawn">Cet élément n\'est pas dessiné dans la disposition de tuile actuelle. Ses réglages sont enregistrés et s\'appliqueront quand la disposition du contenu l\'affichera.</string>
+</resources>

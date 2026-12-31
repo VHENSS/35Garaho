@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="wle_title">%1$s を編集</string>
+    <string name="wle_hint">グリッドのハンドルをドラッグ — グリッド、中央、他の要素にスナップします。ハンドルをタップするか、上のリストから要素を選んでください。</string>
+    <string name="wle_snap">グリッドと要素にスナップ</string>
+    <string name="wle_align_tile">タイルに整列</string>
+    <string name="wle_left">左</string>
+    <string name="wle_center">中央</string>
+    <string name="wle_right">右</string>
+    <string name="wle_top">上</string>
+    <string name="wle_middle">中央</string>
+    <string name="wle_bottom">下</string>
+    <string name="wle_font">この要素のフォント</string>
+    <string name="wle_content">内容・ボタン・スイッチ…</string>
+    <string name="wle_whole">ウィジェット全体</string>
+    <string name="wle_whole_hint">すべての要素にまとめて適用されます。要素ごとのオフセットは別に保存されます。</string>
+    <string name="wle_reset_layout">レイアウトをリセット</string>
+    <string name="wle_reset_done">レイアウトをリセットしました</string>
+    <string name="wle_not_drawn">この要素は現在のタイルレイアウトでは描画されません。設定は保存され、内容レイアウトで表示されたときに反映されます。</string>
+</resources>

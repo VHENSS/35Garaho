@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="widget_studio_title">外観と操作</string>
+    <string name="widget_studio_open_app">タップで開く</string>
+    <string name="widget_studio_scale">内容の拡大率</string>
+    <string name="widget_studio_dx">横方向のオフセット</string>
+    <string name="widget_studio_dy">縦方向のオフセット</string>
+    <string name="widget_studio_size">タイルサイズ</string>
+    <string name="widget_studio_chooser_title">タップの動作 · %1$s</string>
+    <string name="widget_studio_open_none">操作しない</string>
+    <string name="widget_studio_no_apps">利用できるインストール済みアプリはありません</string>
+    <string name="widget_studio_open_auto">自動おすすめ · %1$s</string>
+    <string name="widget_studio_open_auto_none">自動おすすめ · 対応アプリなし</string>
+    <string name="widget_studio_system_alarm">システムのアラーム</string>
+    <string name="widget_studio_system_calendar">システムのカレンダー</string>
+    <string name="widget_studio_system_settings">システム設定</string>
+</resources>

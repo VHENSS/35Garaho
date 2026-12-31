@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="widget_fonts_title">Phông chữ theo từng phần</string>
+    <string name="widget_fonts_intro">Mỗi vai trò văn bản có thể dùng phông chữ riêng, độc lập với phông chung. Phần không ghi đè sẽ theo phông chung.</string>
+    <string name="widget_fonts_clock_note">Văn bản đồng hồ được chỉnh sửa theo từng khối trong trình chỉnh sửa đồng hồ (họ phông, độ đậm và cỡ).</string>
+    <string name="widget_fonts_calendar">Lịch</string>
+    <string name="widget_fonts_weather">Thời tiết</string>
+    <string name="widget_fonts_alarm">Báo thức</string>
+    <string name="widget_fonts_music">Nhạc</string>
+    <string name="widget_fonts_cal_title">Tiêu đề</string>
+    <string name="widget_fonts_cal_weekday">Thứ trong tuần</string>
+    <string name="widget_fonts_cal_day">Số ngày</string>
+    <string name="widget_fonts_cal_agenda">Lịch biểu</string>
+    <string name="widget_fonts_wx_value">Nhiệt độ</string>
+    <string name="widget_fonts_wx_city">Địa điểm</string>
+    <string name="widget_fonts_wx_status">Điều kiện / trạng thái</string>
+    <string name="widget_fonts_wx_details">Chi tiết &amp; dự báo</string>
+    <string name="widget_fonts_alarm_time">Giờ</string>
+    <string name="widget_fonts_alarm_weekday">Thứ</string>
+    <string name="widget_fonts_alarm_countdown">Đếm ngược</string>
+    <string name="widget_fonts_music_caption">Chú thích nhạc</string>
+    <string name="widget_fonts_follow">Theo phông chữ chung</string>
+    <string name="widget_fonts_builtin">VHENSSans</string>
+    <string name="widget_fonts_sans">Sans-serif hệ thống</string>
+    <string name="widget_fonts_serif">Serif hệ thống</string>
+    <string name="widget_fonts_mono">Monospace hệ thống</string>
+    <string name="widget_fonts_imported">Phông chữ đã nhập</string>
+    <string name="widget_fonts_imported_missing">Phông chữ đã nhập không khả dụng (theo phông chung)</string>
+</resources>

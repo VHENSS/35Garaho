@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Localized 8-step Setup Wizard strings (14 locales, shared key set). -->
+<resources>
+    <string name="wizard_title_welcome">1/8 Bienvenue dans 35Garaho</string>
+    <string name="wizard_title_keys">2/8 Profil de touches OEM et touches logicielles</string>
+    <string name="wizard_title_grid">3/8 Grille (3×4 par défaut)</string>
+    <string name="wizard_title_tiles">4/8 Style de transparence des tuiles</string>
+    <string name="wizard_title_launcher">5/8 Écran d’accueil par défaut</string>
+    <string name="wizard_title_permissions">6/8 Autorisations facultatives</string>
+    <string name="wizard_title_guide">7/8 Guide de base des touches</string>
+    <string name="wizard_title_complete">8/8 Configuration terminée !</string>
+    <string name="wizard_desc_welcome">Lanceur de tuiles en mode portrait, 100 % clavier physique, pour les téléphones à clapet Garaho. Sans publicité, hors ligne d’abord.</string>
+    <string name="wizard_desc_keys">Profil détecté : %1$s. Choisissez la correspondance des touches de votre appareil ou testez les touches physiques.</string>
+    <string name="wizard_desc_grid">3×4 correspond 1:1 au clavier 1-9/*/0/# pour un lancement instantané.</string>
+    <string name="wizard_desc_tiles">La couche d’arrière-plan indépendante permet des tuiles 0 % totalement transparentes, sans bordure ni ombre.</string>
+    <string name="wizard_desc_launcher">Définissez 35Garaho comme écran d’accueil par défaut pour que la touche Accueil revienne proprement.</string>
+    <string name="wizard_desc_permissions">Toutes les autorisations sont facultatives ; en cas de refus, les fonctions s’adaptent sans erreur.</string>
+    <string name="wizard_desc_guide">Accueil par défaut : OK=Applications, OK long=Réglages, Bas=Choisir une tuile, Chiffres=Composer. Sélection : OK=Ouvrir, OK long=Menu.</string>
+    <string name="wizard_desc_complete">Commencez à utiliser 35Garaho ou importez et migrez automatiquement une archive .vhlbackup de tablette !</string>
+    <string name="wizard_profile_kyocera">KYOCERA (GRATINA / KYF42 - 4 touches logicielles)</string>
+    <string name="wizard_profile_sharp">SHARP (AQUOS Keitai - 2 touches logicielles)</string>
+    <string name="wizard_profile_fujitsu">FUJITSU / FCNT (2 touches logicielles + F1–F3)</string>
+    <string name="wizard_profile_generic">Clavier Android générique</string>
+    <string name="wizard_choice_continue">Continuer</string>
+    <string name="wizard_choice_key_tester">Ouvrir le test des touches</string>
+    <string name="wizard_grid_classic">3×4 Garaho classique (recommandé)</string>
+    <string name="wizard_grid_large">3×3 Grandes tuiles</string>
+    <string name="wizard_grid_compact">4×5 Compact</string>
+    <string name="wizard_tile_solid">Tuile pleine (100 %)</string>
+    <string name="wizard_tile_translucent">Carte translucide (55 %)</string>
+    <string name="wizard_tile_transparent">Transparent 0 % (sans bordure)</string>
+    <string name="wizard_choice_open_settings">Ouvrir les paramètres système</string>
+    <string name="wizard_choice_next_step">Étape suivante</string>
+    <string name="wizard_choice_permissions">Vérifier autorisations et diagnostic</string>
+    <string name="wizard_choice_got_it">Compris → Terminer</string>
+    <string name="wizard_choice_finish">Terminer et entrer dans 35Garaho</string>
+    <string name="wizard_choice_import">Importer un .vhlbackup (migration automatique)</string>
+    <string name="wizard_soft_skip">Passer</string>
+    <string name="wizard_soft_select">Sélectionner</string>
+    <string name="wizard_soft_next">Suivant</string>
+    <string name="wizard_soft_done">Terminé</string>
+</resources>

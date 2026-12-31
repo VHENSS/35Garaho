@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="language_name_zh_hans_cn">简体中文（中国大陆）</string>
+    <string name="language_name_zh_hant_tw">繁體中文（中國台灣）</string>
+    <string name="language_name_zh_hant_hk">繁體中文（中國香港）</string>
+    <string name="language_name_zh_hant_mo">繁體中文（中國澳門）</string>
+</resources>

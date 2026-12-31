@@ -1,0 +1,5 @@
+<resources>
+    <string name="z_widget_edit">Изменить виджет</string>
+    <string name="z_widget_delete">Удалить виджет</string>
+    <string name="z_pinned">Добавлено на рабочий стол</string>
+</resources>

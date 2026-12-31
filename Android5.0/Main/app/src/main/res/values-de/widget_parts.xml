@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="widget_parts_title">Elemente &amp; Positionen</string>
+    <string name="widget_parts_dx">Horizontaler Versatz</string>
+    <string name="widget_parts_dy">Vertikaler Versatz</string>
+    <string name="widget_parts_text_size">Textgröße</string>
+    <string name="widget_parts_reset">Dieses Element zurücksetzen</string>
+    <string name="widget_parts_reset_done">Element-Layout zurückgesetzt</string>
+    <string name="widget_parts_icon">Symbol</string>
+    <string name="widget_parts_cover">Coverbild</string>
+    <string name="widget_parts_prev">Vorheriger Titel</string>
+    <string name="widget_parts_play">Wiedergabe / Pause</string>
+    <string name="widget_parts_next">Nächster Titel</string>
+    <string name="widget_parts_bright_down">Helligkeit verringern</string>
+    <string name="widget_parts_bright_up">Helligkeit erhöhen</string>
+    <string name="widget_parts_vol_down">Lautstärke verringern</string>
+    <string name="widget_parts_vol_up">Lautstärke erhöhen</string>
+    <string name="widget_parts_mute">Stumm / Ton an</string>
+    <string name="widget_parts_forecast">Vorhersage</string>
+</resources>

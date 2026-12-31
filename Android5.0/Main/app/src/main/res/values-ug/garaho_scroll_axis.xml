@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="scroll_axis_home_direction">باش ئېكران سىيرىلىش يۆنىلىشى</string>
+    <string name="scroll_axis_drawer_direction">ئەپ تارتمىسىنىڭ سىيرىلىش يۆنىلىشى</string>
+    <string name="scroll_axis_down">چەكسىز تۆۋەنگە</string>
+    <string name="scroll_axis_right">چەكسىز ئوڭغا</string>
+</resources>

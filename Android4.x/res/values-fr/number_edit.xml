@@ -1,0 +1,5 @@
+<resources>
+    <string name="number_edit_range">Autorisé : %1$s – %2$s</string>
+    <string name="number_edit_error">Saisis une valeur entre %1$s et %2$s.</string>
+    <string name="number_edit_hint">Touche deux fois pour saisir une valeur</string>
+</resources>

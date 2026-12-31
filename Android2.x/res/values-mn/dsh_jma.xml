@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- JMA compliance notices and backup category titles. -->
+<resources>
+    <string name="dsh_backup_orientation">Дэлгэцийн чиглэл</string>
+    <string name="dsh_wx_jma_only_title">Японы цаг агаарын урьдчилсан мэдээ: зөвхөн JMA</string>
+    <string name="dsh_wx_jma_only_notice">Энэ байршил Япон улсад байна. Японы цаг агаарын үйлчилгээний тухай хуулийн дагуу Японы урьдчилсан мэдээг зөвхөн Японы цаг агаарын агентлаг (JMA) гаргана. Бусад урьдчилсан мэдээний эх үүсвэрийг энэ байршилд хаасан. Хамгийн ойрын албан ёсны JMA урьдчилсан мэдээний бүсийг ашиглахын тулд “JMA руу шилжих” дарна уу.</string>
+    <string name="dsh_wx_jma_switch">JMA руу шилжих</string>
+    <string name="dsh_wx_jma_blocked_tile">Япон: зөвхөн JMA. Шилжихээр дарна уу.</string>
+    <string name="dsh_wx_tls_failure">Аюулгүй холболт тогтоож чадсангүй. Мэдээлэл харуулаагүй. Сүлжээг шалгаад дахин оролдоно уу.</string>
+    <string name="dsh_wx_obs_temp">Температур</string>
+    <string name="dsh_wx_obs_humidity">Чийгшил</string>
+    <string name="dsh_wx_obs_high">Өнөөдрийн дээд (ажиглалт)</string>
+    <string name="dsh_wx_obs_low">Өнөөдрийн доод (ажиглалт)</string>
+    <string name="dsh_wx_jma_publishing_office">Нийтлэгч байгууллага</string>
+    <string name="dsh_wx_jma_report_datetime">Нийтэлсэн огноо</string>
+    <string name="dsh_wx_jma_target_area">Зорилтот бүс</string>
+    <string name="dsh_wx_jma_overview">Ерөнхий тойм (эх бичвэр)</string>
+</resources>

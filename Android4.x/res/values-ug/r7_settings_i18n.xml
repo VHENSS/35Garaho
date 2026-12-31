@@ -1,0 +1,205 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+<string name="r7_35garaho_settings" formatted="false">35Garaho تەڭشەكلىرى</string>
+
+<string name="r7_64_local_presets" formatted="false">يەرلىك ئورۇنلاشتۇرما/كۆرۈنۈش ئالدىن بېكىتىلگەنلىرى</string>
+
+<string name="r7_app_drawer" formatted="false">ئەپ تارتمىسى</string>
+
+<string name="r7_app_open_close_motion_mask_color" formatted="false">ئەپ ئېچىش/تاقاش ھەرىكىتى ۋە ماسك</string>
+
+<string name="r7_appearance_theme" formatted="false">كۆرۈنۈش ۋە تېما</string>
+
+<string name="r7_apply_preset_3x4_app_first" formatted="false">ئالدىنقى تەڭشەك: ئەپ ئالدىنقى</string>
+
+<string name="r7_apply_preset_3x4_clock_first" formatted="false">ئالدىنقى تەڭشەك: سائەت ئالدىنقى (كۆڭۈلدىكى)</string>
+
+<string name="r7_apply_preset_minimal_transparent" formatted="false">ئالدىنقى تەڭشەك: ئاددىي سۈزۈك</string>
+
+<string name="r7_back" formatted="false">قايتىش</string>
+
+<string name="r7_backup_language" formatted="false">زاپاسلاش ۋە يۆتكەش</string>
+
+<string name="r7_backup_migration_presets" formatted="false">زاپاسلاش ۋە يۆتكەش</string>
+
+<string name="r7_classic_settings_panel_language_more" formatted="false">Classic Settings Panel (Language &amp; more)</string>
+
+<string name="r7_clock_layout_editor" formatted="false">سائەت ئورۇنلاشتۇرمىسى</string>
+
+<string name="r7_columns_1_8" formatted="false">ئىستون سانى (1–8)</string>
+
+<string name="r7_combo" formatted="false">بىرىكمە كۇنۇپكا (*+#)</string>
+
+<string name="r7_control_center" formatted="false">تىزگىن مەركىزى</string>
+
+<string name="r7_default_view" formatted="false">Default View</string>
+
+<string name="r7_desktop_layout" formatted="false">باش ئېكران ئورۇنلاشتۇرۇشى</string>
+
+<string name="r7_digit_direct_launch" formatted="false">سان بىلەن قوزغىتىش</string>
+
+<string name="r7_disable_all_animations" formatted="false">بارلىق ھەرىكەتلەرنى چەكلەش</string>
+
+<string name="r7_disable_window_rounded_corners_legacy" formatted="false">Disable Window Rounded Corners (Legacy)</string>
+
+<string name="r7_double_ok" formatted="false">OK نى قوش بېسىش</string>
+
+<string name="r7_dual" formatted="false">قوش</string>
+
+<string name="r7_dynamic_color" formatted="false">دىنامىكىلىق رەڭ</string>
+
+<string name="r7_enable_keypad_lock_screen_non_security" formatted="false">كۇنۇپكا قۇلۇپ ئېكرانى</string>
+
+<string name="r7_flat" formatted="false">تۈز</string>
+
+<string name="r7_focus_navigation" formatted="false">فوكۇس يۆنىلىشى ۋە يۆتكىلىشى</string>
+
+<string name="r7_focus_navigation_2" formatted="false">فوكۇس يۆنىلىشى ۋە يۆتكىلىشى</string>
+
+<string name="r7_focus_color" formatted="false">فوكۇس رەڭگى (RGB/Hex)</string>
+
+<string name="r7_focus_color_rgb_hex" formatted="false">فوكۇس رەڭگى (RGB/Hex)</string>
+
+<string name="r7_focus_style_navigation" formatted="false">فوكۇس رامكا ئۇسلۇبى (8 خىل)</string>
+
+<string name="r7_focus_style_0_7" formatted="false">فوكۇس رامكا ئۇسلۇبى (8 خىل)</string>
+
+<string name="r7_focus_style" formatted="false">فوكۇس رامكا ئۇسلۇبى (8 خىل)</string>
+
+<string name="r7_follow_system" formatted="false">سىستېمىغا ئەگىشىش</string>
+
+<string name="r7_glass" formatted="false">گىلاسمورفىزم</string>
+
+<string name="r7_grid" formatted="false">تور</string>
+
+<string name="r7_grid_presets" formatted="false">تېز تور ئالدىنقى تەڭشىكى</string>
+
+<string name="r7_grid_columns" formatted="false">تارتما تورى ئىستون سانى (ئالدىن كۆرۈش)</string>
+
+<string name="r7_hidden" formatted="false">يوشۇرۇن</string>
+
+<string name="r7_hidden_apps_manager" formatted="false">يوشۇرۇلغان ئەپ باشقۇرۇش</string>
+
+<string name="r7_hide_all_icons_text_only" formatted="false">سىنبەلگىلەرنى يوشۇرۇش</string>
+
+<string name="r7_hide_ui_full_screen_live_preview" formatted="false">پۈتۈن ئېكران بىۋاسىتە ئالدىن كۆرۈش</string>
+
+<string name="r7_icon_label_opacity" formatted="false">سىنبەلگىلەر ۋە ناملار</string>
+
+<string name="r7_icon_pack_shapes" formatted="false">سىنبەلگە توپلىمى، شەكلى ۋە چوڭلۇقى</string>
+
+<string name="r7_jp_gojuon_mode_0_2" formatted="false">ياپونچە 50 ئاۋاز ئارىلاش ھالىتى (3 خىل)</string>
+
+<string name="r7_keypad_unlock_method" formatted="false">كۇنۇپكا قۇلۇپىنى ئېچىش ئۇسۇلى</string>
+
+<string name="r7_keys_interaction" formatted="false">كۇنۇپكا ۋە يۇمشاق كۇنۇپكا بالدىقى</string>
+
+<string name="r7_keys_softkeys" formatted="false">كۇنۇپكا ۋە يۇمشاق كۇنۇپكا بالدىقى</string>
+
+<string name="r7_landscape" formatted="false">توغرا قۇلۇپلاش</string>
+
+<string name="r7_layout" formatted="false">ئورۇنلاشتۇرما</string>
+
+<string name="r7_learn_left_bottom_softkey" formatted="false">ئۆگىنىش: سول ئاستى يۇمشاق كۇنۇپكا</string>
+
+<string name="r7_learn_right_bottom_softkey" formatted="false">ئۆگىنىش: ئوڭ ئاستى يۇمشاق كۇنۇپكا</string>
+
+<string name="r7_list" formatted="false">تىزىملىك</string>
+
+<string name="r7_live_preview" formatted="false">بىۋاسىتە كۆرۈش</string>
+
+<string name="r7_lock_screen_wizard" formatted="false">قۇلۇپ ئېكرانى</string>
+
+<string name="r7_long_ok" formatted="false">OK نى ئۇزۇن بېسىش</string>
+
+<string name="r7_low_perf" formatted="false">تۆۋەن ئۈنۈم</string>
+
+<string name="r7_low_spec_performance_mode" formatted="false">تۆۋەن سەپلىمە ھالىتى</string>
+
+<string name="r7_modern" formatted="false">زامانىۋى</string>
+
+<string name="r7_motion_smoothness" formatted="false">ھەرىكەت ۋە راۋانلىق</string>
+
+<string name="r7_notifications_controls_lock_screen" formatted="false">ئۇقتۇرۇش ۋە كونترول</string>
+
+<string name="r7_numeric_keys_status_bar" formatted="false">ھالەت بالدىقىنى يوشۇرۇش</string>
+
+<string name="r7_oem_key_profile_4" formatted="false">OEM كۇنۇپكا ئالدىنقى تەڭشىكى (4 خىل)</string>
+
+<string name="r7_off" formatted="false">تاقاق</string>
+
+<string name="r7_ok_l_r" formatted="false">OK / L-R</string>
+
+<string name="r7_on" formatted="false">ئوچۇق</string>
+
+<string name="r7_opacity" formatted="false">تۇتۇقلۇق</string>
+
+<string name="r7_open_full_screen_control_center" formatted="false">پۈتۈن ئېكران تىزگىن مەركىزىنى ئېچىش</string>
+
+<string name="r7_open_live_key_tester" formatted="false">كۇنۇپكا بىۋاسىتە سىناقچىسىنى ئېچىش</string>
+
+<string name="r7_permissions_diagnostics" formatted="false">ھوقۇق ۋە سىستېما دىئاگنوزى</string>
+
+<string name="r7_portrait" formatted="false">تىك قۇلۇپلاش</string>
+
+<string name="r7_quad" formatted="false">تۆت</string>
+
+<string name="r7_quick_live_preview" formatted="false">بىۋاسىتە كۆرۈش</string>
+
+<string name="r7_re_run_8_step_setup_wizard" formatted="false">8 باسقۇچلۇق تۇنجى تەڭشەش يېتەكچىسىنى قايتا ئىجرا قىلىش</string>
+
+<string name="r7_relief" formatted="false">نېئومورفىزم</string>
+
+<string name="r7_reset" formatted="false">قايتا تەڭشەش</string>
+
+<string name="r7_reset_all_settings" formatted="false">بارلىق تەڭشەكلەرنى ئەسلىگە كەلتۈرۈش</string>
+
+<string name="r7_reset_key_defaults" formatted="false">كۇنۇپكا كۆڭۈلدىكى تەڭشىكىنى ئەسلىگە كەلتۈرۈش</string>
+
+<string name="r7_rows_1_8" formatted="false">قۇر سانى (1–8)</string>
+
+<string name="r7_screen_orientation_portrait_default" formatted="false">ئېكران يۆنىلىشى</string>
+
+<string name="r7_show_numeric_badges" formatted="false">Show Numeric Badges</string>
+
+<string name="r7_softkey_bar_mode" formatted="false">ئاستى يۇمشاق كۇنۇپكا بالداق ھالىتى</string>
+<string name="r7_softkey_auto_hide_idle" formatted="false">ئاستى بالداقنى يوشۇرۇش</string>
+
+<string name="r7_sorting" formatted="false">تەرتىپ</string>
+
+<string name="r7_standard" formatted="false">ئۆلچەملىك تاختا</string>
+
+<string name="r7_style" formatted="false">Style </string>
+
+<string name="r7_swap_status_bar_short_long_ok" formatted="false">OK نى ئالماشتۇرۇش</string>
+
+<string name="r7_system_permissions" formatted="false">ھوقۇق</string>
+
+<string name="r7_system_language_backup" formatted="false">سىستېما ۋە زاپاسلاش</string>
+
+<string name="r7_text_icons" formatted="false">سىنبەلگىلەر ۋە ناملار</string>
+
+<string name="r7_text_shadow" formatted="false">خەت سايىسى</string>
+
+<string name="r7_text_stroke" formatted="false">خەت سىزىق گىرۋىكى</string>
+
+<string name="r7_theme" formatted="false">تېمىغا ئەگىشىش</string>
+
+<string name="r7_theme_icons" formatted="false">تېما ۋە ئۇرغۇ</string>
+
+<string name="r7_theme_material_wallpaper" formatted="false">تېما ماتېرىيالى، يورۇق-قاراڭغۇ ۋە دىوار قەغىزى</string>
+
+<string name="r7_tile_background_opacity_0_transparent" formatted="false">كاتەكچە تەگلىكى ۋە تۇتۇقلۇقى</string>
+
+<string name="r7_tile_transparency_3_layer_style" formatted="false">يەككە كاتەكچە تۇتۇقلۇقى ۋە كۆرسىتىش</string>
+
+<string name="r7_tiles_corners" formatted="false">شەكىل ۋە بۇرجەكلەر</string>
+
+<string name="r7_undo" formatted="false">يېنىۋال</string>
+
+<string name="r7_undone" formatted="false">يېنىۋېلىندى</string>
+
+<string name="r7_weather_location_source_6_sources" formatted="false">ھاۋارايى سانلىق مەلۇمات مەنبەسى ۋە شەھەر (6 مەنبە)</string>
+
+<string name="r7_widgets_tiles" formatted="false">باش ئېكران ۋىجېتلىرى</string>
+</resources>

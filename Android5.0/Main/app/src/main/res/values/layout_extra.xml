@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="z_auto_fill">Auto-fill gaps after removal</string>
+    <string name="z_bounce">Edge bounce strength</string>
+    <string name="z_drawer_rows">Drawer rows</string>
+    <string name="z_gap_link">Link horizontal &amp; vertical spacing</string>
+</resources>

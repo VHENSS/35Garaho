@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="board_mode">デスクトップモード</string>
+    <string name="board_regular">標準</string>
+    <string name="board_infinite">無限スペース</string>
+    <string name="board_regular_hint">横方向にスクロールします。左右の端でのみ跳ね返ります。</string>
+    <string name="board_space_hint">左上から右と下に広がります。ページ単位で縦横に吸着し、オフにすると自由に移動できます。スワイプ操作による呼び出しと自動整列は休止します。空白を長押しして設定を開くかホーム範囲を選びます。設定後は上下左右に広がり、ホームキーで選択範囲に戻れます。</string>
+    <string name="board_set_space_home">現在の表示をホームに設定</string>
+    <string name="board_reset_space_home">初期ホームに戻す</string>
+    <string name="board_reset_space_confirm">ホームを左上に戻し、スクロール範囲を初期状態に戻しますか？</string>
+    <string name="board_space_home_saved">ホーム範囲を保存しました</string>
+    <string name="board_space_home_reset">初期ホームに戻しました</string>
+    <string name="board_choose_space_home">ホーム範囲を選択</string>
+    <string name="board_space_home_hint">画面をドラッグしてグリッドと同じ行数・列数の枠に合わせます。確定後は四方向に広がります。</string>
+    <string name="board_go_space_home">ホームに戻る</string>
+    <string name="board_space_home_invalid">タイルを少なくとも1枚含め、枠の四辺がタイルを横切らないように範囲を移動してください。</string>
+    <string name="board_custom_home">カスタムホーム範囲</string>
+    <string name="board_home_x">ホーム開始列 (X)</string>
+    <string name="board_home_y">ホーム開始行 (Y)</string>
+    <string name="board_space_gestures">無限スペースでは上下や右端からのスワイプによる呼び出しは休止します。ドロワーのタイルでアプリ一覧を開き、空白を長押しすると設定を開けます。標準モードに戻すと元のジェスチャー設定が復元されます。</string>
+</resources>

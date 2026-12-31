@@ -1,0 +1,7 @@
+<resources>
+    <string name="z_tile_opacity">Opacidad del mosaico</string>
+    <string name="z_tile_opacity_following">Siguiendo la opacidad global (%1$d%%)</string>
+    <string name="z_tile_opacity_value">Opacidad personalizada: %1$d%%</string>
+    <string name="z_tile_opacity_hint">Un mosaico con opacidad propia ignora los cambios posteriores del deslizador global. Usa “Seguir la opacidad global” para devolverlo al valor compartido.</string>
+    <string name="z_follow_global">Seguir la opacidad global</string>
+</resources>

@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="board_mode">Нүүр дэлгэцийн горим</string>
+    <string name="board_regular">Энгийн</string>
+    <string name="board_infinite">Хязгааргүй зай</string>
+    <string name="board_regular_hint">Хэвтээ гүйлгэнэ. Зөвхөн баруун, зүүн ирмэгт буцаж ойно.</string>
+    <string name="board_space_hint">Зүүн дээд булангаас баруун болон доош тэлнэ. Хуудас хоёр тэнхлэгт таарна. Үүнийг унтраавал чөлөөтэй гүйнэ. Шудрах товчлол ба автомат нөхөлт түр зогсоно. Хоосон хэсэгт удаан дарж тохиргоо нээх эсвэл нүүр хэсгээ сонгоно. Дараа нь дөрвөн зүгт тэлж, нүүр товчоор буцна.</string>
+    <string name="board_set_space_home">Энэ харагдацыг нүүр болгох</string>
+    <string name="board_reset_space_home">Анхны нүүрийг сэргээх</string>
+    <string name="board_reset_space_confirm">Нүүрийг зүүн дээд буланд буцааж гүйлгэх анхны хязгаарыг сэргээх үү?</string>
+    <string name="board_space_home_saved">Нүүр хэсгийг хадгаллаа</string>
+    <string name="board_space_home_reset">Анхны нүүрийг сэргээлээ</string>
+    <string name="board_choose_space_home">Нүүр хэсгийг сонгох</string>
+    <string name="board_space_home_hint">Тогтмол хүрээнд торыг чирж тааруулна уу. Баталсны дараа дөрвөн зүгт тэлж болно.</string>
+    <string name="board_go_space_home">Нүүр рүү буцах</string>
+    <string name="board_space_home_invalid">Дор хаяж нэг хавтан багтааж, хүрээний ирмэг хавтанг огтлохгүй байхаар сонголтыг зөөнө үү.</string>
+    <string name="board_custom_home">Өөрийн нүүр хэсэг</string>
+    <string name="board_home_x">Эхлэх багана (X)</string>
+    <string name="board_home_y">Эхлэх мөр (Y)</string>
+    <string name="board_space_gestures">Хязгааргүй зайд дээш, доош болон баруун захаас шудрах товчлолууд түр зогсоно. Аппын жагсаалтыг харахын тулд цэсийн хавтанг товшино. Хоосон хэсгийг удаан дарж тохиргоог нээнэ. Энгийн горимд өмнөх дохио зангаа сэргэнэ.</string>
+</resources>

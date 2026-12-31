@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="widget_fonts_title">파트별 글꼴</string>
+    <string name="widget_fonts_intro">텍스트 역할마다 전체 글꼴과 별개로 글꼴을 고를 수 있습니다. 설정하지 않은 파트는 전체 글꼴을 따릅니다.</string>
+    <string name="widget_fonts_clock_note">시계는 시계 편집기에서 블록별로 글꼴·굵기·크기를 설정합니다.</string>
+    <string name="widget_fonts_calendar">캘린더</string>
+    <string name="widget_fonts_weather">날씨</string>
+    <string name="widget_fonts_alarm">알람</string>
+    <string name="widget_fonts_music">음악</string>
+    <string name="widget_fonts_cal_title">제목</string>
+    <string name="widget_fonts_cal_weekday">요일</string>
+    <string name="widget_fonts_cal_day">날짜 숫자</string>
+    <string name="widget_fonts_cal_agenda">일정</string>
+    <string name="widget_fonts_wx_value">기온</string>
+    <string name="widget_fonts_wx_city">장소</string>
+    <string name="widget_fonts_wx_status">날씨 상태</string>
+    <string name="widget_fonts_wx_details">상세 및 예보</string>
+    <string name="widget_fonts_alarm_time">시간</string>
+    <string name="widget_fonts_alarm_weekday">요일</string>
+    <string name="widget_fonts_alarm_countdown">카운트다운</string>
+    <string name="widget_fonts_music_caption">음악 텍스트</string>
+    <string name="widget_fonts_follow">전체 글꼴 따르기</string>
+    <string name="widget_fonts_builtin">VHENSSans</string>
+    <string name="widget_fonts_sans">시스템 산세리프</string>
+    <string name="widget_fonts_serif">시스템 세리프</string>
+    <string name="widget_fonts_mono">시스템 고정폭</string>
+    <string name="widget_fonts_imported">가져온 글꼴</string>
+    <string name="widget_fonts_imported_missing">글꼴 없음(전체 글꼴 사용)</string>
+    <string name="widget_fonts_reset">모든 파트 글꼴 초기화</string>
+    <string name="widget_fonts_pick">“%1$s” 글꼴 선택</string>
+</resources>

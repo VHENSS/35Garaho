@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="device_type_title">Loại điện thoại</string>
+    <string name="device_type_summary">Các tùy chọn cho loại điện thoại này được áp dụng tự động.</string>
+    <string name="device_type_custom_summary">Mọi tùy chọn đều được mở khóa. Cài đặt hiện có được giữ nguyên.</string>
+    <string name="device_type_garaho_flip">Điện thoại gập kiểu Nhật · 4 phím mềm</string>
+    <string name="device_type_keypad_t9_soft">Điện thoại 9 phím · phím mềm trái / phải</string>
+    <string name="device_type_keypad_t9_no_soft">Điện thoại 9 phím · không có phím mềm (cảm ứng hoặc bàn phím)</string>
+    <string name="device_type_qwerty_dpad">Bàn phím đầy đủ · phím điều hướng</string>
+    <string name="device_type_qwerty_no_dpad">Bàn phím đầy đủ · không phím điều hướng</string>
+    <string name="device_type_custom">Tùy chỉnh · mở khóa mọi tùy chọn</string>
+    <string name="device_type_section_qwerty">Tùy chọn QWERTY</string>
+    <string name="device_type_section_touch">Tùy chọn cảm ứng</string>
+    <string name="device_type_touchpad">Bàn chạm → phím điều hướng</string>
+    <string name="device_type_touch_gestures">Cử chỉ vuốt màn hình chính</string>
+</resources>

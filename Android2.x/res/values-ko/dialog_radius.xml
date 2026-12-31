@@ -1,0 +1,11 @@
+<resources>
+    <string name="dialog_radius_heading">대화상자 모서리 반경</string>
+    <string name="dialog_radius_hint">설정 대화상자의 바깥 모서리 둥글기를 정합니다. “독립”은 아래 슬라이더로 직접 조절하고, “타일 모서리 따르기”는 현재 테마의 타일 모서리, “아이콘 모서리 따르기”는 사용자 지정 아이콘 모서리 값을 dp로 사용합니다. 안쪽 카드의 작은 모서리는 그대로이며, 값이 너무 크면 대화상자는 96 dp로 제한됩니다.</string>
+    <string name="dialog_radius_mode_independent">독립</string>
+    <string name="dialog_radius_mode_tile">타일 모서리 따르기</string>
+    <string name="dialog_radius_mode_icon">아이콘 모서리 따르기</string>
+    <string name="dialog_radius_slider">모서리 반경</string>
+    <string name="dialog_radius_following">현재 대화상자 모서리: %1$d dp</string>
+    <string name="dialog_corners_disable">창 둥근 모서리 끄기</string>
+    <string name="dialog_corners_disable_hint">대화상자와 설정 창을 직각으로 표시</string>
+</resources>

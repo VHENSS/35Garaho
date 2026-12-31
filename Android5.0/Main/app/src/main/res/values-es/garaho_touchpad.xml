@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="touchpad_section_title">Teclado completo y touchpad</string>
+    <string name="touchpad_enabled_title">Touchpad → cruceta</string>
+    <string name="touchpad_scope_title">Alcance del touchpad</string>
+    <string name="touchpad_scope_home">Solo inicio</string>
+    <string name="touchpad_scope_home_drawer">Inicio + cajón de apps</string>
+    <string name="touchpad_scope_global">Todas las pantallas Garaho</string>
+    <string name="touchpad_sensitivity_title">Sensibilidad del touchpad</string>
+    <string name="touchpad_sensitivity_low">Baja</string>
+    <string name="touchpad_sensitivity_medium">Media</string>
+    <string name="touchpad_sensitivity_high">Alta</string>
+    <string name="touchpad_invert_vertical_title">Invertir deslizamiento vertical</string>
+    <string name="touchpad_invert_horizontal_title">Invertir deslizamiento horizontal</string>
+</resources>

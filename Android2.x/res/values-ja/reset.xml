@@ -1,0 +1,17 @@
+<resources>
+    <string name="reset_default">初期設定に戻す</string>
+    <string name="reset_all">ホームの全設定</string>
+    <string name="reset_shadow">影と光沢</string>
+    <string name="reset_grid">グリッドと間隔のみ</string>
+    <string name="reset_question">この項目を初期設定に戻しますか？ 他の項目は変更しません。</string>
+    <string name="reset_warning">両ホームの配置・外観・ドロワー・動き・言語・ウィジェットを初期化しますか？ 非表示設定、読み、読み込み済みファイル、天気データと権限は保持します。</string>
+    <string name="reset_layout_warn">両方のホームのタイル、グリッド、間隔を初期化しますか？ 非表示のアプリはそのままです。</string>
+    <string name="reset_light_warn">影、光沢、光源と押し込みを戻しますか？ 色、丸み、配置は変わりません。</string>
+    <string name="reset_drawer_warn">ドロワーのモード、配置、間隔、ショートカット、開く動きを戻しますか？</string>
+    <string name="neo_shadow">影の強さ</string>
+    <string name="neo_gloss">光沢の強さ</string>
+    <string name="neo_custom">カスタム</string>
+    <string name="reset_theme">テーマを初期設定に戻す</string>
+    <string name="reset_lights">影と光沢を初期設定に戻す</string>
+    <string name="reset_board">両方のホーム配置を戻す</string>
+</resources>

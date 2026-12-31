@@ -1,0 +1,7 @@
+<resources>
+    <string name="motion_opens">トラディショナル,モダン,中央から展開,下からスライドイン,フリップタイル,フリップタイル Pro</string>
+    <string name="motion_closes">トラディショナル,モダン,中央へ縮小,下へスライドアウト,フリップタイル,フリップタイル Pro</string>
+    <string name="motion_style_descs">アイコン追従｜奥行きのあるズームと壁紙の連動|アイコン追従｜角丸のスプリングカードと控えめな背景の動き|非追従｜画面中央を基準にシャープに拡大・縮小|非追従｜ホームを静止したまま垂直にスライド|ゆったりと反転し、戻るときは滑らかに加減速|曲線に沿って素早く裏返り、軽快に元の位置へ</string>
+    <string name="motion_show_icon_on_open_mask">起動マスクにアイコンを表示</string>
+    <string name="motion_show_icon_on_close_mask">終了マスクにアイコンを表示</string>
+</resources>

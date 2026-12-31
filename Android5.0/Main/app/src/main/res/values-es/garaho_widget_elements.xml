@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="we_hide_element">Ocultar elemento</string>
+    <string name="we_show_element">Mostrar elemento</string>
+    <string name="we_add_element">Añadir elemento</string>
+    <string name="we_restore_defaults">Restaurar elementos predeterminados</string>
+    <string name="we_element_time">Horas y minutos</string>
+    <string name="we_element_seconds">Segundos</string>
+    <string name="we_element_ampm">AM/PM</string>
+    <string name="we_element_date">Fecha</string>
+    <string name="we_element_weekday">Día de la semana</string>
+    <string name="we_element_year">Año</string>
+    <string name="we_element_full_date">Fecha completa</string>
+    <string name="we_element_custom">Texto personalizado</string>
+    <string name="we_hidden_element_fmt">%1$s (oculto)</string>
+    <string name="we_add_element_hint">Elige un elemento oculto para restaurarlo con su posición y estilo guardados, o añade uno nuevo.</string>
+    <string name="we_elements_all_present">Todos los elementos ya se muestran.</string>
+    <string name="we_elements_title">Elementos</string>
+    <string name="we_elements_hint">Los elementos se pueden ocultar y restaurar sin perder su posición. Los cambios se aplican de inmediato.</string>
+    <string name="we_restore_defaults_msg">Muestra los elementos predeterminados y oculta los demás. Los elementos ocultos, su posición y su estilo se conservan, y puedes deshacer.</string>
+    <string name="we_toast_element_hidden">Elemento oculto: se conservan su posición y estilo. Restáuralo desde Añadir elemento.</string>
+    <string name="we_toast_element_restored">Elemento restaurado</string>
+    <string name="we_toast_element_added">Elemento añadido</string>
+    <string name="we_toast_defaults_restored">Elementos predeterminados restaurados; puedes deshacer</string>
+    <string name="we_toast_defaults_unchanged">Los elementos predeterminados ya se muestran</string>
+    <string name="we_toast_last_visible">Al menos un elemento debe permanecer visible</string>
+</resources>

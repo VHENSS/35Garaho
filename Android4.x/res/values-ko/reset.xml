@@ -1,0 +1,17 @@
+<resources>
+    <string name="reset_default">기본값 복원</string>
+    <string name="reset_all">모든 홈 설정</string>
+    <string name="reset_shadow">그림자와 광택</string>
+    <string name="reset_grid">그리드 및 간격만</string>
+    <string name="reset_question">이 항목을 기본값으로 복원할까요? 다른 설정은 유지됩니다.</string>
+    <string name="reset_warning">두 홈 배치, 테마, 서랍, 동작, 언어와 위젯을 복원할까요? 숨긴 앱, 읽기, 가져온 파일, 날씨 데이터와 권한은 유지됩니다.</string>
+    <string name="reset_layout_warn">두 홈의 타일, 그리드와 간격을 복원할까요? 숨긴 앱은 계속 숨겨집니다.</string>
+    <string name="reset_light_warn">그림자, 광택, 광원과 누름 깊이를 복원할까요? 색상, 모서리와 배치는 유지됩니다.</string>
+    <string name="reset_drawer_warn">서랍 모드, 배치, 간격, 바로가기와 열기 동작을 복원할까요?</string>
+    <string name="neo_shadow">그림자 강도</string>
+    <string name="neo_gloss">광택 강도</string>
+    <string name="neo_custom">사용자 지정</string>
+    <string name="reset_theme">테마 기본값 복원</string>
+    <string name="reset_lights">그림자와 광택 복원</string>
+    <string name="reset_board">두 홈 배치 복원</string>
+</resources>

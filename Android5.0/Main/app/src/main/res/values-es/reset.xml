@@ -1,0 +1,12 @@
+<resources>
+    <string name="reset_default">Restaurar valores predeterminados</string>
+    <string name="reset_all">Todos los Ajustes de 35Garaho</string>
+    <string name="reset_shadow">Sombras y brillos</string>
+    <string name="reset_grid">Solo cuadrícula y espaciado</string>
+    <string name="reset_question">¿Restaurar los valores predeterminados de esta sección? Los demás ajustes quedarán como están.</string>
+    <string name="neo_shadow">Intensidad de la sombra</string>
+    <string name="neo_gloss">Intensidad del brillo</string>
+    <string name="neo_custom">Personalizado</string>
+    <string name="reset_theme">Restaurar los valores predeterminados del tema</string>
+    <string name="reset_lights">Restaurar los valores predeterminados de sombra y brillo</string>
+</resources>

@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="z_auto_fill">Combler les trous après suppression</string>
+    <string name="z_auto_fill_hint">Lorsqu\'un composant est retiré, les tuiles restantes remontent pour prendre sa place.</string>
+    <string name="z_bounce">Force du rebond en bordure</string>
+    <string name="z_drawer_rows">Lignes du tiroir</string>
+    <string name="z_gap_link">Lier l\'espacement horizontal &amp; vertical</string>
+</resources>

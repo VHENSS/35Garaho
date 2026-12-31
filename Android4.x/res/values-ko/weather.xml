@@ -1,0 +1,91 @@
+<resources>
+    <string name="wx_title">날씨</string>
+    <string name="wx_source">제공처</string>
+    <string name="wx_location">지역</string>
+    <string name="wx_choose">도시 선택</string>
+    <string name="wx_choose_area">예보 지역 선택</string>
+    <string name="wx_tap">길게 눌러 설정</string>
+    <string name="wx_location_hint">도시 또는 위도, 경도</string>
+    <string name="wx_find">검색</string>
+    <string name="wx_gps">현재 위치 한 번 사용</string>
+    <string name="wx_here">현재 위치</string>
+    <string name="wx_gps_fail">위치를 확인할 수 없습니다. 권한과 위치 서비스를 확인하거나 도시를 선택하세요.</string>
+    <string name="wx_info">도시 검색은 Open-Meteo를 사용합니다. 새로 고칠 때 저장한 좌표는 선택한 제공처에만 전송됩니다.</string>
+    <string name="wx_refresh">새로 고침 간격</string>
+    <string name="wx_preview">분석 테스트 및 미리보기</string>
+    <string name="wx_save">저장</string>
+    <string name="wx_clear">기기 날씨 데이터 지우기</string>
+    <string name="wx_clear_confirm">저장된 위치, 레이아웃 프리셋, 키 및 캐시를 삭제할까요?</string>
+    <string name="wx_now">업데이트 중…</string>
+    <string name="wx_retry">탭하여 다시 시도</string>
+    <string name="wx_cached">마지막 업데이트</string>
+    <string name="wx_missing">검색 결과가 없습니다. 다른 도시를 입력하세요.</string>
+    <string name="wx_fail">업데이트할 수 없습니다. 연결과 제공처를 확인하세요.</string>
+    <string name="wx_bad">위치, 제공처 설정과 응답 필드를 확인하세요.</string>
+    <string name="wx_host">QWeather API 호스트</string>
+    <string name="wx_key">API 키</string>
+    <string name="wx_secret">키는 기기에 저장되며 요청 시 설정된 제공처에만 전송됩니다. 세부 백업에서 민감한 BYOK 항목을 선택한 경우에만 포함됩니다.</string>
+    <string name="wx_url">GET 주소 · HTTPS</string>
+    <string name="wx_headers">헤더 (한 줄에 이름: 값)</string>
+    <string name="wx_mapping">JSONPath 기온은 필수입니다. 예 $.now.temp 또는 $[0].value. 없는 항목은 비워 두세요.</string>
+    <string name="wx_detail">예보</string>
+    <string name="wx_humid">습도</string>
+    <string name="wx_feels">체감</string>
+    <string name="wx_forecast_only">예보만 제공</string>
+    <string name="wx_unavailable">사용 불가</string>
+    <string name="wx_open">Open-Meteo · CC BY 4.0</string>
+    <string name="wx_jma">出典：気象庁ホームページ (https://www.jma.go.jp/)</string>
+    <string name="wx_area">예보 지역</string>
+    <string name="wx_gps_note">현재 위치를 한 번 확인해 가장 가까운 지명으로 변환하며, 지명을 확인할 수 없으면 좌표를 그대로 사용합니다.</string>
+    <string name="wx_resolving">위치를 확인하는 중…</string>
+    <string name="wx_located">위치 설정: %1$s</string>
+    <string name="wx_reverse_fallback">지명을 확인할 수 없어 현재 좌표를 사용합니다.</string>
+    <string name="wx_jma_auto">현재 위치에서 가장 가까운 일본 기상청 예보 지역을 자동으로 선택합니다.</string>
+    <string name="wx_jma_far">기상청 예보는 일본만 대상으로 합니다. 기상청 예보 구역을 선택하세요.</string>
+    <string-array name="wx_sources">
+        <item>Open-Meteo</item>
+        <item>일본 기상청 JMA</item>
+        <item>QWeather</item>
+        <item>OpenWeatherMap</item>
+        <item>Seniverse</item>
+        <item>사용자 지정 JSON</item>
+    </string-array>
+    <string-array name="wx_skies">
+        <item>맑음</item>
+        <item>맑은 밤</item>
+        <item>구름 조금</item>
+        <item>밤 구름</item>
+        <item>흐림</item>
+        <item>약한 비</item>
+        <item>비</item>
+        <item>뇌우</item>
+        <item>약한 눈</item>
+        <item>눈</item>
+        <item>진눈깨비</item>
+        <item>안개</item>
+        <item>강풍</item>
+        <item>알 수 없음</item>
+    </string-array>
+    <string-array name="wx_intervals">
+        <item>30분</item>
+        <item>1시간</item>
+        <item>2시간</item>
+        <item>4시간</item>
+        <item>6시간</item>
+    </string-array>
+    <string-array name="wx_fields">
+        <item>기온 · °C</item>
+        <item>날씨 또는 WMO 코드</item>
+        <item>최고 기온</item>
+        <item>최저 기온</item>
+        <item>습도</item>
+    </string-array>
+    <string name="wx_no_app">날씨 앱을 찾을 수 없습니다</string>
+    <string name="wx_location_source_title">지역 및 날씨 데이터 소스</string>
+    <string name="wx_unconfigured_prompt">지역 미설정 — 탭하여 설정</string>
+    <string name="wx_configure_now">지역 및 날씨 API 설정</string>
+    <string name="wx_refresh_now">지금 새로고침</string>
+    <string name="wx_layout_appearance">레이아웃 및 모양</string>
+    <string name="wx_jma_obs">실황 · AMeDAS(일본 기상청)</string>
+    <string name="wx_jma_verbatim">예보 · 일본 기상청 공식 웹사이트에서 수정 없이 원문 그대로</string>
+</resources>

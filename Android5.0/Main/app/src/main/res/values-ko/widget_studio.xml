@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="widget_studio_title">모양과 상호 작용</string>
+    <string name="widget_studio_open_app">탭하여 열기</string>
+    <string name="widget_studio_scale">내용 배율</string>
+    <string name="widget_studio_dx">가로 오프셋</string>
+    <string name="widget_studio_dy">세로 오프셋</string>
+    <string name="widget_studio_size">타일 크기</string>
+    <string name="widget_studio_chooser_title">탭 동작 · %1$s</string>
+    <string name="widget_studio_open_none">동작 없음</string>
+    <string name="widget_studio_no_apps">사용할 수 있는 설치된 앱이 없습니다</string>
+    <string name="widget_studio_open_auto">자동 추천 · %1$s</string>
+    <string name="widget_studio_open_auto_none">자동 추천 · 일치하는 앱 없음</string>
+    <string name="widget_studio_system_alarm">시스템 알람</string>
+    <string name="widget_studio_system_calendar">시스템 캘린더</string>
+    <string name="widget_studio_system_settings">시스템 설정</string>
+</resources>

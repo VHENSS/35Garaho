@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="drawer_anim_section">ئەپ تارتمىسى ھەرىكىتى</string>
+    <string name="drawer_hide_hint">ئۈستى ئەسكەرتىشى</string>
+    <string name="drawer_open_anim">ئېچىش ھەرىكىتى</string>
+    <string name="drawer_open_anim_hint">ئېچىلغاندا ئەپ تارتمىسىنى سۇسلىشىپ سىيرىلىپ كۆرسىتىدۇ.</string>
+    <string name="drawer_close_anim">تاقاش ھەرىكىتى</string>
+    <string name="drawer_close_anim_hint">ئۈستەلئۈستىگە قايتىشتىن بۇرۇن ئەپ تارتمىسىنى سۇسلاشتۇرۇپ يوشۇرىدۇ.</string>
+    <string name="drawer_anim_all_off">بارلىق ھەرىكەت چەكلەنگەن</string>
+</resources>

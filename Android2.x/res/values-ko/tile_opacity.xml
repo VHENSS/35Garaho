@@ -1,0 +1,7 @@
+<resources>
+    <string name="z_tile_opacity">타일 불투명도</string>
+    <string name="z_tile_opacity_following">전체 불투명도 따르기(%1$d%%)</string>
+    <string name="z_tile_opacity_value">개별 불투명도: %1$d%%</string>
+    <string name="z_tile_opacity_hint">개별 조정한 타일은 이후 전체 슬라이더 변경에 영향을 받지 않습니다. 「전체 불투명도 따르기」로 공통 값으로 되돌릴 수 있습니다.</string>
+    <string name="z_follow_global">전체 불투명도 따르기</string>
+</resources>

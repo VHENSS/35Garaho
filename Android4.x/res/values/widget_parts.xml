@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="widget_parts_title">Elements &amp; positions</string>
+    <string name="widget_parts_intro">Every element can be shown or hidden, moved and resized independently. Changes apply live on the tile. Clock blocks use the clock editor; per-part typefaces are under Per-part fonts.</string>
+    <string name="widget_parts_show">Show this element</string>
+    <string name="widget_parts_dx">Horizontal offset</string>
+    <string name="widget_parts_dy">Vertical offset</string>
+    <string name="widget_parts_scale">Element size</string>
+    <string name="widget_parts_hidden">Hidden</string>
+    <string name="widget_parts_reset">Reset this element</string>
+    <string name="widget_parts_reset_all">Reset all elements</string>
+    <string name="widget_parts_reset_done">Element layout reset</string>
+    <string name="widget_parts_icon">Icon</string>
+    <string name="widget_parts_cover">Cover art</string>
+    <string name="widget_parts_prev">Previous button</string>
+    <string name="widget_parts_play">Play / pause</string>
+    <string name="widget_parts_next">Next button</string>
+    <string name="widget_parts_bright_down">Brightness down</string>
+    <string name="widget_parts_bright_up">Brightness up</string>
+    <string name="widget_parts_vol_down">Volume down</string>
+    <string name="widget_parts_vol_up">Volume up</string>
+    <string name="widget_parts_mute">Mute / unmute</string>
+    <string name="widget_parts_forecast">Forecast</string>
+    <string name="widget_parts_align">Alignment</string>
+    <string name="widget_parts_align_follow">Follow preset</string>
+    <string name="widget_parts_align_left">Left</string>
+    <string name="widget_parts_align_center">Center</string>
+    <string name="widget_parts_align_right">Right</string>
+    <string name="widget_parts_line_hint">Line spacing changes row or multi-line gaps for parts that have several rows; it has no effect on a single line.</string>
+    <string name="widget_parts_line">Line spacing</string>
+</resources>

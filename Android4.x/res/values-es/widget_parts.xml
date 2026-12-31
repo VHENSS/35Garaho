@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="widget_parts_title">Elementos y posiciones</string>
+    <string name="widget_parts_intro">Cada elemento se puede mostrar u ocultar, mover y redimensionar de forma independiente. Los cambios se aplican en vivo sobre el mosaico. Los bloques del reloj usan el editor del reloj; las tipografías por parte están en Fuentes por parte.</string>
+    <string name="widget_parts_show">Mostrar este elemento</string>
+    <string name="widget_parts_dx">Desplazamiento horizontal</string>
+    <string name="widget_parts_dy">Desplazamiento vertical</string>
+    <string name="widget_parts_scale">Tamaño del elemento</string>
+    <string name="widget_parts_hidden">Oculto</string>
+    <string name="widget_parts_reset">Restablecer este elemento</string>
+    <string name="widget_parts_reset_all">Restablecer todos los elementos</string>
+    <string name="widget_parts_reset_done">Disposición de elementos restablecida</string>
+    <string name="widget_parts_icon">Icono</string>
+    <string name="widget_parts_cover">Carátula</string>
+    <string name="widget_parts_prev">Botón anterior</string>
+    <string name="widget_parts_play">Reproducir / pausar</string>
+    <string name="widget_parts_next">Botón siguiente</string>
+    <string name="widget_parts_bright_down">Bajar brillo</string>
+    <string name="widget_parts_bright_up">Subir brillo</string>
+    <string name="widget_parts_vol_down">Bajar volumen</string>
+    <string name="widget_parts_vol_up">Subir volumen</string>
+    <string name="widget_parts_mute">Silenciar / reactivar</string>
+    <string name="widget_parts_forecast">Previsión</string>
+    <string name="widget_parts_align">Alineación</string>
+    <string name="widget_parts_align_follow">Seguir el preajuste</string>
+    <string name="widget_parts_align_left">Izquierda</string>
+    <string name="widget_parts_align_center">Centro</string>
+    <string name="widget_parts_align_right">Derecha</string>
+    <string name="widget_parts_line_hint">El interlineado cambia la separación entre filas o líneas múltiples en las partes que tienen varias filas; no tiene efecto en una sola línea.</string>
+    <string name="widget_parts_line">Interlineado</string>
+</resources>

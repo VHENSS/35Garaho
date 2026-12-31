@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="widget_parts_title">요소 및 위치</string>
+    <string name="widget_parts_dx">가로 오프셋</string>
+    <string name="widget_parts_dy">세로 오프셋</string>
+    <string name="widget_parts_text_size">글자 크기</string>
+    <string name="widget_parts_reset">이 요소 초기화</string>
+    <string name="widget_parts_reset_done">요소 레이아웃을 초기화했습니다</string>
+    <string name="widget_parts_icon">아이콘</string>
+    <string name="widget_parts_cover">앨범 커버</string>
+    <string name="widget_parts_prev">이전 곡 버튼</string>
+    <string name="widget_parts_play">재생 / 일시정지</string>
+    <string name="widget_parts_next">다음 곡 버튼</string>
+    <string name="widget_parts_bright_down">밝기 낮추기</string>
+    <string name="widget_parts_bright_up">밝기 높이기</string>
+    <string name="widget_parts_vol_down">음량 낮추기</string>
+    <string name="widget_parts_vol_up">음량 높이기</string>
+    <string name="widget_parts_mute">음소거 / 해제</string>
+    <string name="widget_parts_forecast">예보</string>
+</resources>

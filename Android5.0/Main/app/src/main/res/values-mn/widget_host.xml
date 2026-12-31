@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="widget_host_add">Гуравдагч талын виджет нэмэх</string>
+    <string name="widget_host_failed">Виджетийг нэмж чадсангүй</string>
+</resources>

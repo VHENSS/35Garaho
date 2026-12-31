@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="clock_metrics_section">Status metrics</string>
+    <string name="clock_metrics_brightness">Brightness</string>
+    <string name="clock_metrics_volume">Volume</string>
+    <string name="clock_metrics_battery">Battery</string>
+    <string name="clock_metrics_kind">Metric</string>
+    <string name="clock_metrics_kinds">Brightness,Volume,Battery</string>
+    <string name="clock_metrics_display">Display</string>
+    <string name="clock_metrics_displays">Text,Ring,Ring + label</string>
+    <string name="clock_metrics_ring_width">Ring thickness</string>
+    <string name="clock_metrics_hint">New blocks for brightness, volume and battery are added from the add button. They refresh about once a second. Text mode uses every normal block control; ring modes also use position, size, colour, opacity, rotation and ring thickness.</string>
+</resources>

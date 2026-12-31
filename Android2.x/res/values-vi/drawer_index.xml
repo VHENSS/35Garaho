@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="drawer_all_colors">Tất cả màu</string>
+    <string name="drawer_color_red">Đỏ</string>
+    <string name="drawer_color_orange">Cam</string>
+    <string name="drawer_color_yellow">Vàng</string>
+    <string name="drawer_color_lime">Chanh</string>
+    <string name="drawer_color_green">Xanh lá</string>
+    <string name="drawer_color_mint">Bạc hà</string>
+    <string name="drawer_color_cyan">Xanh lơ</string>
+    <string name="drawer_color_sky">Xanh trời</string>
+    <string name="drawer_color_blue">Xanh dương</string>
+    <string name="drawer_color_violet">Tím hoa cà</string>
+    <string name="drawer_color_purple">Tím</string>
+    <string name="drawer_color_rose">Hồng</string>
+    <string name="drawer_color_dark">Tối</string>
+    <string name="drawer_color_gray">Xám</string>
+    <string name="drawer_color_white">Trắng</string>
+    <string name="drawer_color_other">Khác</string>
+</resources>

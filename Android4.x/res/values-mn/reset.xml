@@ -1,0 +1,17 @@
+<resources>
+    <string name="reset_default">Анхны утгыг сэргээх</string>
+    <string name="reset_all">Бүх дэлгэцийн тохиргоо</string>
+    <string name="reset_shadow">Сүүдэр ба гэрэлтэл</string>
+    <string name="reset_grid">Зөвхөн тор ба зай</string>
+    <string name="reset_question">Энэ хэсгийн анхны утгыг сэргээх уу? Бусад тохиргоо хэвээр үлдэнэ.</string>
+    <string name="reset_warning">Хоёр дэлгэц, гадаад төрх, шүүгээ, анимаци, хэл, виджетийн тохиргоог бүгдийг сэргээх үү? Нуугдсан апп, нэрийн уншилт, импортолсон файл, цаг агаарын өгөгдөл, зөвшөөрлийг хэвээр үлдээнэ.</string>
+    <string name="reset_layout_warn">Хоёр дэлгэцийн горимын тор, зай, хавтангуудыг сэргээх үү? Нуугдсан аппууд нуугдсан хэвээр үлдэнэ.</string>
+    <string name="reset_light_warn">Сүүдэр, гэрэлтэл, гэрэлтүүлэг, даралтын гүнийг сэргээх үү? Өнгө, булан, байрлал өөрчлөгдөхгүй.</string>
+    <string name="reset_drawer_warn">Шүүгээний горим, өөрийн байрлал, зай, товчлол, нээгдэх анимацийг сэргээх үү?</string>
+    <string name="neo_shadow">Сүүдрийн эрчим</string>
+    <string name="neo_gloss">Гэрэлтлийн эрчим</string>
+    <string name="neo_custom">Өөрийн</string>
+    <string name="reset_theme">Загварын анхны утгыг сэргээх</string>
+    <string name="reset_lights">Сүүдэр ба гэрэлтлийн анхны утгыг сэргээх</string>
+    <string name="reset_board">Хоёр дэлгэцийн байрлалыг сэргээх</string>
+</resources>

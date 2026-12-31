@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="detail_month_fmt">‹ %1$s ›   (* / #)</string>
+    <string name="detail_today">Today</string>
+    <string name="detail_tomorrow">Tomorrow</string>
+    <string name="detail_yesterday">Yesterday</string>
+    <string name="detail_in_days">In %1$d days</string>
+    <string name="detail_days_ago">%1$d days ago</string>
+    <string name="detail_agenda">Agenda</string>
+    <string name="detail_view_agenda">View day agenda</string>
+    <string name="detail_refresh">Refresh agenda</string>
+    <string name="detail_no_events">No events</string>
+    <string name="detail_empty_hint">Left softkey: System Calendar</string>
+    <string name="detail_all_day">All day</string>
+    <string name="detail_prev_month">* Prev month</string>
+    <string name="detail_next_month"># Next month</string>
+    <string name="detail_system_calendar">System Calendar</string>
+    <string name="detail_back">Back</string>
+</resources>

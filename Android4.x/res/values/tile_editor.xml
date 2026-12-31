@@ -1,0 +1,13 @@
+<resources>
+    <string name="tile_layout_editor">Rectangular tile layout</string>
+    <string name="tile_layout_2x1">2 × 1 software tile</string>
+    <string name="tile_layout_4x2">4 × 2 software tile</string>
+    <string name="tile_layout_1x2">1 × 2 software tile</string>
+    <string name="tile_layout_2x4">2 × 4 software tile</string>
+    <string name="tile_layout_guidance">Drag the icon or label to snap to the grid.</string>
+    <string name="tile_layout_elements">Icon,Label</string>
+    <string name="tile_layout_show_icon">Show icon</string>
+    <string name="tile_layout_show_label">Show label</string>
+    <string name="tile_layout_max_lines">Max lines</string>
+    <string name="tile_layout_global_hidden">Global \"Hide app names\" is on; desktop labels stay hidden while icon placement still applies.</string>
+</resources>

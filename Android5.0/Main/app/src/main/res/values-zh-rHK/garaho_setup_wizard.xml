@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="wiz2_title_mode">歡迎使用 35Garaho</string>
+    <string name="wiz2_lead_mode">選擇開始方式。之後可以隨時微調所有選項。</string>
+    <string name="wiz2_title_keys">裝置與按鍵</string>
+    <string name="wiz2_lead_keys">選擇這台裝置的操作方式。預設設定適合大多數摺疊手機。</string>
+    <string name="wiz2_title_home">主畫面配置</string>
+    <string name="wiz2_lead_home">選擇適合你按鍵習慣的磁貼格線。</string>
+    <string name="wiz2_title_tiles">磁貼樣式</string>
+    <string name="wiz2_lead_tiles">選擇磁貼背景的顯示程度。</string>
+    <string name="wiz2_title_launcher">預設主畫面應用程式</string>
+    <string name="wiz2_title_permissions">權限</string>
+    <string name="wiz2_title_demo">試試按鍵</string>
+    <string name="wiz2_lead_demo">按方向鍵和 OK，看看它們的回應。</string>
+    <string name="wiz2_title_ready">準備就緒</string>
+    <string name="wiz2_lead_ready">全部設定完成。之後可在「設定」中隨時變更。</string>
+    <string name="wiz2_lead_language">選擇 35Garaho 的介面語言，之後可以變更。</string>
+    <string name="wiz2_back">返回</string>
+    <string name="wiz2_continue">繼續</string>
+    <string name="wiz2_start">開始使用 35Garaho</string>
+    <string name="wiz2_section_device">裝置</string>
+    <string name="wiz2_section_keys">按鍵</string>
+    <string name="wiz2_section_profile">鍵值對應</string>
+    <string name="wiz2_softkey_layout">軟鍵排列</string>
+    <string name="wiz2_key_learning">引導按鍵學習</string>
+    <string name="wiz2_key_learning_detail">依序學習左上、右上、左下、右下與清除鍵。</string>
+    <string name="wiz2_continue_home">繼續：主畫面配置</string>
+    <string name="wiz2_language_keep">維持目前語言</string>
+    <string name="wiz2_language_change">變更語言</string>
+    <string name="wiz2_demo_pressed">已按鍵</string>
+    <string name="wiz2_demo_waiting">等待按鍵…</string>
+    <string name="wiz2_demo_try_ok">試按 OK</string>
+</resources>

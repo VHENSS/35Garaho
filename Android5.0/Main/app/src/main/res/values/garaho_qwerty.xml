@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="qwerty_title">QWERTY shortcuts</string>
+    <string name="qwerty_subtitle">Hold a letter or digit on Home to open an app or run an action.</string>
+    <string name="qwerty_section_general">Shortcut settings</string>
+    <string name="qwerty_enable">Long-press shortcuts</string>
+    <string name="qwerty_value_on">On</string>
+    <string name="qwerty_value_off">Off</string>
+    <string name="qwerty_value_on_default">On · preset default</string>
+    <string name="qwerty_value_off_default">Off · preset default</string>
+    <string name="qwerty_threshold">Long-press duration</string>
+    <string name="qwerty_value_ms">%1$d ms</string>
+    <string name="qwerty_drawer_search">Drawer type-to-search</string>
+    <string name="qwerty_drawer_search_note">Type a letter or digit in the App Drawer to search at once. Backspace deletes, then exits; Esc exits.</string>
+    <string name="qwerty_section_bindings">Key → shortcut</string>
+    <string name="qwerty_add_binding">Add binding</string>
+    <string name="qwerty_no_bindings">No shortcuts bound yet.</string>
+    <string name="qwerty_main_note">A key can hold one shortcut. Choosing a bound key again replaces its target.</string>
+    <string name="qwerty_binding_value">%1$s → %2$s</string>
+    <string name="qwerty_key_picker_title">Choose a key</string>
+    <string name="qwerty_key_picker_hint">A–Z and 0–9. Keys marked • already have a shortcut; choosing one edits it.</string>
+    <string name="qwerty_key_reserved">Reserved by single-key navigation</string>
+    <string name="qwerty_key_replace_hint">%1$s is already bound to %2$s. Choosing a new target replaces it.</string>
+    <string name="qwerty_target_title">Choose a target</string>
+    <string name="qwerty_target_hint">Pick an action or an installed app for this key.</string>
+    <string name="qwerty_section_actions">Actions</string>
+    <string name="qwerty_section_apps">Apps</string>
+    <string name="qwerty_action_pick_app">Choose an app…</string>
+    <string name="qwerty_action_clear">Remove this binding</string>
+    <string name="qwerty_app_picker_title">Choose an app</string>
+    <string name="qwerty_app_picker_hint">Installed apps. Selecting one binds it to this key.</string>
+    <string name="qwerty_app_picker_empty">No launchable apps found.</string>
+    <string name="qwerty_action_control_center">Control Center</string>
+    <string name="qwerty_action_notifications">Notifications</string>
+    <string name="qwerty_action_settings">Settings</string>
+    <string name="qwerty_action_wifi">Wi-Fi</string>
+    <string name="qwerty_action_bluetooth">Bluetooth</string>
+    <string name="qwerty_action_flashlight">Flashlight</string>
+    <string name="qwerty_action_mute">Mute</string>
+    <string name="qwerty_action_lock_screen">Lock screen</string>
+    <string name="qwerty_action_drawer">App drawer</string>
+    <string name="qwerty_action_search">App search</string>
+    <string name="qwerty_soft_close">Close</string>
+    <string name="qwerty_soft_select">Select</string>
+    <string name="qwerty_soft_back">Back</string>
+    <string name="qwerty_soft_cancel">Cancel</string>
+</resources>

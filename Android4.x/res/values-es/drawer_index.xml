@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="drawer_all_colors">Todos los colores</string>
+    <string name="drawer_color_red">Rojo</string>
+    <string name="drawer_color_orange">Naranja</string>
+    <string name="drawer_color_yellow">Amarillo</string>
+    <string name="drawer_color_lime">Lima</string>
+    <string name="drawer_color_green">Verde</string>
+    <string name="drawer_color_mint">Menta</string>
+    <string name="drawer_color_cyan">Cian</string>
+    <string name="drawer_color_sky">Cielo</string>
+    <string name="drawer_color_blue">Azul</string>
+    <string name="drawer_color_violet">Violeta</string>
+    <string name="drawer_color_purple">Púrpura</string>
+    <string name="drawer_color_rose">Rosa</string>
+    <string name="drawer_color_dark">Oscuro</string>
+    <string name="drawer_color_gray">Gris</string>
+    <string name="drawer_color_white">Blanco</string>
+    <string name="drawer_color_other">Otro</string>
+</resources>

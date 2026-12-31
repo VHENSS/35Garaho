@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="widget_parts_title">ئېلېمېنتلار ۋە ئورۇنلار</string>
+    <string name="widget_parts_dx">توغرا يۆنىلىش چەتنىشى</string>
+    <string name="widget_parts_dy">تىك يۆنىلىش چەتنىشى</string>
+    <string name="widget_parts_text_size">تېكىست چوڭلۇقى</string>
+    <string name="widget_parts_reset">بۇ ئېلېمېنتنى قايتا تەڭشەش</string>
+    <string name="widget_parts_reset_done">ئېلېمېنت ئورۇنلاشتۇرمىسى قايتا تەڭشەلدى</string>
+    <string name="widget_parts_icon">سىنبەلگە</string>
+    <string name="widget_parts_cover">مۇقاۋا رەسىمى</string>
+    <string name="widget_parts_prev">ئالدىنقى كۇنۇپكا</string>
+    <string name="widget_parts_play">قويۇش / توختىتىش</string>
+    <string name="widget_parts_next">كېيىنكى كۇنۇپكا</string>
+    <string name="widget_parts_bright_down">يورۇقلۇقنى تۆۋەنلىتىش</string>
+    <string name="widget_parts_bright_up">يورۇقلۇقنى ئاشۇرۇش</string>
+    <string name="widget_parts_vol_down">ئاۋازنى تۆۋەنلىتىش</string>
+    <string name="widget_parts_vol_up">ئاۋازنى ئاشۇرۇش</string>
+    <string name="widget_parts_mute">ئاۋازسىزلاشتۇرۇش / ئاۋازنى ئېچىش</string>
+    <string name="widget_parts_forecast">ئالدىن مۆلچەر</string>
+</resources>

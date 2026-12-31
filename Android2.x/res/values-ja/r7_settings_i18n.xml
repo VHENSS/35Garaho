@@ -1,0 +1,205 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+<string name="r7_35garaho_settings" formatted="false">35Garaho 設定</string>
+
+<string name="r7_64_local_presets" formatted="false">ローカルプリセット 64 件</string>
+
+<string name="r7_app_drawer" formatted="false">アプリ一覧</string>
+
+<string name="r7_app_open_close_motion_mask_color" formatted="false">アプリ開閉モーションとマスク色</string>
+
+<string name="r7_appearance_theme" formatted="false">外観とテーマ</string>
+
+<string name="r7_apply_preset_3x4_app_first" formatted="false">プリセット適用：3×4 アプリ優先</string>
+
+<string name="r7_apply_preset_3x4_clock_first" formatted="false">プリセット適用：3×4 時計優先</string>
+
+<string name="r7_apply_preset_minimal_transparent" formatted="false">プリセット適用：ミニマル透明</string>
+
+<string name="r7_back" formatted="false">戻る</string>
+
+<string name="r7_backup_language" formatted="false">バックアップと言語</string>
+
+<string name="r7_backup_migration_presets" formatted="false">バックアップ・移行・プリセット</string>
+
+<string name="r7_classic_settings_panel_language_more" formatted="false">クラシック設定パネル（言語など）</string>
+
+<string name="r7_clock_layout_editor" formatted="false">時計レイアウトエディター</string>
+
+<string name="r7_columns_1_8" formatted="false">列数（1–8）</string>
+
+<string name="r7_combo" formatted="false">組み合わせ（* + #）</string>
+
+<string name="r7_control_center" formatted="false">コントロールセンター</string>
+
+<string name="r7_default_view" formatted="false">既定の表示</string>
+
+<string name="r7_desktop_layout" formatted="false">ホームレイアウト</string>
+
+<string name="r7_digit_direct_launch" formatted="false">数字キーで直接起動</string>
+
+<string name="r7_disable_all_animations" formatted="false">すべてのアニメーションを無効化</string>
+
+<string name="r7_disable_window_rounded_corners_legacy" formatted="false">ウィンドウの角丸を無効化（互換）</string>
+
+<string name="r7_double_ok" formatted="false">決定キー 2 回押し</string>
+
+<string name="r7_dual" formatted="false">2個</string>
+
+<string name="r7_dynamic_color" formatted="false">ダイナミックカラー</string>
+
+<string name="r7_enable_keypad_lock_screen_non_security" formatted="false">キーパッドロック画面を有効化（セキュリティ保護なし）</string>
+
+<string name="r7_flat" formatted="false">フラット</string>
+
+<string name="r7_focus_navigation" formatted="false">フォーカスとナビゲーション</string>
+
+<string name="r7_focus_navigation_2" formatted="false">フォーカスとナビゲーション</string>
+
+<string name="r7_focus_color" formatted="false">フォーカス色</string>
+
+<string name="r7_focus_color_rgb_hex" formatted="false">フォーカス色（RGB/Hex）</string>
+
+<string name="r7_focus_style_navigation" formatted="false">フォーカススタイルとナビゲーション</string>
+
+<string name="r7_focus_style_0_7" formatted="false">フォーカススタイル（0–7）</string>
+
+<string name="r7_focus_style" formatted="false">フォーカススタイル</string>
+
+<string name="r7_follow_system" formatted="false">システムに従う</string>
+
+<string name="r7_glass" formatted="false">ガラス</string>
+
+<string name="r7_grid" formatted="false">グリッド</string>
+
+<string name="r7_grid_presets" formatted="false">グリッドとプリセット</string>
+
+<string name="r7_grid_columns" formatted="false">グリッド列数</string>
+
+<string name="r7_hidden" formatted="false">非表示</string>
+
+<string name="r7_hidden_apps_manager" formatted="false">非表示アプリ管理</string>
+
+<string name="r7_hide_all_icons_text_only" formatted="false">全アイコンを隠す（文字のみ）</string>
+
+<string name="r7_hide_ui_full_screen_live_preview" formatted="false">UI非表示の全画面プレビュー</string>
+
+<string name="r7_icon_label_opacity" formatted="false">アイコンと文字の不透明度</string>
+
+<string name="r7_icon_pack_shapes" formatted="false">アイコンパックと形状</string>
+
+<string name="r7_jp_gojuon_mode_0_2" formatted="false">日本語の並び順（0–2）</string>
+
+<string name="r7_keypad_unlock_method" formatted="false">ロック解除方式</string>
+
+<string name="r7_keys_interaction" formatted="false">キーと操作</string>
+
+<string name="r7_keys_softkeys" formatted="false">キーとソフトキー</string>
+
+<string name="r7_landscape" formatted="false">横向き</string>
+
+<string name="r7_layout" formatted="false">レイアウト</string>
+
+<string name="r7_learn_left_bottom_softkey" formatted="false">キー学習：左下ソフトキー</string>
+
+<string name="r7_learn_right_bottom_softkey" formatted="false">キー学習：右下ソフトキー</string>
+
+<string name="r7_list" formatted="false">リスト</string>
+
+<string name="r7_live_preview" formatted="false">ライブプレビュー</string>
+
+<string name="r7_lock_screen_wizard" formatted="false">ロック画面とセットアップ</string>
+
+<string name="r7_long_ok" formatted="false">決定キー長押し</string>
+
+<string name="r7_low_perf" formatted="false">省電力</string>
+
+<string name="r7_low_spec_performance_mode" formatted="false">低スペック向け性能モード</string>
+
+<string name="r7_modern" formatted="false">モダン</string>
+
+<string name="r7_motion_smoothness" formatted="false">モーションと滑らかさ</string>
+
+<string name="r7_notifications_controls_lock_screen" formatted="false">通知・コントロール・ロック画面</string>
+
+<string name="r7_numeric_keys_status_bar" formatted="false">数字キーとステータスバー</string>
+
+<string name="r7_oem_key_profile_4" formatted="false">機種別キー設定（4 種類）</string>
+
+<string name="r7_off" formatted="false">オフ</string>
+
+<string name="r7_ok_l_r" formatted="false">OK / 左右</string>
+
+<string name="r7_on" formatted="false">オン</string>
+
+<string name="r7_opacity" formatted="false">不透明度</string>
+
+<string name="r7_open_full_screen_control_center" formatted="false">全画面コントロールセンターを開く</string>
+
+<string name="r7_open_live_key_tester" formatted="false">リアルタイムキーテストを開く</string>
+
+<string name="r7_permissions_diagnostics" formatted="false">権限と診断</string>
+
+<string name="r7_portrait" formatted="false">縦向き</string>
+
+<string name="r7_quad" formatted="false">4個</string>
+
+<string name="r7_quick_live_preview" formatted="false">クイック全画面プレビュー</string>
+
+<string name="r7_re_run_8_step_setup_wizard" formatted="false">8 ステップの設定ウィザードを再実行</string>
+
+<string name="r7_relief" formatted="false">立体感</string>
+
+<string name="r7_reset" formatted="false">リセット</string>
+
+<string name="r7_reset_all_settings" formatted="false">すべての設定をリセット</string>
+
+<string name="r7_reset_key_defaults" formatted="false">キー設定をリセット</string>
+
+<string name="r7_rows_1_8" formatted="false">行数（1–8）</string>
+
+<string name="r7_screen_orientation_portrait_default" formatted="false">画面の向き（既定：縦向き）</string>
+
+<string name="r7_show_numeric_badges" formatted="false">数字バッジを表示</string>
+
+<string name="r7_softkey_bar_mode" formatted="false">ソフトキーバーモード</string>
+<string name="r7_softkey_auto_hide_idle" formatted="false">無操作時に下バーを自動で隠す</string>
+
+<string name="r7_sorting" formatted="false">並び順</string>
+
+<string name="r7_standard" formatted="false">標準</string>
+
+<string name="r7_style" formatted="false">スタイル </string>
+
+<string name="r7_swap_status_bar_short_long_ok" formatted="false">ステータスバーの OK 短押し/長押しを入れ替え</string>
+
+<string name="r7_system_permissions" formatted="false">システムと権限</string>
+
+<string name="r7_system_language_backup" formatted="false">システム・言語・バックアップ</string>
+
+<string name="r7_text_icons" formatted="false">文字とアイコン</string>
+
+<string name="r7_text_shadow" formatted="false">文字の影</string>
+
+<string name="r7_text_stroke" formatted="false">文字の縁取り</string>
+
+<string name="r7_theme" formatted="false">テーマ</string>
+
+<string name="r7_theme_icons" formatted="false">テーマとアイコン</string>
+
+<string name="r7_theme_material_wallpaper" formatted="false">テーマ素材と壁紙</string>
+
+<string name="r7_tile_background_opacity_0_transparent" formatted="false">タイル背景の不透明度（0%＝透明）</string>
+
+<string name="r7_tile_transparency_3_layer_style" formatted="false">タイルの透明度と3レイヤースタイル</string>
+
+<string name="r7_tiles_corners" formatted="false">タイルと角丸</string>
+
+<string name="r7_undo" formatted="false">元に戻す</string>
+
+<string name="r7_undone" formatted="false">元に戻しました</string>
+
+<string name="r7_weather_location_source_6_sources" formatted="false">天気の地点と取得元（6 種）</string>
+
+<string name="r7_widgets_tiles" formatted="false">ホームウィジェット</string>
+</resources>

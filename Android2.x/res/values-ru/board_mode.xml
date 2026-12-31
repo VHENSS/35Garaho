@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="board_mode">Режим рабочего стола</string>
+    <string name="board_regular">Обычный</string>
+    <string name="board_infinite">Бесконечное пространство</string>
+    <string name="board_regular_hint">Горизонтальная прокрутка с отскоком только слева и справа.</string>
+    <string name="board_space_hint">От левого верхнего угла можно двигаться вправо и вниз. Привязка страниц действует по обеим осям. Отключите её для свободного перемещения. Быстрые жесты и автозаполнение приостановлены. Удерживайте пустое место, чтобы открыть настройки или выбрать домашнюю область. Затем можно двигаться во все стороны и вернуться кнопкой «Домой».</string>
+    <string name="board_set_space_home">Сделать текущую область домашней</string>
+    <string name="board_reset_space_home">Сбросить домашнюю область</string>
+    <string name="board_reset_space_confirm">Вернуться в левый верхний угол и восстановить исходные границы прокрутки?</string>
+    <string name="board_space_home_saved">Домашняя область сохранена</string>
+    <string name="board_space_home_reset">Исходная область восстановлена</string>
+    <string name="board_choose_space_home">Выбрать домашнюю область</string>
+    <string name="board_space_home_hint">Перемещайте сетку под неподвижной рамкой. Подтвердите выбор, чтобы расширить стол во все стороны.</string>
+    <string name="board_go_space_home">Домой</string>
+    <string name="board_space_home_invalid">В области должна быть хотя бы одна плитка. Передвиньте рамку так, чтобы её края не пересекали плитки.</string>
+    <string name="board_custom_home">Своя домашняя область</string>
+    <string name="board_home_x">Начальный столбец (X)</string>
+    <string name="board_home_y">Начальная строка (Y)</string>
+    <string name="board_space_gestures">В бесконечном пространстве отключены быстрые жесты вверх, вниз и от правого края. Для списка приложений нажмите плитку меню. Для настроек удерживайте пустое место. В обычном режиме прежние настройки жестов восстанавливаются.</string>
+</resources>

@@ -1,0 +1,7 @@
+<resources>
+    <string name="z_tile_opacity">كاتەكچە تۇتۇقلۇقى</string>
+    <string name="z_tile_opacity_following">ئومۇمىي تۇتۇقلۇققا ئەگىشىۋاتىدۇ (%1$d%%)</string>
+    <string name="z_tile_opacity_value">ئىختىيارىي تۇتۇقلۇق: %1$d%%</string>
+    <string name="z_tile_opacity_hint">ئۆز تۇتۇقلۇقى بار كاتەكچە كېيىن ئومۇمىي سىيرىغۇچتا بولغان ئۆزگىرىشلەرگە پەرۋا قىلمايدۇ. ئۇنى ئورتاق قىممەتكە قايتۇرۇش ئۈچۈن “ئومۇمىي تۇتۇقلۇققا ئەگىشىش” نى ئىشلىتىڭ.</string>
+    <string name="z_follow_global">ئومۇمىي تۇتۇقلۇققا ئەگىشىش</string>
+</resources>

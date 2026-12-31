@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="wle_whole">ウィジェット全体</string>
+    <string name="wle_reset_layout">レイアウトをリセット</string>
+    <string name="wle_reset_done">レイアウトをリセットしました</string>
+</resources>

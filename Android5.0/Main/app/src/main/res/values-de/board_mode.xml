@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="board_mode">Startbildschirm-Modus</string>
+    <string name="board_infinite">Unendlicher Raum</string>
+    <string name="board_set_space_home">Aktuellen Ausschnitt als Startbereich festlegen</string>
+    <string name="board_space_home_saved">Startbereich gespeichert</string>
+    <string name="board_choose_space_home">Startbereich wählen</string>
+    <string name="board_space_home_hint">Verschieben Sie das Raster unter dem festen Rahmen. Nach Bestätigung können Sie in alle Richtungen erweitern.</string>
+    <string name="board_go_space_home">Zum Startbereich</string>
+    <string name="board_space_home_invalid">Wählen Sie mindestens eine ganze Kachel aus. Verschieben Sie den Rahmen so, dass kein Rand eine Kachel schneidet.</string>
+    <string name="board_custom_home">Eigener Startbereich</string>
+    <string name="board_home_x">Startspalte (X)</string>
+    <string name="board_home_y">Startzeile (Y)</string>
+</resources>

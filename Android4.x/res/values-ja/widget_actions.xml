@@ -1,0 +1,5 @@
+<resources>
+    <string name="z_widget_edit">ウィジェットを編集</string>
+    <string name="z_widget_delete">ウィジェットを削除</string>
+    <string name="z_pinned">ホームに追加しました</string>
+</resources>

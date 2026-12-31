@@ -1,0 +1,11 @@
+<resources>
+    <string name="dialog_radius_heading">Bán kính góc hộp thoại</string>
+    <string name="dialog_radius_hint">Đặt góc ngoài của các hộp thoại cài đặt. Độc lập dùng thanh trượt bên dưới; Theo góc ô dùng góc ô của chủ đề đang bật; Theo biểu tượng dùng giá trị góc biểu tượng tùy chỉnh làm dp. Các thẻ bên trong giữ góc nhỏ của chúng, và hộp thoại giới hạn giá trị quá lớn ở 96 dp.</string>
+    <string name="dialog_radius_mode_independent">Độc lập</string>
+    <string name="dialog_radius_mode_tile">Theo góc ô</string>
+    <string name="dialog_radius_mode_icon">Theo góc biểu tượng</string>
+    <string name="dialog_radius_slider">Bán kính góc</string>
+    <string name="dialog_radius_following">Góc hộp thoại hiện tại: %1$d dp</string>
+    <string name="dialog_corners_disable">Tắt bo góc cửa sổ</string>
+    <string name="dialog_corners_disable_hint">Dùng góc vuông cho hộp thoại và bảng cài đặt</string>
+</resources>

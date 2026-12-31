@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="we_hide_element">Masquer l’élément</string>
+    <string name="we_show_element">Afficher l’élément</string>
+    <string name="we_add_element">Ajouter un élément</string>
+    <string name="we_restore_defaults">Restaurer les éléments par défaut</string>
+    <string name="we_element_time">Heures et minutes</string>
+    <string name="we_element_seconds">Secondes</string>
+    <string name="we_element_ampm">AM/PM</string>
+    <string name="we_element_date">Date</string>
+    <string name="we_element_weekday">Jour de la semaine</string>
+    <string name="we_element_year">Année</string>
+    <string name="we_element_full_date">Date complète</string>
+    <string name="we_element_custom">Texte personnalisé</string>
+    <string name="we_hidden_element_fmt">%1$s (masqué)</string>
+    <string name="we_add_element_hint">Choisissez un élément masqué pour le restaurer avec sa position et son style enregistrés, ou ajoutez un nouvel élément.</string>
+    <string name="we_elements_all_present">Tous les éléments sont déjà affichés.</string>
+    <string name="we_elements_title">Éléments</string>
+    <string name="we_elements_hint">Les éléments peuvent être masqués puis restaurés sans perdre leur position. Les modifications s’appliquent immédiatement.</string>
+    <string name="we_restore_defaults_msg">Affiche les éléments par défaut et masque les autres. Les éléments masqués, leur position et leur style sont conservés ; vous pouvez annuler.</string>
+    <string name="we_toast_element_hidden">Élément masqué — sa position et son style sont conservés. Restaurez-le depuis Ajouter un élément.</string>
+    <string name="we_toast_element_restored">Élément restauré</string>
+    <string name="we_toast_element_added">Élément ajouté</string>
+    <string name="we_toast_defaults_restored">Éléments par défaut restaurés — vous pouvez annuler</string>
+    <string name="we_toast_defaults_unchanged">Les éléments par défaut sont déjà affichés</string>
+    <string name="we_toast_last_visible">Au moins un élément doit rester visible</string>
+</resources>

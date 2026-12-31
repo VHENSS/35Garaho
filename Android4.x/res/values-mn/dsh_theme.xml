@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="dsh_v_modern">Орчин үеийн</string>
+    <string name="dsh_text_color">Үндсэн дэлгэцийн текстийн өнгө</string>
+    <string name="dsh_text_theme_default">Сэдвийн өгөгдмөл</string>
+    <string name="dsh_text_custom">Өөрийн RGB</string>
+    <string name="dsh_red">Улаан</string>
+    <string name="dsh_green">Ногоон</string>
+    <string name="dsh_blue">Цэнхэр</string>
+    <string name="dsh_text_presets">Урьдчилан тохируулга</string>
+    <string name="dsh_drawer_text">Аппын жагсаалтын текстийн өнгө</string>
+    <string name="dsh_follow_home">Үндсэн дэлгэцийг дагах</string>
+    <string name="dsh_independent">Тусдаа</string>
+    <string name="dsh_modern_hint">Ханын зураг дээр тунгалаг хавтан, цэвэр фокусын цагираг.</string>
+    <string name="dsh_panel_motion">Самбарын хөдөлгөөн</string>
+    <string name="dsh_panel_open_style">Нээх хэв</string>
+    <string name="dsh_panel_close_style">Хаах хэв</string>
+    <string name="dsh_panel_instant">Шууд</string>
+    <string name="dsh_panel_slide">Доороос гулсах</string>
+    <string name="dsh_panel_fade">Бүдгэрэх</string>
+    <string name="dsh_panel_duration">Үргэлжлэх хугацаа</string>
+    <string name="dsh_panel_motion_hint">Зөвхөн дээд түвшний үндсэн самбарт; Тохиргооны дэд хуудас, сонголт шууд нээгдэнэ.</string>
+    <string name="dsh_text_hint">Автомат нь сэдвийн текстийн өнгийг хадгална. Өөрийн нь доорх RGB утгыг ашиглана.</string>
+</resources>

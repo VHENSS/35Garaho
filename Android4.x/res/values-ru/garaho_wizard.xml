@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Localized 8-step Setup Wizard strings (14 locales, shared key set). -->
+<resources>
+    <string name="wizard_title_welcome">1/8 Добро пожаловать в 35Garaho</string>
+    <string name="wizard_title_keys">2/8 Профиль OEM-клавиш и софт-клавиши</string>
+    <string name="wizard_title_grid">3/8 Сетка (3×4 по умолчанию)</string>
+    <string name="wizard_title_tiles">4/8 Стиль прозрачности плиток</string>
+    <string name="wizard_title_launcher">5/8 Домашний экран по умолчанию</string>
+    <string name="wizard_title_permissions">6/8 Необязательные разрешения</string>
+    <string name="wizard_title_guide">7/8 Краткая инструкция по клавишам</string>
+    <string name="wizard_title_complete">8/8 Настройка завершена!</string>
+    <string name="wizard_desc_welcome">Вертикальный плиточный лаунчер со 100% физической клавиатурой для раскладных телефонов Garaho. Без рекламы, офлайн-приоритет.</string>
+    <string name="wizard_desc_keys">Обнаружен профиль: %1$s. Выберите раскладку клавиш устройства или проверьте физические клавиши.</string>
+    <string name="wizard_desc_grid">Сетка 3×4 соответствует клавиатуре 1-9/*/0/# один к одному для мгновенного запуска.</string>
+    <string name="wizard_desc_tiles">Независимый фоновый слой поддерживает полностью прозрачные плитки 0% без рамок и теней.</string>
+    <string name="wizard_desc_launcher">Назначьте 35Garaho домашним экраном по умолчанию, чтобы клавиша «Домой» возвращала корректно.</string>
+    <string name="wizard_desc_permissions">Все разрешения необязательны; при отказе возможности аккуратно ограничиваются.</string>
+    <string name="wizard_desc_guide">По умолчанию: OK=Приложения, долгое OK=Настройки, Вниз=Выбор плитки, Цифры=Набор. Выбор: OK=Открыть, долгое OK=Меню.</string>
+    <string name="wizard_desc_complete">Начните пользоваться 35Garaho или импортируйте архив .vhlbackup планшета для автоматической миграции!</string>
+    <string name="wizard_profile_kyocera">KYOCERA (GRATINA / KYF42 - 4 софт-клавиши)</string>
+    <string name="wizard_profile_sharp">SHARP (AQUOS Keitai - 2 софт-клавиши)</string>
+    <string name="wizard_profile_fujitsu">FUJITSU / FCNT (2 софт-клавиши + F1–F3)</string>
+    <string name="wizard_profile_generic">Универсальная клавиатура Android</string>
+    <string name="wizard_choice_continue">Продолжить</string>
+    <string name="wizard_choice_key_tester">Открыть проверку клавиш</string>
+    <string name="wizard_grid_classic">3×4 Классическая Garaho (рекомендуется)</string>
+    <string name="wizard_grid_large">3×3 Крупные плитки</string>
+    <string name="wizard_grid_compact">4×5 Компактная</string>
+    <string name="wizard_tile_solid">Сплошная плитка (100%)</string>
+    <string name="wizard_tile_translucent">Полупрозрачная карточка (55%)</string>
+    <string name="wizard_tile_transparent">Полная прозрачность 0% (без рамки)</string>
+    <string name="wizard_choice_open_settings">Открыть системные настройки</string>
+    <string name="wizard_choice_next_step">Далее</string>
+    <string name="wizard_choice_permissions">Проверить разрешения и диагностику</string>
+    <string name="wizard_choice_got_it">Понятно → Готово</string>
+    <string name="wizard_choice_finish">Готово и войти в 35Garaho</string>
+    <string name="wizard_choice_import">Импортировать .vhlbackup (автомиграция)</string>
+    <string name="wizard_soft_skip">Пропустить</string>
+    <string name="wizard_soft_select">Выбрать</string>
+    <string name="wizard_soft_next">Далее</string>
+    <string name="wizard_soft_done">Готово</string>
+</resources>

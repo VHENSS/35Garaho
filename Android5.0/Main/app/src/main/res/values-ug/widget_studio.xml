@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="widget_studio_title">كۆرۈنۈش ۋە ئۆزئارا تەسىر</string>
+    <string name="widget_studio_open_app">ئەپنى ئېچىش</string>
+    <string name="widget_studio_scale">مەزمۇن چوڭلۇقى</string>
+    <string name="widget_studio_dx">توغرا يۆنىلىش چەتنىشى</string>
+    <string name="widget_studio_dy">تىك يۆنىلىش چەتنىشى</string>
+    <string name="widget_studio_size">كاتەكچە چوڭلۇقى</string>
+    <string name="widget_studio_chooser_title">بېسىش ھەرىكىتى · %1$s</string>
+    <string name="widget_studio_open_none">ھەرىكەت يوق</string>
+    <string name="widget_studio_no_apps">قاچىلانغان ئەپ يوق</string>
+    <string name="widget_studio_open_auto">ئاپتوماتىك · %1$s</string>
+    <string name="widget_studio_open_auto_none">ئاپتوماتىك · ماس ئەپ يوق</string>
+    <string name="widget_studio_system_alarm">سىستېما سىگنالى</string>
+    <string name="widget_studio_system_calendar">سىستېما كالېندارى</string>
+    <string name="widget_studio_system_settings">سىستېما تەڭشەكلىرى</string>
+</resources>

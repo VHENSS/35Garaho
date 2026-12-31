@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="widget_fonts_title">Polices par partie</string>
+    <string name="widget_fonts_intro">Chaque rôle de texte peut utiliser sa propre police, indépendamment de la police globale. Les parties sans remplacement suivent la police globale.</string>
+    <string name="widget_fonts_clock_note">Le texte de l\'horloge se modifie par bloc dans l\'éditeur d\'horloge (famille, graisse et taille).</string>
+    <string name="widget_fonts_calendar">Calendrier</string>
+    <string name="widget_fonts_weather">Météo</string>
+    <string name="widget_fonts_alarm">Alarme</string>
+    <string name="widget_fonts_music">Musique</string>
+    <string name="widget_fonts_cal_title">Titre</string>
+    <string name="widget_fonts_cal_weekday">Jours de la semaine</string>
+    <string name="widget_fonts_cal_day">Numéros de jour</string>
+    <string name="widget_fonts_cal_agenda">Agenda</string>
+    <string name="widget_fonts_wx_value">Température</string>
+    <string name="widget_fonts_wx_city">Lieu</string>
+    <string name="widget_fonts_wx_status">Condition / état</string>
+    <string name="widget_fonts_wx_details">Détails &amp; prévision</string>
+    <string name="widget_fonts_alarm_time">Heure</string>
+    <string name="widget_fonts_alarm_weekday">Jour de la semaine</string>
+    <string name="widget_fonts_alarm_countdown">Compte à rebours</string>
+    <string name="widget_fonts_music_caption">Légende de la musique</string>
+    <string name="widget_fonts_follow">Suivre la police globale</string>
+    <string name="widget_fonts_builtin">VHENSSans</string>
+    <string name="widget_fonts_sans">Sans empattement système</string>
+    <string name="widget_fonts_serif">Empattement système</string>
+    <string name="widget_fonts_mono">Monospace système</string>
+    <string name="widget_fonts_imported">Police importée</string>
+    <string name="widget_fonts_imported_missing">Police importée indisponible (suit la police globale)</string>
+    <string name="widget_fonts_reset">Réinitialiser toutes les polices de partie</string>
+    <string name="widget_fonts_pick">Choisir la police pour %1$s</string>
+</resources>

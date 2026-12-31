@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="qwerty_title">QWERTY تېز كۇنۇپكىلىرى</string>
+    <string name="qwerty_subtitle">باش ئېكراندا ھەرپ ياكى ساننى ئۇزۇن بېسىپ، ئەپ ئېچىڭ ياكى ھەرىكەت ئىجرا قىلىڭ.</string>
+    <string name="qwerty_section_general">تېز كۇنۇپكا تەڭشىكى</string>
+    <string name="qwerty_enable">ئۇزۇن بېسىش تېز كۇنۇپكىلىرى</string>
+    <string name="qwerty_value_on">ئوچۇق</string>
+    <string name="qwerty_value_off">تاقاق</string>
+    <string name="qwerty_value_on_default">ئوچۇق · ئالدىن بېكىتىلگەن</string>
+    <string name="qwerty_value_off_default">تاقاق · ئالدىن بېكىتىلگەن</string>
+    <string name="qwerty_threshold">ئۇزۇن بېسىش ۋاقتى</string>
+    <string name="qwerty_value_ms">%1$d مىس</string>
+    <string name="qwerty_drawer_search">تارتمىدا بىۋاسىتە ئىزدەش</string>
+    <string name="qwerty_drawer_search_note">ئەپ تارتمىسىدا ھەرپ ياكى سان يازسىڭىز دەرھال ئىزدەيدۇ. Backspace بىر ھەرپنى ئۆچۈرىدۇ، قۇرۇق بولغاندا چېكىنىدۇ؛ Esc چېكىنىدۇ.</string>
+    <string name="qwerty_section_bindings">كۇنۇپكا → تېز كۇنۇپكا</string>
+    <string name="qwerty_add_binding">باغلاش قوشۇش</string>
+    <string name="qwerty_no_bindings">تېخى تېز كۇنۇپكا باغلانمىدى.</string>
+    <string name="qwerty_main_note">بىر كۇنۇپكىغا پەقەت بىر تېز كۇنۇپكا باغلىنىدۇ. باغلانغان كۇنۇپكىنى قايتا تاللىسىڭىز نىشانى ئالمىشىدۇ.</string>
+    <string name="qwerty_binding_value">%1$s → %2$s</string>
+    <string name="qwerty_key_picker_title">كۇنۇپكا تاللاڭ</string>
+    <string name="qwerty_key_picker_hint">A–Z ۋە 0–9. • بەلگىسى بار كۇنۇپكىلار باغلانغان؛ تاللاپ تەھرىرلەڭ.</string>
+    <string name="qwerty_key_reserved">يەككە كۇنۇپكا يۆنىلىشى ئۈچۈن ساقلانغان</string>
+    <string name="qwerty_key_replace_hint">%1$s ئاللىبۇرۇن %2$s غا باغلانغان. يېڭى نىشان تاللىسىڭىز ئالمىشىدۇ.</string>
+    <string name="qwerty_target_title">نىشان تاللاڭ</string>
+    <string name="qwerty_target_hint">بۇ كۇنۇپكا ئۈچۈن ھەرىكەت ياكى قاچىلانغان ئەپ تاللاڭ.</string>
+    <string name="qwerty_section_actions">ھەرىكەتلەر</string>
+    <string name="qwerty_section_apps">ئەپلەر</string>
+    <string name="qwerty_action_pick_app">ئەپ تاللاڭ…</string>
+    <string name="qwerty_action_clear">بۇ باغلاشنى ئۆچۈرۈش</string>
+    <string name="qwerty_app_picker_title">ئەپ تاللاڭ</string>
+    <string name="qwerty_app_picker_hint">قاچىلانغان ئەپلەر. تاللىسىڭىز بۇ كۇنۇپكىغا باغلىنىدۇ.</string>
+    <string name="qwerty_app_picker_empty">ئېچىلىدىغان ئەپ تېپىلمىدى.</string>
+    <string name="qwerty_action_control_center">تىزگىن مەركىزى</string>
+    <string name="qwerty_action_notifications">ئۇقتۇرۇشلار</string>
+    <string name="qwerty_action_settings">تەڭشەك</string>
+    <string name="qwerty_action_wifi">Wi-Fi</string>
+    <string name="qwerty_action_bluetooth">Bluetooth</string>
+    <string name="qwerty_action_flashlight">توكچىراغ</string>
+    <string name="qwerty_action_mute">ئاۋازسىز</string>
+    <string name="qwerty_action_lock_screen">قۇلۇپ ئېكرانى</string>
+    <string name="qwerty_action_drawer">ئەپ تارتمىسى</string>
+    <string name="qwerty_action_search">ئەپ ئىزدەش</string>
+    <string name="qwerty_soft_close">تاقاش</string>
+    <string name="qwerty_soft_select">تاللاش</string>
+    <string name="qwerty_soft_back">قايتىش</string>
+    <string name="qwerty_soft_cancel">بىكار قىلىش</string>
+</resources>

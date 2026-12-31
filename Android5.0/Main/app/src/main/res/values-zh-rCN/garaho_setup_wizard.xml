@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="wiz2_title_mode">欢迎使用 35Garaho</string>
+    <string name="wiz2_lead_mode">选择开始方式。之后可以随时细调所有选项。</string>
+    <string name="wiz2_title_keys">设备与按键</string>
+    <string name="wiz2_lead_keys">选择这台设备的操作方式。默认设置适合大多数翻盖手机。</string>
+    <string name="wiz2_title_home">桌面布局</string>
+    <string name="wiz2_lead_home">选择适合你按键习惯的磁贴网格。</string>
+    <string name="wiz2_title_tiles">磁贴样式</string>
+    <string name="wiz2_lead_tiles">选择磁贴背景的显示程度。</string>
+    <string name="wiz2_title_launcher">默认桌面应用</string>
+    <string name="wiz2_title_permissions">权限</string>
+    <string name="wiz2_title_demo">试试按键</string>
+    <string name="wiz2_lead_demo">按方向键和 OK，看看它们的响应。</string>
+    <string name="wiz2_title_ready">准备就绪</string>
+    <string name="wiz2_lead_ready">全部设置完成。之后可在「设置」中随时更改。</string>
+    <string name="wiz2_lead_language">选择 35Garaho 的界面语言，之后可以更改。</string>
+    <string name="wiz2_back">返回</string>
+    <string name="wiz2_continue">继续</string>
+    <string name="wiz2_start">开始使用 35Garaho</string>
+    <string name="wiz2_section_device">设备</string>
+    <string name="wiz2_section_keys">按键</string>
+    <string name="wiz2_section_profile">键值方案</string>
+    <string name="wiz2_softkey_layout">软键排布</string>
+    <string name="wiz2_key_learning">引导按键学习</string>
+    <string name="wiz2_key_learning_detail">依次学习左上、右上、左下、右下与清除键。</string>
+    <string name="wiz2_continue_home">继续：桌面布局</string>
+    <string name="wiz2_language_keep">保持当前语言</string>
+    <string name="wiz2_language_change">更改语言</string>
+    <string name="wiz2_demo_pressed">已按键</string>
+    <string name="wiz2_demo_waiting">等待按键…</string>
+    <string name="wiz2_demo_try_ok">试按 OK</string>
+</resources>

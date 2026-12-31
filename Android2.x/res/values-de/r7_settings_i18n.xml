@@ -1,0 +1,205 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+<string name="r7_35garaho_settings" formatted="false">35Garaho Einstellungen</string>
+
+<string name="r7_64_local_presets" formatted="false">Lokale Layout-/Darstellungsvorlagen</string>
+
+<string name="r7_app_drawer" formatted="false">App-Liste</string>
+
+<string name="r7_app_open_close_motion_mask_color" formatted="false">App-Start-/Schließanimation</string>
+
+<string name="r7_appearance_theme" formatted="false">Darstellung &amp; Design</string>
+
+<string name="r7_apply_preset_3x4_app_first" formatted="false">Vorlage: Apps zuerst</string>
+
+<string name="r7_apply_preset_3x4_clock_first" formatted="false">Vorlage: Uhr zuerst</string>
+
+<string name="r7_apply_preset_minimal_transparent" formatted="false">Vorlage: Minimal transparent</string>
+
+<string name="r7_back" formatted="false">Zurück</string>
+
+<string name="r7_backup_language" formatted="false">Sicherung &amp; Migration</string>
+
+<string name="r7_backup_migration_presets" formatted="false">Sicherung &amp; Migration</string>
+
+<string name="r7_classic_settings_panel_language_more" formatted="false">Classic Settings Panel (Language &amp; more)</string>
+
+<string name="r7_clock_layout_editor" formatted="false">Uhr-Layout</string>
+
+<string name="r7_columns_1_8" formatted="false">Spalten (1–8)</string>
+
+<string name="r7_combo" formatted="false">Kombi (*+#)</string>
+
+<string name="r7_control_center" formatted="false">Kontrollzentrum</string>
+
+<string name="r7_default_view" formatted="false">Default View</string>
+
+<string name="r7_desktop_layout" formatted="false">Startbildschirm-Layout</string>
+
+<string name="r7_digit_direct_launch" formatted="false">Direktstart per Zifferntaste</string>
+
+<string name="r7_disable_all_animations" formatted="false">Alle Animationen deaktivieren</string>
+
+<string name="r7_disable_window_rounded_corners_legacy" formatted="false">Disable Window Rounded Corners (Legacy)</string>
+
+<string name="r7_double_ok" formatted="false">Doppelt OK</string>
+
+<string name="r7_dual" formatted="false">Dual</string>
+
+<string name="r7_dynamic_color" formatted="false">Dynamische Farbe</string>
+
+<string name="r7_enable_keypad_lock_screen_non_security" formatted="false">Tastensperre aktivieren</string>
+
+<string name="r7_flat" formatted="false">Flach</string>
+
+<string name="r7_focus_navigation" formatted="false">Fokusnavigation &amp; Verschieben</string>
+
+<string name="r7_focus_navigation_2" formatted="false">Fokusnavigation &amp; Verschieben</string>
+
+<string name="r7_focus_color" formatted="false">Fokusfarbe</string>
+
+<string name="r7_focus_color_rgb_hex" formatted="false">Fokusfarbe</string>
+
+<string name="r7_focus_style_navigation" formatted="false">Fokusstil (8)</string>
+
+<string name="r7_focus_style_0_7" formatted="false">Fokusstil (8)</string>
+
+<string name="r7_focus_style" formatted="false">Fokusstil (8)</string>
+
+<string name="r7_follow_system" formatted="false">System folgen</string>
+
+<string name="r7_glass" formatted="false">Glasmorphismus</string>
+
+<string name="r7_grid" formatted="false">Raster</string>
+
+<string name="r7_grid_presets" formatted="false">Raster-Vorlage</string>
+
+<string name="r7_grid_columns" formatted="false">Raster-Spalten (App-Liste)</string>
+
+<string name="r7_hidden" formatted="false">Ausgeblendet</string>
+
+<string name="r7_hidden_apps_manager" formatted="false">Versteckte Apps verwalten</string>
+
+<string name="r7_hide_all_icons_text_only" formatted="false">Alle App-Symbole ausblenden</string>
+
+<string name="r7_hide_ui_full_screen_live_preview" formatted="false">Vollbild-Echtzeitvorschau</string>
+
+<string name="r7_icon_label_opacity" formatted="false">Symbole &amp; Beschriftungen</string>
+
+<string name="r7_icon_pack_shapes" formatted="false">Symbolpakete, Form &amp; Größe</string>
+
+<string name="r7_jp_gojuon_mode_0_2" formatted="false">JP-Gojūon-Sortierung</string>
+
+<string name="r7_keypad_unlock_method" formatted="false">Entsperrmethode (Tasten)</string>
+
+<string name="r7_keys_interaction" formatted="false">Tasten &amp; Softkey-Leiste</string>
+
+<string name="r7_keys_softkeys" formatted="false">Tasten &amp; Softkey-Leiste</string>
+
+<string name="r7_landscape" formatted="false">Querformat</string>
+
+<string name="r7_layout" formatted="false">Layout</string>
+
+<string name="r7_learn_left_bottom_softkey" formatted="false">Lernen: Softkey unten links</string>
+
+<string name="r7_learn_right_bottom_softkey" formatted="false">Lernen: Softkey unten rechts</string>
+
+<string name="r7_list" formatted="false">Liste</string>
+
+<string name="r7_live_preview" formatted="false">Live-Vorschau</string>
+
+<string name="r7_lock_screen_wizard" formatted="false">Sperrbildschirm</string>
+
+<string name="r7_long_ok" formatted="false">Lang OK</string>
+
+<string name="r7_low_perf" formatted="false">Leicht</string>
+
+<string name="r7_low_spec_performance_mode" formatted="false">Leichtgewichts-Leistungsmodus</string>
+
+<string name="r7_modern" formatted="false">Modern</string>
+
+<string name="r7_motion_smoothness" formatted="false">Bewegung &amp; Flüssigkeit</string>
+
+<string name="r7_notifications_controls_lock_screen" formatted="false">Benachrichtigungen &amp; Steuerung</string>
+
+<string name="r7_numeric_keys_status_bar" formatted="false">Statusleiste ausblenden</string>
+
+<string name="r7_oem_key_profile_4" formatted="false">Geräte-Tastenprofil</string>
+
+<string name="r7_off" formatted="false">AUS</string>
+
+<string name="r7_ok_l_r" formatted="false">OK / L-R</string>
+
+<string name="r7_on" formatted="false">EIN</string>
+
+<string name="r7_opacity" formatted="false">Deckkraft</string>
+
+<string name="r7_open_full_screen_control_center" formatted="false">Kontrollzentrum öffnen</string>
+
+<string name="r7_open_live_key_tester" formatted="false">Echtzeit-Tastentest öffnen</string>
+
+<string name="r7_permissions_diagnostics" formatted="false">Berechtigungen &amp; Diagnose</string>
+
+<string name="r7_portrait" formatted="false">Hochformat</string>
+
+<string name="r7_quad" formatted="false">Quad</string>
+
+<string name="r7_quick_live_preview" formatted="false">Live-Vorschau</string>
+
+<string name="r7_re_run_8_step_setup_wizard" formatted="false">8-Schritte-Assistent neu starten</string>
+
+<string name="r7_relief" formatted="false">Neumorphismus</string>
+
+<string name="r7_reset" formatted="false">Zurücksetzen</string>
+
+<string name="r7_reset_all_settings" formatted="false">ALLE Einstellungen zurücksetzen</string>
+
+<string name="r7_reset_key_defaults" formatted="false">Tastenbelegung zurücksetzen</string>
+
+<string name="r7_rows_1_8" formatted="false">Zeilen / Seite (1–8)</string>
+
+<string name="r7_screen_orientation_portrait_default" formatted="false">Bildschirmausrichtung</string>
+
+<string name="r7_show_numeric_badges" formatted="false">Show Numeric Badges</string>
+
+<string name="r7_softkey_bar_mode" formatted="false">Softkey-Leistenmodus</string>
+<string name="r7_softkey_auto_hide_idle" formatted="false">Leiste bei Inaktivität ausblenden</string>
+
+<string name="r7_sorting" formatted="false">Sort.</string>
+
+<string name="r7_standard" formatted="false">Standard</string>
+
+<string name="r7_style" formatted="false">Style </string>
+
+<string name="r7_swap_status_bar_short_long_ok" formatted="false">Statusleiste OK/Lang-OK tauschen</string>
+
+<string name="r7_system_permissions" formatted="false">Berechtigungen</string>
+
+<string name="r7_system_language_backup" formatted="false">System &amp; Sicherung</string>
+
+<string name="r7_text_icons" formatted="false">Symbole &amp; Beschriftungen</string>
+
+<string name="r7_text_shadow" formatted="false">Textschatten</string>
+
+<string name="r7_text_stroke" formatted="false">Textkontur / Umriss</string>
+
+<string name="r7_theme" formatted="false">Design</string>
+
+<string name="r7_theme_icons" formatted="false">Design &amp; Akzent</string>
+
+<string name="r7_theme_material_wallpaper" formatted="false">Designmaterial &amp; Hintergrundbild</string>
+
+<string name="r7_tile_background_opacity_0_transparent" formatted="false">Kachelhintergrund &amp; Deckkraft</string>
+
+<string name="r7_tile_transparency_3_layer_style" formatted="false">Kacheldeckkraft &amp; Ebenen</string>
+
+<string name="r7_tiles_corners" formatted="false">Form &amp; Ecken</string>
+
+<string name="r7_undo" formatted="false">Rückgängig</string>
+
+<string name="r7_undone" formatted="false">Rückgängig gemacht</string>
+
+<string name="r7_weather_location_source_6_sources" formatted="false">Wetterquelle &amp; Standort</string>
+
+<string name="r7_widgets_tiles" formatted="false">Startbildschirm-Widgets</string>
+</resources>

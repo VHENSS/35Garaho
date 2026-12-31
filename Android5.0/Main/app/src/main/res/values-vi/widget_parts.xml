@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="widget_parts_title">Phần tử &amp; vị trí</string>
+    <string name="widget_parts_dx">Độ lệch ngang</string>
+    <string name="widget_parts_dy">Độ lệch dọc</string>
+    <string name="widget_parts_text_size">Cỡ chữ</string>
+    <string name="widget_parts_reset">Đặt lại phần tử này</string>
+    <string name="widget_parts_reset_done">Đã đặt lại bố cục phần tử</string>
+    <string name="widget_parts_icon">Biểu tượng</string>
+    <string name="widget_parts_cover">Ảnh bìa</string>
+    <string name="widget_parts_prev">Nút trước</string>
+    <string name="widget_parts_play">Phát / tạm dừng</string>
+    <string name="widget_parts_next">Nút tiếp</string>
+    <string name="widget_parts_bright_down">Giảm độ sáng</string>
+    <string name="widget_parts_bright_up">Tăng độ sáng</string>
+    <string name="widget_parts_vol_down">Giảm âm lượng</string>
+    <string name="widget_parts_vol_up">Tăng âm lượng</string>
+    <string name="widget_parts_mute">Tắt / bật tiếng</string>
+    <string name="widget_parts_forecast">Dự báo</string>
+</resources>

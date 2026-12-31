@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="perm_title">ئىجازەت ۋە زىيارەت</string>
+    <string name="perm_summary_counts">ئىختىيارىي ئىجازەت: %1$d / %2$d بېرىلدى</string>
+    <string name="perm_summary_all_granted">بارلىق %1$d ئىختىيارىي ئىجازەت بېرىلدى</string>
+    <string name="perm_status_denied">بېرىلمىدى</string>
+</resources>

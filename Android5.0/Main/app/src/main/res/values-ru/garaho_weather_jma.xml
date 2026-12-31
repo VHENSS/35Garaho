@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="garaho_wx_jma_attribution">出典：気象庁ホームページ (https://www.jma.go.jp/)</string>
+    <string name="garaho_wx_jma_verbatim">Прогнозы JMA передаются дословно, без изменений.</string>
+    <string name="garaho_wx_jma_source_title">Японское метеорологическое агентство (JMA)</string>
+    <string name="garaho_wx_jma_about">Для мест в Японии Японское метеорологическое агентство (JMA) — единственный разрешённый источник прогноза. Прогнозы JMA передаются с официального сайта дословно, без изменений; текущие условия, если они показаны, — отдельные официальные наблюдения AMeDAS. Прогнозы JMA охватывают только Японию.</string>
+    <string name="garaho_wx_jma_forecast_heading">Официальный текст прогноза JMA</string>
+    <string name="garaho_wx_jma_overview_heading">Официальный обзор JMA</string>
+    <string name="garaho_wx_jma_pop_heading">Вероятность осадков (официально)</string>
+    <string name="garaho_wx_jma_observation_heading">Наблюдение · 実況 (AMeDAS)</string>
+    <string name="garaho_wx_jma_issued">Выпустивший орган · время выпуска</string>
+    <string name="garaho_wx_jma_observation_temp">Температура</string>
+    <string name="garaho_wx_jma_title">Для Японии используется только JMA</string>
+    <string name="garaho_wx_jma_blocked">Для мест в Японии единственный разрешённый поставщик прогноза — Японское метеорологическое агентство (JMA). Этот поставщик не используется для Японии. Чтобы продолжить, переключитесь на JMA.</string>
+    <string name="garaho_wx_jma_switch">Переключиться на JMA</string>
+    <string name="garaho_wx_jma_change_location">Выбрать другое место</string>
+    <string name="garaho_wx_jma_japan_only">Прогнозы JMA охватывают только Японию. Выберите район прогноза JMA.</string>
+    <string name="garaho_wx_jma_required">Место в Японии · нужен прогноз JMA</string>
+    <string name="garaho_wx_jma_rate_limited">Запросы погоды приостановлены. Повторите попытку через %1$d с.</string>
+</resources>

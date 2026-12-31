@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="drawer_anim_section">アプリ一覧のアニメーション</string>
+    <string name="drawer_hide_hint">アプリ一覧の上部ヒントを表示</string>
+    <string name="drawer_open_anim">開くアニメーション</string>
+    <string name="drawer_open_anim_hint">開くときにアプリ一覧をフェードとスライドで表示します。</string>
+    <string name="drawer_close_anim">閉じるアニメーション</string>
+    <string name="drawer_close_anim_hint">ホームに戻る前にアプリ一覧をフェードアウトします。</string>
+    <string name="drawer_anim_all_off">すべての動き OFF</string>
+</resources>

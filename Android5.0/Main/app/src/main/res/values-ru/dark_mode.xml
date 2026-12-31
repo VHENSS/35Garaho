@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="v_dark_mode">Тёмная тема</string>
+    <string name="v_wall_dim">Затемнение обоев</string>
+</resources>

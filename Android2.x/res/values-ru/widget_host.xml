@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="widget_host_add">Добавить сторонний виджет</string>
+    <string name="widget_host_experimental">Сторонние виджеты можно перемещать, изменять размер и удалять как обычные плитки; кнопки внутри виджета работают. Некоторые виджеты могут отображаться некорректно.</string>
+    <string name="widget_host_failed">Не удалось добавить виджет</string>
+    <string name="widget_host_tile">Виджет приложения · %1$s</string>
+</resources>

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="softkey_bar_engine">底部軟鍵列模式</string>
+    <string name="softkey_engine_custom">軟體自繪底列（預設）</string>
+    <string name="softkey_engine_oem">融入系統原生底列</string>
+    <string name="softkey_auto_hide_sys_nav">自繪時隱藏系統導覽底列</string>
+    <string name="softkey_oem_detected">已偵測到系統原生支援：%1$s</string>
+    <string name="softkey_oem_unsupported">目前裝置不支援系統原生底列連動，已自動回復為軟體自繪底列。</string>
+    <string name="drawer_icon_size">抽屜圖示大小</string>
+    <string name="show_shortcut_indicators">顯示快捷鍵指示</string>
+</resources>

@@ -1,0 +1,5 @@
+<resources>
+    <string name="z_gestures">滑動手勢</string>
+    <string name="z_swipe_drawer">上滑開啟應用抽屜</string>
+    <string name="z_swipe_settings">下滑開啟桌面設定</string>
+</resources>

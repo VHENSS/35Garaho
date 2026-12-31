@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="softkey_bar_engine">Bottom Softkey Bar Mode</string>
+    <string name="softkey_engine_custom">App Custom Bar (default)</string>
+    <string name="softkey_engine_oem">System Native Softkey Integration</string>
+    <string name="softkey_auto_hide_sys_nav">Auto-Hide System Nav Bar</string>
+    <string name="softkey_oem_detected">OEM softkey support detected: %1$s</string>
+    <string name="softkey_oem_unsupported">This device does not support the system native softkey bar; using App Custom Bar.</string>
+    <string name="drawer_icon_size">Drawer Icon Size</string>
+    <string name="show_shortcut_indicators">Show Shortcut Key Indicators</string>
+</resources>

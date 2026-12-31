@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="widget_studio_title">Appearance &amp; interaction</string>
+    <string name="widget_studio_hint">Tune how this component draws and what a tap does. Adjustments apply live.</string>
+    <string name="widget_studio_open_app">Open app</string>
+    <string name="widget_studio_appearance">Content transform</string>
+    <string name="widget_studio_scale">Content scale</string>
+    <string name="widget_studio_dx">Horizontal offset</string>
+    <string name="widget_studio_dy">Vertical offset</string>
+    <string name="widget_studio_padding">Inner padding…</string>
+    <string name="widget_studio_size">Tile size</string>
+    <string name="widget_studio_edit_content">Edit content / buttons</string>
+    <string name="widget_studio_reset">Reset scale, offset and tap target</string>
+    <string name="widget_studio_reset_done">Component defaults restored</string>
+    <string name="widget_studio_chooser_title">Tap action · %1$s</string>
+    <string name="widget_studio_chooser_hint">Choose what a tap on this component does. Automatic recommends an installed app and falls back to a system entry.</string>
+    <string name="widget_studio_open_none">No action</string>
+    <string name="widget_studio_installed_apps">Installed apps</string>
+    <string name="widget_studio_no_apps">No installed apps available</string>
+    <string name="widget_studio_open_auto">Automatic · %1$s</string>
+    <string name="widget_studio_open_auto_none">Automatic · no matching app</string>
+    <string name="widget_studio_system_alarm">System alarm</string>
+    <string name="widget_studio_system_calendar">System calendar</string>
+    <string name="widget_studio_system_weather">Web weather search</string>
+    <string name="widget_studio_system_settings">System settings</string>
+</resources>

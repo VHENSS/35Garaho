@@ -1,0 +1,24 @@
+<resources>
+    <string name="cal_heading">كالېندار ماۋزۇسى</string>
+    <string name="cal_year">يىلنى كۆرسىتىش</string>
+    <string name="cal_month">اينى كۆرسىتىش</string>
+    <string name="cal_size">ماۋزۇ چوڭلۇقى</string>
+    <string name="cal_edge">ئورنى</string>
+    <string name="cal_edges">ئۈستى,ئاستى,سول,ئوڭ</string>
+    <string name="cal_align">توغرىلاش</string>
+    <string name="cal_aligns">سول,ئوتتۇرا,ئوڭ</string>
+    <string name="cal_offset_x">توغرا يۆنىلىش چەتنىشى</string>
+    <string name="cal_offset_y">تىك يۆنىلىش چەتنىشى</string>
+    <string name="cal_list">ۋەقە تىزىملىكىنى كۆرسىتىش</string>
+    <string name="cal_list_hint">تورغا تېخىمۇ كۆپ ئورۇن بېرىش ئۈچۈن تىزىملىكنى يوشۇرۇڭ. ۋەقە نۇقتىلىرى كۆرۈنۈپ تۇرىدۇ.</string>
+    <string name="cal_dates">ھەپتە ۋە دەم ئېلىش كۈنلىرى</string>
+    <string name="cal_preview">ئالدىن كۆرۈش چوڭلۇقى</string>
+    <string name="cal_all_off">ماۋزۇنى ئۆچۈرۈش ئۈچۈن ئىككىسىنى يوشۇرۇڭ.</string>
+    <string name="cal_events">ۋەقەلەر</string>
+    <string name="cal_wide_mode">4 × 2 مەزمۇنى</string>
+    <string name="cal_wide_calendar">پەقەت كالېندار</string>
+    <string name="cal_wide_agenda">پەقەت كۈن تەرتىپى</string>
+    <string name="cal_wide_hint">4 × 2 كالېندار ئاي تورىنى ياكى ۋەقە تىزىملىكىنى كۆرسىتىدۇ، ئىككىسىنى ھەرگىز بىللە كۆرسەتمەيدۇ. كۈن تەرتىپىنى تاللاش سىستېما ۋەقەلىرى ۋە ۋەقە تىزىملىكىنىمۇ قوزغىتىدۇ. تىزىملىك ئالماشتۇرغۇچى پەقەت كۈن تەرتىپى ھالىتىدىكى 4 × 2 ۋە 4 × 4 كە قوللىنىلىدۇ؛ 2 × 2 ئۆزگەرمەيدۇ.</string>
+    <string name="calendar_language">كالېندار تىلى</string>
+    <string name="calendar_language_follow">ئەپ تىلىگە ئەگىشىش</string>
+</resources>

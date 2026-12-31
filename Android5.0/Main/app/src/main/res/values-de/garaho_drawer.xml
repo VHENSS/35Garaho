@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="drawer_anim_section">App-Listen-Animationen</string>
+    <string name="drawer_hide_hint">Hinweis oben in der App-Liste</string>
+    <string name="drawer_open_anim">Öffnungsanimation</string>
+    <string name="drawer_open_anim_hint">Blendet die App-Liste beim Öffnen ein und schiebt sie ins Bild.</string>
+    <string name="drawer_close_anim">Schließanimation</string>
+    <string name="drawer_close_anim_hint">Blendet die App-Liste vor der Rückkehr zum Startbildschirm aus.</string>
+    <string name="drawer_anim_all_off">Alle Animationen aus</string>
+</resources>

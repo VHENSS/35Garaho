@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="we_hide_element">Элементийг нуух</string>
+    <string name="we_show_element">Элементийг харуулах</string>
+    <string name="we_add_element">Элемент нэмэх</string>
+    <string name="we_restore_defaults">Өгөгдмөл элементүүдийг сэргээх</string>
+    <string name="we_element_time">Цаг ба минут</string>
+    <string name="we_element_seconds">Секунд</string>
+    <string name="we_element_ampm">Өглөө/орой</string>
+    <string name="we_element_date">Огноо</string>
+    <string name="we_element_weekday">Гараг</string>
+    <string name="we_element_year">Он</string>
+    <string name="we_element_full_date">Бүтэн огноо</string>
+    <string name="we_element_custom">Өөрийн текст</string>
+    <string name="we_hidden_element_fmt">%1$s (нуугдсан)</string>
+    <string name="we_add_element_hint">Нуугдсан элементийг сонгож хадгалсан байрлал, загвараар нь сэргээх эсвэл шинэ элемент нэмнэ үү.</string>
+    <string name="we_elements_all_present">Бүх элемент аль хэдийн харагдаж байна.</string>
+    <string name="we_elements_title">Элементүүд</string>
+    <string name="we_elements_hint">Элементийг байрлалыг нь алдалгүй нууж, сэргээж болно. Өөрчлөлт шууд хэрэгжинэ.</string>
+    <string name="we_restore_defaults_msg">Өгөгдмөл элементүүдийг харуулж, бусад элементыг нууна. Нуугдсан элементүүд, тэдгээрийн байрлал, загвар хадгалагдаж, буцаах боломжтой.</string>
+    <string name="we_toast_element_hidden">Элементийг нуулаа — байрлал, загвар нь хадгалагдсан. «Элемент нэмэх»-ээс сэргээнэ үү.</string>
+    <string name="we_toast_element_restored">Элементийг сэргээлээ</string>
+    <string name="we_toast_element_added">Элемент нэмэгдлээ</string>
+    <string name="we_toast_defaults_restored">Өгөгдмөл элементүүдийг сэргээлээ — буцаах боломжтой</string>
+    <string name="we_toast_defaults_unchanged">Өгөгдмөл элементүүд аль хэдийн харагдаж байна</string>
+    <string name="we_toast_last_visible">Дор хаяж нэг элемент харагдах ёстой</string>
+</resources>

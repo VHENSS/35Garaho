@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Localized 8-step Setup Wizard strings (14 locales, shared key set). -->
+<resources>
+    <string name="wizard_title_welcome">1/8 欢迎使用 35Garaho</string>
+    <string name="wizard_title_keys">2/8 OEM 按键配置与软键</string>
+    <string name="wizard_title_grid">3/8 网格预设（默认 3×4）</string>
+    <string name="wizard_title_tiles">4/8 磁贴透明度样式</string>
+    <string name="wizard_title_launcher">5/8 默认桌面启动器</string>
+    <string name="wizard_title_permissions">6/8 可选权限</string>
+    <string name="wizard_title_guide">7/8 基础按键指南</string>
+    <string name="wizard_title_complete">8/8 设置完成！</string>
+    <string name="wizard_desc_welcome">专为 Garaho 翻盖手机打造的 100% 实体键盘竖屏磁贴启动器。无广告，离线优先。</string>
+    <string name="wizard_desc_keys">已检测到配置：%1$s。请选择设备键位映射，或测试实体按键。</string>
+    <string name="wizard_desc_grid">3×4 网格与键盘 1-9/*/0/# 一一对应，可即时启动。</string>
+    <string name="wizard_desc_tiles">独立背景层支持 0% 纯透明磁贴，无边框、无阴影。</string>
+    <string name="wizard_desc_launcher">将 35Garaho 设为默认桌面，让 Home 键干净地返回桌面。</string>
+    <string name="wizard_desc_permissions">所有权限均为可选；拒绝授权后功能会平稳降级。</string>
+    <string name="wizard_desc_guide">桌面默认：OK=应用抽屉，长按 OK=设置，下=选择磁贴，数字键=拨号。选中状态：OK=打开，长按 OK=菜单。</string>
+    <string name="wizard_desc_complete">开始使用 35Garaho，或导入并自动迁移平板 .vhlbackup 备份！</string>
+    <string name="wizard_profile_kyocera">KYOCERA（GRATINA / KYF42 - 四软键）</string>
+    <string name="wizard_profile_sharp">SHARP（AQUOS Keitai - 双软键）</string>
+    <string name="wizard_profile_fujitsu">FUJITSU / FCNT（双软键 + F1–F3）</string>
+    <string name="wizard_profile_generic">通用 Android 键盘</string>
+    <string name="wizard_choice_continue">继续</string>
+    <string name="wizard_choice_key_tester">打开按键测试</string>
+    <string name="wizard_grid_classic">3×4 经典 Garaho（推荐）</string>
+    <string name="wizard_grid_large">3×3 大磁贴</string>
+    <string name="wizard_grid_compact">4×5 紧凑</string>
+    <string name="wizard_tile_solid">实心磁贴（100%）</string>
+    <string name="wizard_tile_translucent">半透明卡片（55%）</string>
+    <string name="wizard_tile_transparent">纯透明 0%（无边框）</string>
+    <string name="wizard_choice_open_settings">打开系统设置</string>
+    <string name="wizard_choice_next_step">下一步</string>
+    <string name="wizard_choice_permissions">查看权限与诊断</string>
+    <string name="wizard_choice_got_it">知道了 → 完成</string>
+    <string name="wizard_choice_finish">完成并进入 35Garaho</string>
+    <string name="wizard_choice_import">导入 .vhlbackup（自动迁移）</string>
+    <string name="wizard_soft_skip">跳过</string>
+    <string name="wizard_soft_select">选择</string>
+    <string name="wizard_soft_next">下一步</string>
+    <string name="wizard_soft_done">完成</string>
+</resources>

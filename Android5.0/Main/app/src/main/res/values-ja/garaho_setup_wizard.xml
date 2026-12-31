@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="wiz2_title_mode">35Garaho へようこそ</string>
+    <string name="wiz2_lead_mode">開始方法を選びます。あとから細かく設定できます。</string>
+    <string name="wiz2_title_keys">端末とキー</string>
+    <string name="wiz2_lead_keys">この端末のキー操作を選びます。標準設定は多くのガラケーに合います。</string>
+    <string name="wiz2_title_home">ホームのレイアウト</string>
+    <string name="wiz2_lead_home">キー操作に合ったタイルのグリッドを選びます。</string>
+    <string name="wiz2_title_tiles">タイルのスタイル</string>
+    <string name="wiz2_lead_tiles">タイル背景の表示量を選びます。</string>
+    <string name="wiz2_title_launcher">既定のホームアプリ</string>
+    <string name="wiz2_title_permissions">権限</string>
+    <string name="wiz2_title_demo">キーを試す</string>
+    <string name="wiz2_lead_demo">方向キーと OK を押して、反応を確認できます。</string>
+    <string name="wiz2_title_ready">準備完了</string>
+    <string name="wiz2_lead_ready">すべて設定できました。あとから設定で変更できます。</string>
+    <string name="wiz2_lead_language">35Garaho で使う言語を選びます。あとから変更できます。</string>
+    <string name="wiz2_back">戻る</string>
+    <string name="wiz2_continue">続ける</string>
+    <string name="wiz2_start">35Garaho を使い始める</string>
+    <string name="wiz2_section_device">端末</string>
+    <string name="wiz2_section_keys">キー</string>
+    <string name="wiz2_section_profile">キー配列</string>
+    <string name="wiz2_softkey_layout">ソフトキーの配置</string>
+    <string name="wiz2_key_learning">5 キー誘導学習</string>
+    <string name="wiz2_key_learning_detail">左上・右上・左下・右下・クリアの順に学習します。</string>
+    <string name="wiz2_continue_home">次へ：ホームのレイアウト</string>
+    <string name="wiz2_language_keep">現在の言語のまま</string>
+    <string name="wiz2_language_change">言語を変更</string>
+    <string name="wiz2_demo_pressed">押したキー</string>
+    <string name="wiz2_demo_waiting">キーを押してください…</string>
+    <string name="wiz2_demo_try_ok">OK キーを試す</string>
+</resources>

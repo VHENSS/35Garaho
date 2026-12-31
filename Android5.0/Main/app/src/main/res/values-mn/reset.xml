@@ -1,0 +1,12 @@
+<resources>
+    <string name="reset_default">Анхны утгыг сэргээх</string>
+    <string name="reset_all">Бүх дэлгэцийн тохиргоо</string>
+    <string name="reset_shadow">Сүүдэр ба гэрэлтэл</string>
+    <string name="reset_grid">Зөвхөн тор ба зай</string>
+    <string name="reset_question">Энэ хэсгийн анхны утгыг сэргээх уу? Бусад тохиргоо хэвээр үлдэнэ.</string>
+    <string name="neo_shadow">Сүүдрийн эрчим</string>
+    <string name="neo_gloss">Гэрэлтлийн эрчим</string>
+    <string name="neo_custom">Өөрийн</string>
+    <string name="reset_theme">Загварын анхны утгыг сэргээх</string>
+    <string name="reset_lights">Сүүдэр ба гэрэлтлийн анхны утгыг сэргээх</string>
+</resources>

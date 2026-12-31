@@ -1,0 +1,24 @@
+<resources>
+    <string name="native_open_style">Startanimation</string>
+    <string name="native_return_style">Rückkehranimation</string>
+    <string name="native_icon_scale">Vom Symbol zoomen</string>
+    <string name="native_icon_reveal">Vom Symbol öffnen</string>
+    <string name="native_bottom">Von unten öffnen</string>
+    <string name="native_center">Aus der Mitte zoomen</string>
+    <string name="native_system">Systemstandard</string>
+    <string name="native_home_return">Nach unten gleiten</string>
+    <string name="native_task_return">Seitlich wechseln</string>
+    <string name="native_center_return">Zur Mitte verkleinern</string>
+    <string name="panel_motion_section">Einstellungen, Steuerung, Mitteilungen</string>
+    <string name="panel_open_style">Bereich öffnen</string>
+    <string name="panel_close_style">Bereich schließen</string>
+    <string name="native_bottom_slide">Von unten einschieben</string>
+    <string name="panel_slide_in">Von unten einschieben</string>
+    <string name="panel_slide_out">Nach unten ausschieben</string>
+    <string name="panel_zoom_in">Vergrößern</string>
+    <string name="panel_zoom_out">Verkleinern</string>
+    <string name="panel_fade_in">Einblenden</string>
+    <string name="panel_fade_out">Ausblenden</string>
+    <string name="panel_side_in">Von links einschieben</string>
+    <string name="panel_side_out">Nach rechts ausschieben</string>
+</resources>

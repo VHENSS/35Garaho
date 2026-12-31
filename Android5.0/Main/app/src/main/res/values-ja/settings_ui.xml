@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="settings_section_reset">リセット</string>
+    <string name="settings_theme_shape">形と角丸</string>
+    <string name="settings_theme_surface">表面</string>
+    <string name="settings_theme_lighting">立体感と光</string>
+    <string name="settings_theme_frost">すりガラスとぼかし</string>
+</resources>

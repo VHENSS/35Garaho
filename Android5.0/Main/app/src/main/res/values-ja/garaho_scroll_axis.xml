@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="scroll_axis_home_direction">ホームのスクロール方向</string>
+    <string name="scroll_axis_drawer_direction">アプリドロワーのスクロール方向</string>
+    <string name="scroll_axis_down">下方向へ無限スクロール</string>
+    <string name="scroll_axis_right">右方向へ無限スクロール</string>
+</resources>

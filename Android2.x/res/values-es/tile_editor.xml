@@ -1,0 +1,13 @@
+<resources>
+    <string name="tile_layout_editor">Diseño de mosaico rectangular</string>
+    <string name="tile_layout_2x1">Mosaico de app 2 × 1</string>
+    <string name="tile_layout_4x2">Mosaico de app 4 × 2</string>
+    <string name="tile_layout_1x2">Mosaico de app 1 × 2</string>
+    <string name="tile_layout_2x4">Mosaico de app 2 × 4</string>
+    <string name="tile_layout_guidance">Arrastra el icono o el nombre para ajustar a la cuadrícula.</string>
+    <string name="tile_layout_elements">Icono,Nombre</string>
+    <string name="tile_layout_show_icon">Mostrar icono</string>
+    <string name="tile_layout_show_label">Mostrar nombre</string>
+    <string name="tile_layout_max_lines">Líneas máx.</string>
+    <string name="tile_layout_global_hidden">Ocultar nombres globales está activo; la posición y el tamaño del icono siguen aplicándose.</string>
+</resources>

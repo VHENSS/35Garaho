@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="garaho_wx_jma_attribution">出典：気象庁ホームページ (https://www.jma.go.jp/)</string>
+    <string name="garaho_wx_jma_verbatim">기상청 예보는 원문 그대로 전달하며 수정하지 않습니다.</string>
+    <string name="garaho_wx_jma_source_title">일본 기상청(JMA)</string>
+    <string name="garaho_wx_jma_about">일본 내 위치에는 일본 기상청(JMA)만 예보 출처로 사용할 수 있습니다. 기상청 예보는 공식 웹사이트에서 수정 없이 원문 그대로 전달하며, 현재 상태를 표시할 때는 예보와 구분하여 AMeDAS 실황 관측으로 표시합니다. 기상청 예보는 일본만 대상으로 합니다.</string>
+    <string name="garaho_wx_jma_forecast_heading">기상청 예보 원문</string>
+    <string name="garaho_wx_jma_overview_heading">기상청 개황 원문</string>
+    <string name="garaho_wx_jma_pop_heading">강수 확률(기상청)</string>
+    <string name="garaho_wx_jma_observation_heading">실황 관측(実況 · アメダス)</string>
+    <string name="garaho_wx_jma_issued">발표 기관 · 발표 시각</string>
+    <string name="garaho_wx_jma_observation_temp">기온</string>
+    <string name="garaho_wx_jma_title">일본 예보는 기상청만 사용</string>
+    <string name="garaho_wx_jma_blocked">일본 내 위치에는 일본 기상청(JMA)만 예보 출처로 허용됩니다. 이 출처는 일본에 사용되지 않습니다. 계속하려면 기상청으로 전환하세요.</string>
+    <string name="garaho_wx_jma_switch">기상청으로 전환</string>
+    <string name="garaho_wx_jma_change_location">다른 위치 선택</string>
+    <string name="garaho_wx_jma_japan_only">기상청 예보는 일본만 대상으로 합니다. 기상청 예보 구역을 선택하세요.</string>
+    <string name="garaho_wx_jma_required">일본 내 위치 · 기상청 예보 필요</string>
+    <string name="garaho_wx_jma_rate_limited">날씨 요청이 일시 중지되었습니다. %1$d초 후에 다시 시도하세요.</string>
+</resources>

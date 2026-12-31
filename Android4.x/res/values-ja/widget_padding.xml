@@ -1,0 +1,7 @@
+<resources>
+    <string name="widget_padding_title">ウィジェットの内側余白</string>
+    <string name="widget_padding_hint">余白はタイル内のウィジェット内容を内側に寄せます。ウィジェットごとに設定するか、ワンタップで別ウィジェットの余白に追従させ、常に同じ余白を共有できます。</string>
+    <string name="widget_padding_independent">個別の余白</string>
+    <string name="widget_padding_follow">追従：%1$s</string>
+    <string name="widget_padding_following">「%1$s」の余白に追従しています。リアルタイムで適用されます。個別の余白を選ぶとこのウィジェット専用の値を編集できます。</string>
+</resources>

@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="wle_whole">Widget entier</string>
+    <string name="wle_reset_layout">Réinitialiser la disposition</string>
+    <string name="wle_reset_done">Disposition réinitialisée</string>
+</resources>

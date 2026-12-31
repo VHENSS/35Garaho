@@ -1,0 +1,31 @@
+<resources>
+    <string name="about_tag">物理キーで操作する、ガラホ向けの縦画面タイルホーム。</string>
+    <string name="about_intro">物理テンキー・方向キー・ソフトキーで操作する、ガラホ（フィーチャーフォン型の Android 端末）向け縦画面タイルランチャーです。既定の 3 × 4 グリッドに、時計・カレンダー・天気・アラーム・音楽・明るさと音量などのタイルを並べます。縦方向の連続スクロール、4 方向に独立した余白、横・縦の間隔、背景と前景を分けたレイヤー、画面に応じて切り替わるソフトキーバー、コントロールセンター、音楽操作画面、.vhlbackup バックアップと旧形式からの移行に対応しています。</string>
+    <string name="about_free">無料で利用できます。広告、利用状況の分析、クラッシュ報告、クラウド同期はありません。</string>
+    <string name="about_permission">プライバシーと権限</string>
+    <string name="about_calendar">カレンダーへのアクセスは、端末の予定をカレンダータイルに表示するために使います。アラームのタイルは、システムの次のアラームを読み取って時計アプリを開きます。</string>
+    <string name="about_location">任意で一度だけ取得する位置情報は、天気の地点を設定するために使います。都市の検索語は Open-Meteo に送信し、予報の更新時は、選択した地域または座標を、利用する天気サービスにだけ送信します。</string>
+    <string name="about_private">独自の URL・ヘッダー・API キーは端末内に保存します。これらは旧形式のレイアウト JSON には含まれず、詳細な .vhlbackup では機密 BYOK 項目を選択した場合にのみ含まれます。認証情報は、選択した天気サービスの接続先にだけ送信します。信頼できる HTTPS の接続先をご利用ください。</string>
+    <string name="about_music">通知へのアクセスを許可すると、音楽タイルが再生中のメディアセッションを検出し、アルバム情報や画像を表示して再生を操作できます。通知の内容は読み取りも保存もしません。</string>
+    <string name="about_controls">「システム設定の変更」を許可すると、明るさのボタンで画面の明るさを調整できます。音量のボタンは、メディア音量の調整やミュートに使います。</string>
+    <string name="about_files">フォント、壁紙、アイコン、バックアップの読み込みには、システムのファイル選択画面で選んだファイルだけを使います。アプリの名前とアイコンは端末内で読み取ります。</string>
+    <string name="about_weather">気象データ</string>
+    <string name="about_attribution">Open-Meteo のデータは CC BY 4.0 で提供され、無料 API は非商用向けです。商用利用の前に条件を確認してください。日本国内の地点では、気象庁（JMA）だけを予報の情報源として使用します。気象庁の予報は公式サイトから加工せずそのまま掲載し、現在の状況を示す場合は予報と分けてアメダスの実況を表示します。気象庁の予報は日本国内のみが対象です。出典：気象庁ホームページ (https://www.jma.go.jp/)</string>
+    <string name="about_terms">気象庁ホームページの利用規約</string>
+    <string name="about_repo">プロジェクトのリポジトリ</string>
+    <string name="about_unpublished">35Garaho は独立したプロジェクトです。ライセンスおよび再配布の条件は、同梱の LICENSE とプロジェクトのリポジトリをご確認ください。</string>
+    <string name="about_project">プロジェクトとライセンス</string>
+    <string name="about_license">プロジェクトのライセンス</string>
+    <string name="about_status">35Garaho は無料・広告なしで利用できる独立したプロジェクトです。ライセンスおよび再配布の条件は、同梱の LICENSE とプロジェクトのリポジトリをご確認ください。</string>
+    <string name="about_font">同梱の VHENSSans は作者のオリジナル書体です。著作権はソフトウェア本体とは別に作者が保持し、フォントの配布条件は同梱の LICENSE に従います。</string>
+    <string name="about_icons">サードパーティ製アイコンパックの形式に対応しています。各アイコンの著作権はそれぞれの制作者に帰属します。</string>
+    <string name="about_third">第三者のライセンス</string>
+    <string name="about_dependencies">実行時の依存関係とバージョンです。コンポーネントごとのライセンスは以下をご確認ください。</string>
+    <string name="about_independent">35Garaho は独立したプロジェクトであり、いかなる企業とも提携、後援、推奨の関係はありません。</string>
+    <string name="about_weather_disclaimer">天気データは第三者の公開ソースまたはご自身で設定したソースから取得しています。内容の正確さや網羅性、提供の継続を保証するものではありません。警報や安全に関わる判断の根拠とする場合は、必ず別の情報も確認してください。</string>
+    <string name="about_licence_apache_title">Apache ライセンス 2.0</string>
+    <string name="about_licence_unicode_title">Unicode ライセンス v3</string>
+    <string name="about_licence_unihan_title">Unicode Unihan 18.0 · Unicode ライセンス v3</string>
+    <string name="about_licence_notice_title">Unicode 読み取り NOTICE</string>
+    <string name="about_licence_summary_title">ライセンス概要</string>
+</resources>

@@ -1,0 +1,28 @@
+<resources>
+    <string name="ctrl_settings">Хөгжим ба төхөөрөмжийн удирдлага</string>
+    <string name="ctrl_album_radius">Цомгийн булангийн радиус</string>
+    <string name="ctrl_enable_media">Цомгийн мэдээллийг идэвхжүүлэх</string>
+    <string name="ctrl_media">Медиа хандалт</string>
+    <string name="ctrl_media_info">Одоогийн цомог болон цомгийн зургийг харахын тулд 35Garaho-т мэдэгдлийн хандалт олгоно уу. Зөвхөн медиа сессийг ашиглана. Мэдэгдлийн агуулгыг уншихгүй, хадгалахгүй. Тоглуулах товчнууд нь хандалтгүй ч дэмжигддэг тоглуулагч дээр ажиллана.</string>
+    <string name="ctrl_brightness">Дэлгэцийн гэрэлтүүлгийг өөрчлөх</string>
+    <string name="ctrl_brightness_info">Хоёр нарны товч нь бүх аппад дэлгэцийн гэрэлтүүлгийг тохируулна. Системийн тохиргоог өөрчлөх зөвшөөрөл нь зөвхөн эдгээр товчдод шаардлагатай. Бусад гурван товч нь медиа дууны хэмжээг өөрчилнө.</string>
+    <string name="ctrl_auto">Энэ төхөөрөмжид гэрэлтүүлгийг гараар тогтоохын тулд автомат гэрэлтүүлгийг унтраах уу?</string>
+    <string name="ctrl_idle">Хөгжим тоглохгүй байна</string>
+    <string name="ctrl_denied">Энэ удирдлагыг энэ төхөөрөмжид ашиглах боломжгүй.</string>
+    <string name="ctrl_fixed">Энэ төхөөрөмжид медиа дууны хэмжээ тогтмол байна.</string>
+    <string name="ctrl_enabled">Зөвшөөрсөн</string>
+    <string name="ctrl_level_layout">Гэрэлтүүлэг ба дууны хэмжээний байрлал</string>
+    <string name="ctrl_level_layout_row">Нэг эгнээнд жигд</string>
+    <string name="ctrl_level_layout_grid">Хоёр эгнээт тор</string>
+    <string name="ctrl_level_layout_compact">Төвд багтаасан</string>
+    <string name="ctrl_level_layout_hint">4×2 гэрэлтүүлэг ба дууны хэмжээний виджет товчнуудаа хэрхэн байрлуулахыг сонгоно уу. Дараалал нь гэрэлтүүлэг багасгах, гэрэлтүүлэг нэмэх, дуу багасгах, дуу нэмэх, дуугүй болгох гэсэн дарааллаар хэвээр байна.</string>
+    <string name="ctrl_level_buttons">Харуулах товчнууд</string>
+    <string name="ctrl_level_buttons_hint">Зөвхөн хэрэгтэй функцээ үлдээнэ үү. Дор хаяж нэг товч харагдах ёстой.</string>
+    <string name="ctrl_level_keep_one">Дор хаяж нэг товч харагдах ёстой.</string>
+    <string name="ctrl_level_bright_down">Гэрэлтүүлэг багасгах</string>
+    <string name="ctrl_level_bright_up">Гэрэлтүүлэг нэмэх</string>
+    <string name="ctrl_level_volume_down">Дуу багасгах</string>
+    <string name="ctrl_level_volume_up">Дуу нэмэх</string>
+    <string name="ctrl_level_mute">Дуугүй болгох / дуу оруулах</string>
+    <string name="ctrl_music_text">Хөгжмийн текст</string>
+</resources>

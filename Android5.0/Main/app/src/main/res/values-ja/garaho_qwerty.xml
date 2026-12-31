@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="qwerty_title">QWERTY ショートカット</string>
+    <string name="qwerty_subtitle">ホームで文字や数字を長押しすると、アプリや操作を呼び出せます。</string>
+    <string name="qwerty_section_general">ショートカット設定</string>
+    <string name="qwerty_enable">長押しショートカット</string>
+    <string name="qwerty_value_on">オン</string>
+    <string name="qwerty_value_off">オフ</string>
+    <string name="qwerty_value_on_default">オン · プリセット既定</string>
+    <string name="qwerty_value_off_default">オフ · プリセット既定</string>
+    <string name="qwerty_threshold">長押し時間</string>
+    <string name="qwerty_value_ms">%1$d ms</string>
+    <string name="qwerty_drawer_search">ドロワー即検索</string>
+    <string name="qwerty_drawer_search_note">アプリドロワーで文字や数字を入力するとすぐに検索できます。Backspace で一文字削除し、空になると終了。Esc でも終了します。</string>
+    <string name="qwerty_section_bindings">キー → ショートカット</string>
+    <string name="qwerty_add_binding">バインドを追加</string>
+    <string name="qwerty_no_bindings">ショートカットはまだありません。</string>
+    <string name="qwerty_main_note">1 つのキーに設定できるショートカットは 1 つだけです。設定済みのキーを選ぶと、その対象が置き換わります。</string>
+    <string name="qwerty_binding_value">%1$s → %2$s</string>
+    <string name="qwerty_key_picker_title">キーを選択</string>
+    <string name="qwerty_key_picker_hint">A–Z と 0–9。• の付いたキーは設定済みです。選ぶと編集できます。</string>
+    <string name="qwerty_key_reserved">単一キー操作で使用中のため予約</string>
+    <string name="qwerty_key_replace_hint">%1$s は %2$s に設定済みです。新しい対象を選ぶと置き換わります。</string>
+    <string name="qwerty_target_title">対象を選択</string>
+    <string name="qwerty_target_hint">このキーに実行する操作、またはインストール済みのアプリを選びます。</string>
+    <string name="qwerty_section_actions">操作</string>
+    <string name="qwerty_section_apps">アプリ</string>
+    <string name="qwerty_action_pick_app">アプリを選択…</string>
+    <string name="qwerty_action_clear">このバインドを削除</string>
+    <string name="qwerty_app_picker_title">アプリを選択</string>
+    <string name="qwerty_app_picker_hint">インストール済みのアプリです。選ぶとこのキーに設定されます。</string>
+    <string name="qwerty_app_picker_empty">起動できるアプリが見つかりません。</string>
+    <string name="qwerty_action_control_center">コントロールセンター</string>
+    <string name="qwerty_action_notifications">通知</string>
+    <string name="qwerty_action_settings">設定</string>
+    <string name="qwerty_action_wifi">Wi-Fi</string>
+    <string name="qwerty_action_bluetooth">Bluetooth</string>
+    <string name="qwerty_action_flashlight">ライト</string>
+    <string name="qwerty_action_mute">消音</string>
+    <string name="qwerty_action_lock_screen">ロック画面</string>
+    <string name="qwerty_action_drawer">アプリドロワー</string>
+    <string name="qwerty_action_search">アプリ検索</string>
+    <string name="qwerty_soft_close">閉じる</string>
+    <string name="qwerty_soft_select">選択</string>
+    <string name="qwerty_soft_back">戻る</string>
+    <string name="qwerty_soft_cancel">キャンセル</string>
+</resources>

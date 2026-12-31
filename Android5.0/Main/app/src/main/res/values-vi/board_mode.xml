@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="board_mode">Chế độ màn hình chính</string>
+    <string name="board_infinite">Không gian vô hạn</string>
+    <string name="board_set_space_home">Đặt vùng hiện tại làm trang chủ</string>
+    <string name="board_space_home_saved">Đã lưu vùng chính</string>
+    <string name="board_choose_space_home">Chọn vùng chính</string>
+    <string name="board_space_home_hint">Kéo lưới bên dưới khung cố định. Xác nhận để mở rộng theo bốn hướng.</string>
+    <string name="board_go_space_home">Về trang chủ</string>
+    <string name="board_space_home_invalid">Phải có ít nhất một ô trong vùng. Di chuyển vùng chọn để không cạnh nào cắt qua ô.</string>
+    <string name="board_custom_home">Vùng chính tùy chỉnh</string>
+    <string name="board_home_x">Cột bắt đầu (X)</string>
+    <string name="board_home_y">Hàng bắt đầu (Y)</string>
+</resources>

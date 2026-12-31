@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="widget_studio_title">Apariencia e interacción</string>
+    <string name="widget_studio_open_app">Abrir aplicación</string>
+    <string name="widget_studio_scale">Escala del contenido</string>
+    <string name="widget_studio_dx">Desplazamiento horizontal</string>
+    <string name="widget_studio_dy">Desplazamiento vertical</string>
+    <string name="widget_studio_size">Tamaño del mosaico</string>
+    <string name="widget_studio_chooser_title">Acción al tocar · %1$s</string>
+    <string name="widget_studio_open_none">Sin acción</string>
+    <string name="widget_studio_no_apps">No hay aplicaciones instaladas disponibles</string>
+    <string name="widget_studio_open_auto">Automática · %1$s</string>
+    <string name="widget_studio_open_auto_none">Automática · sin aplicación coincidente</string>
+    <string name="widget_studio_system_alarm">Alarma del sistema</string>
+    <string name="widget_studio_system_calendar">Calendario del sistema</string>
+    <string name="widget_studio_system_settings">Ajustes del sistema</string>
+</resources>

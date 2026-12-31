@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 35Garaho MD2 dual-polarity accent presets (14-language, keep key sets identical) -->
+<resources>
+    <string name="accent_preset_cobalt">كوبالت كۆكى</string>
+    <string name="accent_preset_graphite">گرافىت</string>
+    <string name="accent_preset_turquoise">فيروز</string>
+    <string name="accent_preset_forest">ئورمان</string>
+    <string name="accent_preset_dusk_indigo">شەپەق ئىندىگوسى</string>
+    <string name="accent_preset_mist_orchid">تۇمانلىق ئورخىدە</string>
+    <string name="accent_preset_warm_terracotta">ئىللىق تېراكوتا</string>
+    <string name="accent_preset_quiet_violet">جىمجىت بىنەپشە</string>
+    <string name="backup_accent_dark">قاراڭغۇ ئەندىزە ئۇرغۇسى</string>
+</resources>

@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="scroll_axis_home_direction">홈 스크롤 방향</string>
+    <string name="scroll_axis_drawer_direction">앱 서랍 스크롤 방향</string>
+    <string name="scroll_axis_down">아래로 무한 스크롤</string>
+    <string name="scroll_axis_right">오른쪽으로 무한 스크롤</string>
+</resources>

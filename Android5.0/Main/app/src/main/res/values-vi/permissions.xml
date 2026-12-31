@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="perm_title">Quyền truy cập</string>
+    <string name="perm_summary_counts">Đã cấp %1$d / %2$d quyền tùy chọn</string>
+    <string name="perm_summary_all_granted">Đã cấp đủ %1$d quyền tùy chọn</string>
+    <string name="perm_status_denied">Chưa cấp</string>
+</resources>

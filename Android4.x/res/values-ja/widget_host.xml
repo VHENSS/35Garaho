@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="widget_host_add">サードパーティ製ウィジェットを追加</string>
+    <string name="widget_host_experimental">サードパーティ製ウィジェットは通常のタイルと同様に移動・リサイズ・削除でき、ウィジェット内のボタンも操作できます。一部のウィジェットは正しく表示されない場合があります。</string>
+    <string name="widget_host_failed">ウィジェットを追加できませんでした</string>
+    <string name="widget_host_tile">アプリウィジェット · %1$s</string>
+</resources>

@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="z_auto_fill">削除後に自動で詰める</string>
+    <string name="z_auto_fill_hint">コンポーネントを削除すると、残りのタイルが前へ詰まって空きを埋めます。</string>
+    <string name="z_bounce">端でのバウンドの強さ</string>
+    <string name="z_drawer_rows">ドロワーの行数</string>
+    <string name="z_gap_link">横と縦の間隔を連動</string>
+</resources>

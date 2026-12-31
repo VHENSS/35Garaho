@@ -1,0 +1,31 @@
+<resources>
+    <string name="about_tag">日系翻盖手机的实体按键竖屏磁贴桌面</string>
+    <string name="about_intro">35Garaho 是一款面向日系 Garaho 翻盖手机和实体按键 Android 手机的磁贴桌面。默认采用 3×4 竖屏网格，以纵向连续滚动呈现时钟、日历、天气、闹钟、音乐、亮度与音量控制等磁贴；方向键、OK、数字键与软键贯穿桌面、抽屉与设置操作。可按需调整网格、边距、主题、图标、字体、时钟与日历排版，并使用细粒度的 .vhlbackup 备份与还原。</string>
+    <string name="about_free">免费使用。应用内不含广告，也未集成第三方统计、分析或崩溃上报 SDK；不提供云账号与云同步。</string>
+    <string name="about_permission">隐私与权限</string>
+    <string name="about_calendar">日历权限用于在日历磁贴中显示系统日程；未授权时仍可显示月历网格，应用不修改日历事件。闹钟磁贴读取系统时钟中的下一个闹钟，并打开时钟应用。</string>
+    <string name="about_location">可选的位置权限仅在天气设置中使用：轻触“使用一次当前位置”时获取一次粗略位置，用于设定天气地点并解析最近地点名。城市搜索词会发送给 Open-Meteo；刷新天气时，所选地区或坐标发送给您选择的天气源。</string>
+    <string name="about_private">自定义网址、请求头与 API 密钥仅保存在本机。旧版布局 JSON 备份不包含它们；细粒度 .vhlbackup 仅在勾选“个人 BYOK 密钥”等敏感项时才会写入。发起请求时，上述内容只发送给您配置的天气服务。请使用可信的 HTTPS 地址。</string>
+    <string name="about_music">可选的通知使用权用于读取正在播放的媒体会话，在音乐磁贴与音乐控制页显示曲目信息、封面并控制播放。通知监听服务已在系统清单中禁用全部通知过滤类型，不保存通知正文。</string>
+    <string name="about_controls">“修改系统设置”权限用于调节屏幕亮度；“音频设置”权限用于调整媒体音量或静音。两项权限仅在对应控制磁贴中使用。</string>
+    <string name="about_files">通过系统文件选择器读取您选定的字体、壁纸、图标和备份文件。应用不申请存储权限，也不扫描其他文件。已安装应用的名称和图标在本机读取。</string>
+    <string name="about_weather">天气数据</string>
+    <string name="about_attribution">Open-Meteo 数据按 CC BY 4.0 提供，其免费 API 供非商业使用；商业使用前请先查看其条款。日本境内的地点仅允许使用日本气象厅（JMA）作为预报来源。气象厅预报从官方网站在不改动的情况下原文转载；显示当前状况时，会与预报分开标明为气象厅 AMeDAS 实况观测。气象厅预报仅覆盖日本。出典：気象庁ホームページ (https://www.jma.go.jp/)</string>
+    <string name="about_terms">日本气象厅数据使用条款</string>
+    <string name="about_repo">项目仓库</string>
+    <string name="about_unpublished">许可与再分发信息请以随附的 LICENSE 文件和项目仓库为准。</string>
+    <string name="about_project">项目与许可</string>
+    <string name="about_license">许可与再分发</string>
+    <string name="about_status">35Garaho 是独立项目。许可与再分发信息以随附的 LICENSE 文件和项目仓库为准。</string>
+    <string name="about_font">VHENSSans 为作者原创字体，其版权由作者单独持有，与源码许可分开；再分发字体需另行许可。</string>
+    <string name="about_icons">支持第三方图标包格式；图标版权归各自创作者所有。</string>
+    <string name="about_third">第三方组件许可</string>
+    <string name="about_dependencies">以下列出运行时依赖与版本。此处的 Apache 许可仅对应所列组件。</string>
+    <string name="about_independent">35Garaho 是独立项目，与任何公司均无隶属、赞助或背书关系。</string>
+    <string name="about_weather_disclaimer">天气数据来自第三方公开或用户配置的数据源，可能出现延迟、误差或中断；请勿仅凭天气磁贴作出灾害性天气预警或安全决策，请以官方发布的信息为准。</string>
+    <string name="about_licence_apache_title">Apache 许可证 2.0</string>
+    <string name="about_licence_unicode_title">Unicode 许可证 v3</string>
+    <string name="about_licence_unihan_title">Unicode Unihan 18.0 · Unicode 许可证 v3</string>
+    <string name="about_licence_notice_title">Unicode 读音说明</string>
+    <string name="about_licence_summary_title">许可摘要</string>
+</resources>

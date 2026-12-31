@@ -1,0 +1,5 @@
+<resources>
+    <string name="number_edit_range">可輸入範圍：%1$s – %2$s</string>
+    <string name="number_edit_error">請輸入 %1$s 到 %2$s 之間的數值。</string>
+    <string name="number_edit_hint">雙擊數值可用輸入法編輯</string>
+</resources>

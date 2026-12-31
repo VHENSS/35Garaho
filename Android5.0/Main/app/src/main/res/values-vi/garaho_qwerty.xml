@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="qwerty_title">Phím tắt QWERTY</string>
+    <string name="qwerty_subtitle">Nhấn giữ một chữ cái hoặc chữ số ở Màn hình chính để mở ứng dụng hoặc chạy thao tác.</string>
+    <string name="qwerty_section_general">Cài đặt phím tắt</string>
+    <string name="qwerty_enable">Phím tắt nhấn giữ</string>
+    <string name="qwerty_value_on">Bật</string>
+    <string name="qwerty_value_off">Tắt</string>
+    <string name="qwerty_value_on_default">Bật · mặc định của preset</string>
+    <string name="qwerty_value_off_default">Tắt · mặc định của preset</string>
+    <string name="qwerty_threshold">Thời gian nhấn giữ</string>
+    <string name="qwerty_value_ms">%1$d ms</string>
+    <string name="qwerty_drawer_search">Tìm kiếm tức thì ở ngăn ứng dụng</string>
+    <string name="qwerty_drawer_search_note">Gõ chữ cái hoặc chữ số trong ngăn ứng dụng để tìm ngay. Backspace xóa từng ký tự và thoát khi hết; Esc cũng thoát.</string>
+    <string name="qwerty_section_bindings">Phím → phím tắt</string>
+    <string name="qwerty_add_binding">Thêm liên kết</string>
+    <string name="qwerty_no_bindings">Chưa có phím tắt nào được gán.</string>
+    <string name="qwerty_main_note">Mỗi phím chỉ giữ được một phím tắt. Chọn lại phím đã gán sẽ thay thế đích của nó.</string>
+    <string name="qwerty_binding_value">%1$s → %2$s</string>
+    <string name="qwerty_key_picker_title">Chọn phím</string>
+    <string name="qwerty_key_picker_hint">A–Z và 0–9. Phím có dấu • đã được gán; chọn để chỉnh sửa.</string>
+    <string name="qwerty_key_reserved">Dành riêng cho điều hướng một phím</string>
+    <string name="qwerty_key_replace_hint">%1$s đã được gán cho %2$s. Chọn đích mới sẽ thay thế.</string>
+    <string name="qwerty_target_title">Chọn đích</string>
+    <string name="qwerty_target_hint">Chọn thao tác hoặc ứng dụng đã cài cho phím này.</string>
+    <string name="qwerty_section_actions">Thao tác</string>
+    <string name="qwerty_section_apps">Ứng dụng</string>
+    <string name="qwerty_action_pick_app">Chọn ứng dụng…</string>
+    <string name="qwerty_action_clear">Xóa liên kết này</string>
+    <string name="qwerty_app_picker_title">Chọn ứng dụng</string>
+    <string name="qwerty_app_picker_hint">Ứng dụng đã cài. Chọn một ứng dụng để gán cho phím này.</string>
+    <string name="qwerty_app_picker_empty">Không tìm thấy ứng dụng có thể mở.</string>
+    <string name="qwerty_action_control_center">Trung tâm điều khiển</string>
+    <string name="qwerty_action_notifications">Thông báo</string>
+    <string name="qwerty_action_settings">Cài đặt</string>
+    <string name="qwerty_action_wifi">Wi-Fi</string>
+    <string name="qwerty_action_bluetooth">Bluetooth</string>
+    <string name="qwerty_action_flashlight">Đèn pin</string>
+    <string name="qwerty_action_mute">Tắt tiếng</string>
+    <string name="qwerty_action_lock_screen">Màn hình khóa</string>
+    <string name="qwerty_action_drawer">Ngăn ứng dụng</string>
+    <string name="qwerty_action_search">Tìm kiếm ứng dụng</string>
+    <string name="qwerty_soft_close">Đóng</string>
+    <string name="qwerty_soft_select">Chọn</string>
+    <string name="qwerty_soft_back">Quay lại</string>
+    <string name="qwerty_soft_cancel">Hủy</string>
+</resources>

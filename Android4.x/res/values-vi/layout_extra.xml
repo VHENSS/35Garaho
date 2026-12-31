@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="z_auto_fill">Tự động lấp khoảng trống sau khi xóa</string>
+    <string name="z_auto_fill_hint">Khi một thành phần bị xóa, các ô còn lại dịch lên để lấp chỗ trống.</string>
+    <string name="z_bounce">Độ nảy ở mép</string>
+    <string name="z_drawer_rows">Hàng trong ngăn ứng dụng</string>
+    <string name="z_gap_link">Liên kết khoảng cách ngang &amp; dọc</string>
+</resources>

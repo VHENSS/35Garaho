@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="drawer_anim_section">Аппын шүүгээний анимаци</string>
+    <string name="drawer_hide_hint">Шүүгээний дээд зөвлөмж</string>
+    <string name="drawer_open_anim">Нээх анимаци</string>
+    <string name="drawer_open_anim_hint">Нээхэд аппын шүүгээг бүдгэрүүлж, гулсуулан харуулна.</string>
+    <string name="drawer_close_anim">Хаах анимаци</string>
+    <string name="drawer_close_anim_hint">Нүүр рүү буцахаас өмнө аппын шүүгээг бүдгэрүүлж нууна.</string>
+    <string name="drawer_anim_all_off">Бүх хөдөлгөөн унтарсан</string>
+</resources>

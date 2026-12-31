@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="v_dark_mode">Modo oscuro</string>
+    <string name="v_dark_hint">Sigue el sistema o fuerza claro/oscuro para todos los temas, fondos, diálogos y widgets. El modo oscuro usa su propia paleta de superficies oscuras; las elecciones de color del modo claro se conservan.</string>
+    <string name="v_dark_follow">Seguir el sistema</string>
+    <string name="v_dark_light">Claro</string>
+    <string name="v_dark_dark">Oscuro</string>
+    <string name="v_wall_dim">Atenuación del fondo de pantalla</string>
+    <string name="v_wall_dim_hint">Añade una capa negra solo sobre la imagen de fondo personalizada (no sobre los colores sólidos, los fondos predeterminados ni el fondo del sistema). 0% deja la imagen intacta.</string>
+    <string name="v_dark_neo_note">El modo oscuro usa la paleta de relieve oscura; la elección de base neo del modo claro se conserva para cuando vuelvas.</string>
+</resources>

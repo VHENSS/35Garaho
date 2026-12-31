@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="scroll_axis_home_direction">Направление прокрутки главного экрана</string>
+    <string name="scroll_axis_drawer_direction">Направление прокрутки панели приложений</string>
+    <string name="scroll_axis_down">Бесконечно вниз</string>
+    <string name="scroll_axis_right">Бесконечно вправо</string>
+</resources>

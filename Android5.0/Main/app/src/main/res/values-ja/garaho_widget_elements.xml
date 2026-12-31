@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="we_hide_element">要素を非表示</string>
+    <string name="we_show_element">要素を表示</string>
+    <string name="we_add_element">要素を追加</string>
+    <string name="we_restore_defaults">既定の要素に戻す</string>
+    <string name="we_element_time">時・分</string>
+    <string name="we_element_seconds">秒</string>
+    <string name="we_element_ampm">午前／午後</string>
+    <string name="we_element_date">日付</string>
+    <string name="we_element_weekday">曜日</string>
+    <string name="we_element_year">年</string>
+    <string name="we_element_full_date">年月日</string>
+    <string name="we_element_custom">カスタムテキスト</string>
+    <string name="we_hidden_element_fmt">%1$s（非表示）</string>
+    <string name="we_add_element_hint">非表示の要素を選ぶと保存した位置とスタイルのまま復元できます。新しい要素も追加できます。</string>
+    <string name="we_elements_all_present">すべての要素が表示されています。</string>
+    <string name="we_elements_title">要素</string>
+    <string name="we_elements_hint">要素は位置を保ったまま非表示・復元できます。変更はすぐに反映されます。</string>
+    <string name="we_restore_defaults_msg">既定の要素を表示し、それ以外を非表示にします。非表示にした要素の位置とスタイルは保持され、元に戻すこともできます。</string>
+    <string name="we_toast_element_hidden">要素を非表示にしました。位置とスタイルは保持され、「要素を追加」から復元できます。</string>
+    <string name="we_toast_element_restored">要素を復元しました</string>
+    <string name="we_toast_element_added">要素を追加しました</string>
+    <string name="we_toast_defaults_restored">既定の要素に戻しました（元に戻せます）</string>
+    <string name="we_toast_defaults_unchanged">既定の要素はすでに表示されています</string>
+    <string name="we_toast_last_visible">要素を少なくとも 1 つ表示してください</string>
+</resources>

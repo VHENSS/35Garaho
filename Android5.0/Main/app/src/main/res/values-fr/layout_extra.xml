@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="z_auto_fill">Combler les trous après suppression</string>
+    <string name="z_bounce">Force du rebond en bordure</string>
+    <string name="z_drawer_rows">Lignes de la liste</string>
+    <string name="z_gap_link">Lier les écarts horizontal et vertical</string>
+</resources>

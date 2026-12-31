@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Localized 8-step Setup Wizard strings (14 locales, shared key set). -->
+<resources>
+    <string name="wizard_title_welcome">1/8 Te damos la bienvenida a 35Garaho</string>
+    <string name="wizard_title_keys">2/8 Perfil de teclas OEM y teclas blandas</string>
+    <string name="wizard_title_grid">3/8 Cuadrícula (3×4 predeterminada)</string>
+    <string name="wizard_title_tiles">4/8 Estilo de transparencia de mosaicos</string>
+    <string name="wizard_title_launcher">5/8 Inicio predeterminado</string>
+    <string name="wizard_title_permissions">6/8 Permisos opcionales</string>
+    <string name="wizard_title_guide">7/8 Guía básica del teclado</string>
+    <string name="wizard_title_complete">8/8 ¡Configuración completada!</string>
+    <string name="wizard_desc_welcome">Lanzador de mosaicos vertical con teclado físico al 100 % para teléfonos plegables Garaho. Sin anuncios, primero sin conexión.</string>
+    <string name="wizard_desc_keys">Perfil detectado: %1$s. Elige la asignación de teclas del dispositivo o prueba las teclas físicas.</string>
+    <string name="wizard_desc_grid">3×4 se corresponde 1:1 con el teclado 1-9/*/0/# para abrir al instante.</string>
+    <string name="wizard_desc_tiles">La capa de fondo independiente admite mosaicos 0 % totalmente transparentes, sin bordes ni sombras.</string>
+    <string name="wizard_desc_launcher">Establece 35Garaho como Inicio predeterminado para que la tecla Inicio vuelva sin problemas.</string>
+    <string name="wizard_desc_permissions">Todos los permisos son opcionales; si se deniegan, las funciones se reducen sin problemas.</string>
+    <string name="wizard_desc_guide">Inicio predeterminado: OK=Cajón de apps, mantener OK=Ajustes, Abajo=Elegir mosaico, Dígitos=Marcar. Selección: OK=Abrir, mantener OK=Menú.</string>
+    <string name="wizard_desc_complete">Empieza a usar 35Garaho o importa y migra automáticamente un archivo .vhlbackup de tableta.</string>
+    <string name="wizard_profile_kyocera">KYOCERA (GRATINA / KYF42 - 4 teclas blandas)</string>
+    <string name="wizard_profile_sharp">SHARP (AQUOS Keitai - 2 teclas blandas)</string>
+    <string name="wizard_profile_fujitsu">FUJITSU / FCNT (2 teclas blandas + F1–F3)</string>
+    <string name="wizard_profile_generic">Teclado Android genérico</string>
+    <string name="wizard_choice_continue">Continuar</string>
+    <string name="wizard_choice_key_tester">Abrir prueba de teclas</string>
+    <string name="wizard_grid_classic">3×4 Garaho clásico (recomendado)</string>
+    <string name="wizard_grid_large">3×3 Mosaicos grandes</string>
+    <string name="wizard_grid_compact">4×5 Compacto</string>
+    <string name="wizard_tile_solid">Mosaico sólido (100 %)</string>
+    <string name="wizard_tile_translucent">Tarjeta translúcida (55 %)</string>
+    <string name="wizard_tile_transparent">Transparente 0 % (sin borde)</string>
+    <string name="wizard_choice_open_settings">Abrir ajustes del sistema</string>
+    <string name="wizard_choice_next_step">Siguiente paso</string>
+    <string name="wizard_choice_permissions">Ver permisos y diagnóstico</string>
+    <string name="wizard_choice_got_it">Entendido → Finalizar</string>
+    <string name="wizard_choice_finish">Finalizar y entrar en 35Garaho</string>
+    <string name="wizard_choice_import">Importar .vhlbackup (migración automática)</string>
+    <string name="wizard_soft_skip">Omitir</string>
+    <string name="wizard_soft_select">Seleccionar</string>
+    <string name="wizard_soft_next">Siguiente</string>
+    <string name="wizard_soft_done">Hecho</string>
+</resources>

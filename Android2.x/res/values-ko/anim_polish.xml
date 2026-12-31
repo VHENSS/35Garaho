@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="motion_all_off">모든 애니메이션 끄기</string>
+    <string name="motion_all_off_hint">아래 모든 애니메이션 설정보다 우선합니다. 앱 열기·닫기, 서랍, 대화상자, 버튼 반응, 테마 페이드, 홈 동작이 모두 즉시 처리됩니다. 개별 스위치 값은 그대로 유지됩니다.</string>
+</resources>

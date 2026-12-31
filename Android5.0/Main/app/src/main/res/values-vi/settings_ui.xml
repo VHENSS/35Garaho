@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="settings_section_reset">Đặt lại</string>
+    <string name="settings_theme_shape">Hình dạng &amp; góc</string>
+    <string name="settings_theme_surface">Bề mặt</string>
+    <string name="settings_theme_lighting">Nổi &amp; ánh sáng</string>
+    <string name="settings_theme_frost">Kính mờ &amp; làm mờ</string>
+</resources>

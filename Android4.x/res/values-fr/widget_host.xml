@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="widget_host_add">Ajouter un widget tiers</string>
+    <string name="widget_host_experimental">Les widgets tiers peuvent être déplacés, redimensionnés et supprimés comme les autres tuiles, et leurs boutons sont interactifs. Certains widgets peuvent ne pas s’afficher correctement.</string>
+    <string name="widget_host_failed">Impossible d’ajouter le widget</string>
+    <string name="widget_host_tile">Widget d’application · %1$s</string>
+</resources>

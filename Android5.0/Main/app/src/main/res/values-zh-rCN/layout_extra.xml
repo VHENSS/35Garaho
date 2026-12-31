@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="z_auto_fill">移除后自动补位</string>
+    <string name="z_bounce">回弹力度</string>
+    <string name="z_drawer_rows">抽屉行数</string>
+    <string name="z_gap_link">绑定水平与垂直间距</string>
+</resources>

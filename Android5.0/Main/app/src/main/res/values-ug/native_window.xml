@@ -1,0 +1,24 @@
+<resources>
+    <string name="native_open_style">Native ئېچىش ئۇسلۇبى</string>
+    <string name="native_return_style">Native قايتىش ئۇسلۇبى</string>
+    <string name="native_icon_scale">سىنبەلگىدىن چوڭايتىش</string>
+    <string name="native_icon_reveal">سىنبەلگىدىن يېيىش</string>
+    <string name="native_bottom">ئاستىدىن يېيىش</string>
+    <string name="native_center">ئوتتۇرىدىن چوڭايتىش</string>
+    <string name="native_system">سىستېما كۆڭۈلدىكىسى</string>
+    <string name="native_home_return">باش ئېكرانغا ئۆتۈش</string>
+    <string name="native_task_return">ئەپ ئالماشتۇرۇش</string>
+    <string name="native_center_return">ئوتتۇرىغا كىچىكلىتىش</string>
+    <string name="panel_motion_section">تەڭشەك، كونترول، ئۇقتۇرۇش</string>
+    <string name="panel_open_style">تاختا ئېچىلىش شەكلى</string>
+    <string name="panel_close_style">تاختا يېپىلىش شەكلى</string>
+    <string name="native_bottom_slide">ئاستىدىن سىيرىلىپ كىرىش</string>
+    <string name="panel_slide_in">يۇقىرى سۈرۈش</string>
+    <string name="panel_slide_out">تۆۋەن سۈرۈش</string>
+    <string name="panel_zoom_in">چوڭايتىش</string>
+    <string name="panel_zoom_out">كىچىكلىتىش</string>
+    <string name="panel_fade_in">سۇسلىشىپ كىرىش</string>
+    <string name="panel_fade_out">سۇسلىشىپ چىقىش</string>
+    <string name="panel_side_in">سولدىن سۈرۈش</string>
+    <string name="panel_side_out">ئوڭغا سۈرۈش</string>
+</resources>

@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="widget_parts_title">元素与位置</string>
+    <string name="widget_parts_dx">水平偏移</string>
+    <string name="widget_parts_dy">垂直偏移</string>
+    <string name="widget_parts_text_size">文字大小</string>
+    <string name="widget_parts_reset">重置这个元素</string>
+    <string name="widget_parts_reset_done">元素布局已重置</string>
+    <string name="widget_parts_icon">图标</string>
+    <string name="widget_parts_cover">封面</string>
+    <string name="widget_parts_prev">上一首按钮</string>
+    <string name="widget_parts_play">播放 / 暂停</string>
+    <string name="widget_parts_next">下一首按钮</string>
+    <string name="widget_parts_bright_down">降低亮度</string>
+    <string name="widget_parts_bright_up">提高亮度</string>
+    <string name="widget_parts_vol_down">降低音量</string>
+    <string name="widget_parts_vol_up">提高音量</string>
+    <string name="widget_parts_mute">静音 / 取消静音</string>
+    <string name="widget_parts_forecast">预报</string>
+</resources>

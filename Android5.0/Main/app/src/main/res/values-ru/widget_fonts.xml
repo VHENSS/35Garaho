@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="widget_fonts_title">Шрифты для элементов</string>
+    <string name="widget_fonts_intro">Каждая текстовая роль может использовать собственный шрифт независимо от общего. Элементы без переопределения следуют общему шрифту.</string>
+    <string name="widget_fonts_clock_note">Текст часов настраивается отдельно для каждого блока в редакторе часов (семейство, насыщенность и размер).</string>
+    <string name="widget_fonts_calendar">Календарь</string>
+    <string name="widget_fonts_weather">Погода</string>
+    <string name="widget_fonts_alarm">Будильник</string>
+    <string name="widget_fonts_music">Музыка</string>
+    <string name="widget_fonts_cal_title">Заголовок</string>
+    <string name="widget_fonts_cal_weekday">Дни недели</string>
+    <string name="widget_fonts_cal_day">Числа дней</string>
+    <string name="widget_fonts_cal_agenda">Список событий</string>
+    <string name="widget_fonts_wx_value">Температура</string>
+    <string name="widget_fonts_wx_city">Место</string>
+    <string name="widget_fonts_wx_status">Состояние / статус</string>
+    <string name="widget_fonts_wx_details">Подробности и прогноз</string>
+    <string name="widget_fonts_alarm_time">Время</string>
+    <string name="widget_fonts_alarm_weekday">День недели</string>
+    <string name="widget_fonts_alarm_countdown">Обратный отсчёт</string>
+    <string name="widget_fonts_music_caption">Подпись музыки</string>
+    <string name="widget_fonts_follow">Как общий шрифт</string>
+    <string name="widget_fonts_builtin">VHENSSans</string>
+    <string name="widget_fonts_sans">Системный без засечек</string>
+    <string name="widget_fonts_serif">Системный с засечками</string>
+    <string name="widget_fonts_mono">Системный моноширинный</string>
+    <string name="widget_fonts_imported">Импортированный шрифт</string>
+    <string name="widget_fonts_imported_missing">Импортированный шрифт недоступен (используется общий)</string>
+</resources>

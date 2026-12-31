@@ -1,0 +1,24 @@
+<resources>
+    <string name="cal_heading">Titre du calendrier</string>
+    <string name="cal_year">Afficher l\'année</string>
+    <string name="cal_month">Afficher le mois</string>
+    <string name="cal_size">Taille du titre</string>
+    <string name="cal_edge">Position</string>
+    <string name="cal_edges">Haut,Bas,Gauche,Droite</string>
+    <string name="cal_align">Alignement</string>
+    <string name="cal_aligns">Gauche,Centre,Droite</string>
+    <string name="cal_offset_x">Décalage horizontal</string>
+    <string name="cal_offset_y">Décalage vertical</string>
+    <string name="cal_list">Afficher la liste des événements</string>
+    <string name="cal_list_hint">Masquez la liste pour laisser plus de place à la grille. Les points d’événements restent visibles.</string>
+    <string name="cal_dates">Semaine et jours de repos</string>
+    <string name="cal_preview">Taille de l\'aperçu</string>
+    <string name="cal_all_off">Masquez les deux pour retirer le titre.</string>
+    <string name="cal_events">Événements</string>
+    <string name="cal_wide_mode">Contenu 4 × 2</string>
+    <string name="cal_wide_calendar">Calendrier uniquement</string>
+    <string name="cal_wide_agenda">Agenda uniquement</string>
+    <string name="cal_wide_hint">Un calendrier 4 × 2 affiche soit la grille du mois, soit la liste des événements. Choisir Agenda active aussi les événements système et la liste des événements. L’interrupteur de liste s’applique au 4 × 2 en mode Agenda uniquement et au 4 × 4 ; le 2 × 2 reste inchangé.</string>
+    <string name="calendar_language">Langue du calendrier</string>
+    <string name="calendar_language_follow">Suivre la langue de l\'application</string>
+</resources>

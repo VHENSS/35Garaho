@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="detail_month_fmt">‹ %1$s ›   (* / #)</string>
+    <string name="detail_today">今天</string>
+    <string name="detail_tomorrow">明天</string>
+    <string name="detail_yesterday">昨天</string>
+    <string name="detail_in_days">%1$d天後</string>
+    <string name="detail_days_ago">%1$d天前</string>
+    <string name="detail_agenda">行程</string>
+    <string name="detail_view_agenda">查看當日行程</string>
+    <string name="detail_refresh">重新整理行程</string>
+    <string name="detail_no_events">當日無行程</string>
+    <string name="detail_empty_hint">按 0 回今天 · 左軟鍵開啟系統日曆</string>
+    <string name="detail_all_day">全日</string>
+    <string name="detail_prev_month">* 上月</string>
+    <string name="detail_next_month"># 下月</string>
+    <string name="detail_system_calendar">系統日曆</string>
+    <string name="detail_back">返回</string>
+</resources>

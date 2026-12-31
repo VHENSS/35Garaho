@@ -1,0 +1,17 @@
+<resources>
+    <string name="reset_default">Restaurar valores predeterminados</string>
+    <string name="reset_all">Todos los ajustes del escritorio</string>
+    <string name="reset_shadow">Sombras y brillos</string>
+    <string name="reset_grid">Solo cuadrícula y espaciado</string>
+    <string name="reset_question">¿Restaurar los valores predeterminados de esta sección? Los demás ajustes quedarán como están.</string>
+    <string name="reset_warning">¿Restablecer ambos escritorios, la apariencia, el cajón, las animaciones, el idioma y los ajustes de los widgets? Se conservan las aplicaciones ocultas, las lecturas, los archivos importados, los datos del tiempo y los permisos.</string>
+    <string name="reset_layout_warn">¿Restaurar la cuadrícula, el espaciado y los mosaicos de ambos modos de escritorio? Las aplicaciones ocultas seguirán ocultas.</string>
+    <string name="reset_light_warn">¿Restablecer la sombra, el brillo, la iluminación y la profundidad de pulsación? El color, las esquinas y la disposición no cambian.</string>
+    <string name="reset_drawer_warn">¿Restablecer el modo del cajón, las posiciones personalizadas, el espaciado, los accesos directos y la animación de apertura?</string>
+    <string name="neo_shadow">Intensidad de la sombra</string>
+    <string name="neo_gloss">Intensidad del brillo</string>
+    <string name="neo_custom">Personalizado</string>
+    <string name="reset_theme">Restaurar los valores predeterminados del tema</string>
+    <string name="reset_lights">Restaurar los valores predeterminados de sombra y brillo</string>
+    <string name="reset_board">Restaurar ambas disposiciones del escritorio</string>
+</resources>

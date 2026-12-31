@@ -1,0 +1,12 @@
+<resources>
+    <string name="reset_default">Restaurer les valeurs par défaut</string>
+    <string name="reset_all">Tous les paramètres de l’écran d’accueil</string>
+    <string name="reset_shadow">Ombres et reflets</string>
+    <string name="reset_grid">Grille et écarts uniquement</string>
+    <string name="reset_question">Restaurer les valeurs par défaut de cette section ? Les autres réglages resteront inchangés.</string>
+    <string name="neo_shadow">Intensité de l\'ombre</string>
+    <string name="neo_gloss">Intensité du reflet</string>
+    <string name="neo_custom">Personnalisé</string>
+    <string name="reset_theme">Restaurer les valeurs par défaut du thème</string>
+    <string name="reset_lights">Restaurer les valeurs par défaut d\'ombre et de reflet</string>
+</resources>

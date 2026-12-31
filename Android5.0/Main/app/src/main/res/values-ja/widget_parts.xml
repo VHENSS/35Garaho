@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="widget_parts_title">要素と位置</string>
+    <string name="widget_parts_dx">左右のオフセット</string>
+    <string name="widget_parts_dy">上下のオフセット</string>
+    <string name="widget_parts_text_size">キャプション文字サイズ</string>
+    <string name="widget_parts_reset">この要素をリセット</string>
+    <string name="widget_parts_reset_done">要素のレイアウトをリセットしました</string>
+    <string name="widget_parts_icon">アイコン</string>
+    <string name="widget_parts_cover">アルバムカバー</string>
+    <string name="widget_parts_prev">前の曲ボタン</string>
+    <string name="widget_parts_play">再生／一時停止</string>
+    <string name="widget_parts_next">次の曲ボタン</string>
+    <string name="widget_parts_bright_down">明るさを下げる</string>
+    <string name="widget_parts_bright_up">明るさを上げる</string>
+    <string name="widget_parts_vol_down">音量を下げる</string>
+    <string name="widget_parts_vol_up">音量を上げる</string>
+    <string name="widget_parts_mute">ミュート／解除</string>
+    <string name="widget_parts_forecast">予報</string>
+</resources>

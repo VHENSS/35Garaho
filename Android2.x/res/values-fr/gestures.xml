@@ -1,0 +1,5 @@
+<resources>
+    <string name="z_gestures">Gestes de balayage</string>
+    <string name="z_swipe_drawer">Balayer vers le haut pour ouvrir le tiroir</string>
+    <string name="z_swipe_settings">Balayer vers le bas pour ouvrir les réglages</string>
+</resources>

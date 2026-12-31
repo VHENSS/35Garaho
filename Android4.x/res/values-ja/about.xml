@@ -1,0 +1,26 @@
+<resources>
+    <string name="about_tag">物理キーのみで100%操作できるガラホ向けタイルホーム。</string>
+    <string name="about_intro">物理テンキー・方向キー・ソフトキーのみで完全操作できるガラホ（フィーチャーフォン型Android端末）向け縦画面タイルランチャーです。縦連続スクロール、標準3×4グリッド、背景0%完全透過レイヤー、動的ソフトキーバー、全画面コントロールセンター、音楽操作画面、.vhlbackupバックアップと自動移行に対応しています。</string>
+    <string name="about_free">無料で利用できます。広告、トラッキング、バックグラウンドでの利用状況の収集、クラウド同期はありません。</string>
+    <string name="about_permission">プライバシーと権限</string>
+    <string name="about_calendar">カレンダーへのアクセスは端末の予定表示に使います。アラームのタイルは次のアラームを表示し、時計アプリを開きます。</string>
+    <string name="about_location">任意の一回限りの位置情報で天気の地点を指定できます。都市の検索語は Open-Meteo に、予報に必要な地域や座標は選択した情報源に送信します。</string>
+    <string name="about_private">独自の URL、ヘッダー、API キーは端末内にのみ保存します。旧形式のレイアウト JSON には含まれず、詳細な .vhlbackup では機密 BYOK 項目を選択した場合にのみ含まれます。認証情報は選択した天気サービスにだけ送信します。信頼できる HTTPS 接続先をご利用ください。</string>
+    <string name="about_music">通知へのアクセスを許可すると、再生中のメディアを検出し、アルバム情報や画像を表示して再生を操作できます。通知の本文は保存しません。</string>
+    <string name="about_controls">システム設定の変更を許可すると画面の明るさを調整できます。音量ボタンはメディア音量の調整や消音に使います。</string>
+    <string name="about_files">フォント、壁紙、アイコン、レイアウトはファイル選択画面で選んだものだけを読み込みます。アプリの名前とアイコンは端末から取得します。</string>
+    <string name="about_weather">気象データ</string>
+    <string name="about_attribution">Open-Meteo のデータは CC BY 4.0 で提供され、無料 API は非商用向けです。商用利用の前に条件を確認してください。日本国内の地点では、気象庁（JMA）だけを予報の情報源として使用します。気象庁の予報は公式サイトから加工せずそのまま掲載し、現在の状況を示す場合は予報と分けてアメダスの実況を表示します。気象庁の予報は日本国内のみが対象です。数値の補間・平均化・他の情報源との合成は行わず、ない項目は「—」のままにします。出典：気象庁ホームページ (https://www.jma.go.jp/)</string>
+    <string name="about_terms">気象庁ホームページの利用規約</string>
+    <string name="about_repo">GitHub プロジェクト</string>
+    <string name="about_unpublished">35Garaho は独立したプロジェクトです。ライセンスおよび再配布の条件は、同梱の LICENSE とプロジェクトのリポジトリをご確認ください。</string>
+    <string name="about_project">プロジェクトとライセンス</string>
+    <string name="about_license">プロジェクトのライセンス</string>
+    <string name="about_status">35Garaho は無料・広告なしで利用できる独立したプロジェクトです。ライセンスおよび再配布の条件は、同梱の LICENSE とプロジェクトのリポジトリをご確認ください。</string>
+    <string name="about_font">同梱の VHENSSans は作者のオリジナル書体です。著作権は作者がソースコードとは別に保持し、フォントの再配布には個別の許諾が必要です。</string>
+    <string name="about_icons">サードパーティ製アイコンパックの形式に対応しています。各アイコンの著作権はそれぞれの制作者に帰属します。</string>
+    <string name="about_third">第三者のライセンス</string>
+    <string name="about_dependencies">実行時の依存関係とバージョンです。以下の Apache ライセンスは一覧のコンポーネントに適用されます。</string>
+    <string name="about_independent">35Garaho は独立したプロジェクトであり、いかなる企業とも提携、後援、推奨の関係はありません。</string>
+    <string name="about_weather_disclaimer">天気データは第三者の公開ソースまたはユーザーが設定したソースから取得します。正確性、完全性、可用性は保証されません。安全に関わる判断や警報の唯一の根拠として使用しないでください。</string>
+</resources>

@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="widget_parts_title">Элементы и положение</string>
+    <string name="widget_parts_dx">Горизонтальное смещение</string>
+    <string name="widget_parts_dy">Вертикальное смещение</string>
+    <string name="widget_parts_text_size">Размер текста</string>
+    <string name="widget_parts_reset">Сбросить этот элемент</string>
+    <string name="widget_parts_reset_done">Расположение элементов сброшено</string>
+    <string name="widget_parts_icon">Значок</string>
+    <string name="widget_parts_cover">Обложка</string>
+    <string name="widget_parts_prev">Кнопка «Предыдущий»</string>
+    <string name="widget_parts_play">Воспроизведение / пауза</string>
+    <string name="widget_parts_next">Кнопка «Следующий»</string>
+    <string name="widget_parts_bright_down">Яркость ниже</string>
+    <string name="widget_parts_bright_up">Яркость выше</string>
+    <string name="widget_parts_vol_down">Громкость ниже</string>
+    <string name="widget_parts_vol_up">Громкость выше</string>
+    <string name="widget_parts_mute">Выключить / включить звук</string>
+    <string name="widget_parts_forecast">Прогноз</string>
+</resources>

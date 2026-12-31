@@ -1,0 +1,13 @@
+<resources>
+    <string name="tile_layout_editor">Макет прямоугольной плитки</string>
+    <string name="tile_layout_2x1">Плитка приложения 2 × 1</string>
+    <string name="tile_layout_4x2">Плитка приложения 4 × 2</string>
+    <string name="tile_layout_1x2">Плитка приложения 1 × 2</string>
+    <string name="tile_layout_2x4">Плитка приложения 2 × 4</string>
+    <string name="tile_layout_guidance">Перетаскивайте значок или название для привязки к сетке.</string>
+    <string name="tile_layout_elements">Значок,Название</string>
+    <string name="tile_layout_show_icon">Показывать значок</string>
+    <string name="tile_layout_show_label">Показывать название</string>
+    <string name="tile_layout_max_lines">Макс. строк</string>
+    <string name="tile_layout_global_hidden">Включено глобальное скрытие названий; положение и размер значка продолжают действовать.</string>
+</resources>

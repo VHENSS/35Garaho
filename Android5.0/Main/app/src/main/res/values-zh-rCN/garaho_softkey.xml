@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="softkey_bar_engine">底部软键栏模式</string>
+    <string name="softkey_engine_custom">软件自绘底栏（默认）</string>
+    <string name="softkey_engine_oem">融入系统原生底栏</string>
+    <string name="softkey_auto_hide_sys_nav">自绘时隐藏系统导航底栏</string>
+    <string name="softkey_oem_detected">已检测到系统原生支持：%1$s</string>
+    <string name="softkey_oem_unsupported">当前设备不支持系统原生底栏联动，已自动回退为软件自绘底栏。</string>
+    <string name="drawer_icon_size">抽屉图标大小</string>
+    <string name="show_shortcut_indicators">显示快捷键指示</string>
+</resources>

@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="we_hide_element">隐藏元素</string>
+    <string name="we_show_element">显示元素</string>
+    <string name="we_add_element">加入元素</string>
+    <string name="we_restore_defaults">恢复默认元素</string>
+    <string name="we_element_time">时分</string>
+    <string name="we_element_seconds">秒</string>
+    <string name="we_element_ampm">上午/下午</string>
+    <string name="we_element_date">日期</string>
+    <string name="we_element_weekday">星期</string>
+    <string name="we_element_year">年份</string>
+    <string name="we_element_full_date">完整日期</string>
+    <string name="we_element_custom">自定义文本</string>
+    <string name="we_hidden_element_fmt">%1$s（已隐藏）</string>
+    <string name="we_add_element_hint">选择已隐藏的元素，按保存的位置和样式恢复；也可以加入新元素。</string>
+    <string name="we_elements_all_present">所有元素均已显示。</string>
+    <string name="we_elements_title">元素</string>
+    <string name="we_elements_hint">元素可隐藏并恢复，位置与样式不会丢失。更改立即生效。</string>
+    <string name="we_restore_defaults_msg">显示默认元素并隐藏其他元素。隐藏元素及其位置、样式均会保留，也可撤销。</string>
+    <string name="we_toast_element_hidden">元素已隐藏：位置和样式已保留，可在“加入元素”中恢复。</string>
+    <string name="we_toast_element_restored">元素已恢复</string>
+    <string name="we_toast_element_added">元素已加入</string>
+    <string name="we_toast_defaults_restored">已恢复默认元素，可撤销</string>
+    <string name="we_toast_defaults_unchanged">默认元素已经显示</string>
+    <string name="we_toast_last_visible">至少保留一个可见元素</string>
+</resources>

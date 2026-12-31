@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="z_auto_fill">Хассаны дараа цоорхойг автоматаар дүүргэх</string>
+    <string name="z_auto_fill_hint">Бүрэлдэхүүн хэсгийг хасвал үлдсэн хавтангууд түүний байрыг эзлэхийн тулд дээшлэнэ.</string>
+    <string name="z_bounce">Ирмэгийн уян хөдөлгөөний хүч</string>
+    <string name="z_drawer_rows">Шүүгээний мөр</string>
+    <string name="z_gap_link">Хэвтээ ба босоо зайг холбох</string>
+</resources>

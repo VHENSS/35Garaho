@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="widget_host_add">ئۈچىنچى تەرەپ ۋىجېتىنى قوشۇش</string>
+    <string name="widget_host_experimental">ئۈچىنچى تەرەپ ۋىجېتلىرىنى ئادەتتىكى كاتەكچىلەرگە ئوخشاش يۆتكىگىلى، چوڭ-كىچىكلىكىنى تەڭشىگىلى ۋە ئۆچۈرگىلى بولىدۇ، ئىچىدىكى كۇنۇپكىلارنىمۇ ئىشلەتكىلى بولىدۇ. بەزى ۋىجېتلەر توغرا كۆرۈنمەسلىكى مۇمكىن.</string>
+    <string name="widget_host_failed">ۋىجېتنى قوشقىلى بولمىدى</string>
+    <string name="widget_host_tile">ئەپ ۋىجېتى · %1$s</string>
+</resources>

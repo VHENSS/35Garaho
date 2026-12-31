@@ -1,0 +1,7 @@
+<resources>
+    <string name="widget_padding_title">Innenränder des Widgets</string>
+    <string name="widget_padding_hint">Ränder rücken den Widget-Inhalt innerhalb seiner Kachel ein. Bearbeite jedes Widget einzeln oder folge mit einem Tipp einem anderen Widget, sodass beide live dieselben Ränder nutzen.</string>
+    <string name="widget_padding_independent">Unabhängige Ränder</string>
+    <string name="widget_padding_follow">Folgt: %1$s</string>
+    <string name="widget_padding_following">Folgt %1$s. Dessen Ränder werden live verwendet; wähle Unabhängige Ränder, um die eigenen Werte dieses Widgets zu bearbeiten.</string>
+</resources>

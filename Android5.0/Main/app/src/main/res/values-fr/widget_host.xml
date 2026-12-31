@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="widget_host_add">Ajouter un widget tiers</string>
+    <string name="widget_host_failed">Impossible d’ajouter le widget</string>
+</resources>

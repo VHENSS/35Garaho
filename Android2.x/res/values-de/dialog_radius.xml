@@ -1,0 +1,11 @@
+<resources>
+    <string name="dialog_radius_heading">Eckenradius von Dialogen</string>
+    <string name="dialog_radius_hint">Legt die Außenecken von Einstellungsdialogen fest. „Unabhängig“ nutzt den Schieberegler unten; „Kachelecke folgen“ nutzt die Kachelecke des aktiven Designs; „Symbol-Ecke folgen“ verwendet den benutzerdefinierten Eckwert des Symbols in dp. Innere Karten behalten ihre kleinen Ecken; bei Dialogen werden sehr große Werte auf 96 dp begrenzt.</string>
+    <string name="dialog_radius_mode_independent">Unabhängig</string>
+    <string name="dialog_radius_mode_tile">Kachelecke folgen</string>
+    <string name="dialog_radius_mode_icon">Symbol-Ecke folgen</string>
+    <string name="dialog_radius_slider">Eckenradius</string>
+    <string name="dialog_radius_following">Aktueller Dialog-Eckenradius: %1$d dp</string>
+    <string name="dialog_corners_disable">Fenster-Eckenrundung deaktivieren</string>
+    <string name="dialog_corners_disable_hint">Dialoge und Einstellungsfenster mit scharfen rechten Winkeln anzeigen</string>
+</resources>

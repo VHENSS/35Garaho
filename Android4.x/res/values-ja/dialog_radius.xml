@@ -1,0 +1,11 @@
+<resources>
+    <string name="dialog_radius_heading">設定ダイアログの角の半径</string>
+    <string name="dialog_radius_hint">設定ダイアログの外枠の角丸を選びます。「独立」は下のスライダーで直接調整し、「タイルに追従」は現在のテーマのタイルの角、「アイコンに追従」はアイコンのカスタム角の値を dp として使います。内側のカードの小さな角丸は変わりません。値が大きい場合は 96 dp で頭打ちになります。</string>
+    <string name="dialog_radius_mode_independent">独立</string>
+    <string name="dialog_radius_mode_tile">タイルの角に追従</string>
+    <string name="dialog_radius_mode_icon">アイコンの角に追従</string>
+    <string name="dialog_radius_slider">角の半径</string>
+    <string name="dialog_radius_following">現在のダイアログの角: %1$d dp</string>
+    <string name="dialog_corners_disable">ウィンドウの角丸を無効化</string>
+    <string name="dialog_corners_disable_hint">ダイアログや設定画面を直角表示にする</string>
+</resources>

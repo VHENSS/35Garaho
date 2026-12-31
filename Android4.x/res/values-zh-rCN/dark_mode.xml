@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="v_dark_mode">深色模式</string>
+    <string name="v_dark_hint">跟随系统，或强制所有主题、背景、弹窗与小组件使用浅色/深色。深色模式使用自己的深色材质配色，浅色模式下的颜色选择会保留。</string>
+    <string name="v_dark_follow">跟随系统</string>
+    <string name="v_dark_light">浅色</string>
+    <string name="v_dark_dark">深色</string>
+    <string name="v_wall_dim">壁纸压暗</string>
+    <string name="v_wall_dim_hint">仅对自定义背景图片叠加黑色遮罩（不作用于纯色、默认背景或系统壁纸）；0% 表示不处理。</string>
+    <string name="v_dark_neo_note">深色模式使用深色浮雕配色；浅色模式下的新拟态底色选择会保留，切回浅色即恢复。</string>
+</resources>

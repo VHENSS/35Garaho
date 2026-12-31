@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- JMA compliance notices and backup category titles. -->
+<resources>
+    <string name="dsh_backup_orientation">画面の向き</string>
+    <string name="dsh_wx_jma_only_title">日本国内の予報は気象庁のみ</string>
+    <string name="dsh_wx_jma_only_notice">この地点は日本国内です。気象業務法により、日本国内の予報は気象庁の情報のみを掲載します。他の予報情報源はこの地点では利用できません。「気象庁に切替」を押すと、最寄りの気象庁予報区に切り替わります。</string>
+    <string name="dsh_wx_jma_switch">気象庁に切替</string>
+    <string name="dsh_wx_jma_blocked_tile">日本国内：気象庁のみ。タップで切替</string>
+    <string name="dsh_wx_tls_failure">安全な接続を確立できませんでした。データは表示していません。通信環境を確認して再試行してください。</string>
+    <string name="dsh_wx_obs_temp">気温</string>
+    <string name="dsh_wx_obs_humidity">湿度</string>
+    <string name="dsh_wx_obs_high">今日の最高気温（実況）</string>
+    <string name="dsh_wx_obs_low">今日の最低気温（実況）</string>
+    <string name="dsh_wx_jma_publishing_office">発表官署</string>
+    <string name="dsh_wx_jma_report_datetime">発表日時</string>
+    <string name="dsh_wx_jma_target_area">対象地域</string>
+    <string name="dsh_wx_jma_overview">天気概況（原文）</string>
+</resources>

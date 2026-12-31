@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="clock_metrics_section">ھالەت كۆرسەتكۈچلىرى</string>
+    <string name="clock_metrics_brightness">يورۇقلۇق</string>
+    <string name="clock_metrics_volume">ئاۋاز</string>
+    <string name="clock_metrics_battery">باتارېيە</string>
+    <string name="clock_metrics_kind">كۆرسەتكۈچ</string>
+    <string name="clock_metrics_kinds">يورۇقلۇق,ئاۋاز,باتارېيە</string>
+    <string name="clock_metrics_display">كۆرسىتىش شەكلى</string>
+    <string name="clock_metrics_displays">تېكىست,ھالقە,ھالقە + بەلگە</string>
+    <string name="clock_metrics_ring_width">ھالقە قېلىنلىقى</string>
+    <string name="clock_metrics_hint">يورۇقلۇق، ئاۋاز ۋە باتارېيە ئۈچۈن يېڭى بۆلەكلەر قوشۇش كۇنۇپكىسىدىن قوشۇلىدۇ. ئۇلار تەخمىنەن ھەر سېكۇنتتا يېڭىلىنىدۇ. تېكىست ھالىتى بارلىق ئادەتتىكى بۆلەك كونتروللىرىنى ئىشلىتىدۇ؛ ھالقە ھالەتلىرى ئورۇن، چوڭلۇق، رەڭ، تۇتۇقلۇق، ئايلاندۇرۇش ۋە ھالقە قېلىنلىقىنىمۇ ئىشلىتىدۇ.</string>
+</resources>

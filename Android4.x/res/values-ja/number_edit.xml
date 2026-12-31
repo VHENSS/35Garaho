@@ -1,0 +1,5 @@
+<resources>
+    <string name="number_edit_range">入力範囲：%1$s – %2$s</string>
+    <string name="number_edit_error">%1$s から %2$s の数値を入力してください。</string>
+    <string name="number_edit_hint">ダブルタップして数値を入力</string>
+</resources>

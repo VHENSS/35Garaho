@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- JMA compliance notices and backup category titles. -->
+<resources>
+    <string name="dsh_backup_orientation">ئېكران يۆنىلىشى</string>
+    <string name="dsh_wx_jma_only_title">ياپونىيە ھاۋا ئالدىن مەلۇماتى: پەقەت JMA</string>
+    <string name="dsh_wx_jma_only_notice">بۇ ئورۇن ياپونىيەدە. ياپونىيە ھاۋا مەلۇمات ئىدارىسى قانۇنىغا ئاساسەن، ياپونىيەنىڭ ھاۋا ئالدىن مەلۇماتى پەقەت ياپونىيە ھاۋا مەلۇمات ئىدارىسى (JMA) دىن ئېلىنىدۇ. باشقا مەنبەلەر بۇ ئورۇندا چەكلەنگەن. ئەڭ يېقىن رەسمىي JMA رايونىغا ئالماشتۇرۇش ئۈچۈن «JMA غا ئالماشتۇرۇش» نى بېسىڭ.</string>
+    <string name="dsh_wx_jma_switch">JMA غا ئالماشتۇرۇش</string>
+    <string name="dsh_wx_jma_blocked_tile">ياپونىيە: پەقەت JMA. ئالماشتۇرۇش ئۈچۈن بېسىڭ.</string>
+    <string name="dsh_wx_tls_failure">بىخەتەر ئۇلىنىش قۇرالمىدى. ھېچقانداق مەلۇمات كۆرسىتىلمىدى. تورنى تەكشۈرۈپ قايتا سىناڭ.</string>
+    <string name="dsh_wx_obs_temp">تېمپېراتۇرا</string>
+    <string name="dsh_wx_obs_humidity">نەملىك</string>
+    <string name="dsh_wx_obs_high">بۈگۈنكى ئەڭ يۇقىرى (كۆزىتىش)</string>
+    <string name="dsh_wx_obs_low">بۈگۈنكى ئەڭ تۆۋەن (كۆزىتىش)</string>
+    <string name="dsh_wx_jma_publishing_office">ئېلان قىلغۇچى ئورگان</string>
+    <string name="dsh_wx_jma_report_datetime">ئېلان ۋاقتى</string>
+    <string name="dsh_wx_jma_target_area">نىشان رايون</string>
+    <string name="dsh_wx_jma_overview">ئۇمۇمىي ئەھۋال (ئەسلى تېكىست)</string>
+</resources>

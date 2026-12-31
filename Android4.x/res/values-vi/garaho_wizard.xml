@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Localized 8-step Setup Wizard strings (14 locales, shared key set). -->
+<resources>
+    <string name="wizard_title_welcome">1/8 Chào mừng đến với 35Garaho</string>
+    <string name="wizard_title_keys">2/8 Hồ sơ phím OEM và phím mềm</string>
+    <string name="wizard_title_grid">3/8 Lưới (mặc định 3×4)</string>
+    <string name="wizard_title_tiles">4/8 Kiểu trong suốt ô</string>
+    <string name="wizard_title_launcher">5/8 Trình khởi chạy mặc định</string>
+    <string name="wizard_title_permissions">6/8 Quyền tùy chọn</string>
+    <string name="wizard_title_guide">7/8 Hướng dẫn phím cơ bản</string>
+    <string name="wizard_title_complete">8/8 Đã hoàn tất thiết lập!</string>
+    <string name="wizard_desc_welcome">Trình khởi chạy ô màn hình dọc dùng bàn phím vật lý 100% cho điện thoại gập Garaho. Không quảng cáo, ưu tiên ngoại tuyến.</string>
+    <string name="wizard_desc_keys">Hồ sơ đã nhận diện: %1$s. Chọn ánh xạ phím của thiết bị hoặc thử phím vật lý.</string>
+    <string name="wizard_desc_grid">3×4 ánh xạ 1:1 với phím 1-9/*/0/# để mở ngay lập tức.</string>
+    <string name="wizard_desc_tiles">Lớp nền độc lập hỗ trợ ô trong suốt hoàn toàn 0%, không viền, không bóng.</string>
+    <string name="wizard_desc_launcher">Đặt 35Garaho làm màn hình chính mặc định để phím Home luôn trở về gọn gàng.</string>
+    <string name="wizard_desc_permissions">Mọi quyền đều tùy chọn; nếu từ chối, các tính năng sẽ tự giảm bớt mà không lỗi.</string>
+    <string name="wizard_desc_guide">Mặc định: OK=Ngăn ứng dụng, giữ OK=Cài đặt, Xuống=Chọn ô, Số=Quay số. Khi chọn: OK=Mở, giữ OK=Menu.</string>
+    <string name="wizard_desc_complete">Bắt đầu dùng 35Garaho hoặc nhập và tự động chuyển đổi tệp .vhlbackup của máy tính bảng!</string>
+    <string name="wizard_profile_kyocera">KYOCERA (GRATINA / KYF42 - 4 phím mềm)</string>
+    <string name="wizard_profile_sharp">SHARP (AQUOS Keitai - 2 phím mềm)</string>
+    <string name="wizard_profile_fujitsu">FUJITSU / FCNT (2 phím mềm + F1–F3)</string>
+    <string name="wizard_profile_generic">Bàn phím Android chung</string>
+    <string name="wizard_choice_continue">Tiếp tục</string>
+    <string name="wizard_choice_key_tester">Mở trình kiểm tra phím</string>
+    <string name="wizard_grid_classic">3×4 Garaho cổ điển (khuyên dùng)</string>
+    <string name="wizard_grid_large">3×3 Ô lớn</string>
+    <string name="wizard_grid_compact">4×5 Gọn</string>
+    <string name="wizard_tile_solid">Ô đặc (100%)</string>
+    <string name="wizard_tile_translucent">Thẻ bán trong suốt (55%)</string>
+    <string name="wizard_tile_transparent">Trong suốt hoàn toàn 0% (không viền)</string>
+    <string name="wizard_choice_open_settings">Mở cài đặt hệ thống</string>
+    <string name="wizard_choice_next_step">Bước tiếp theo</string>
+    <string name="wizard_choice_permissions">Xem quyền và chẩn đoán</string>
+    <string name="wizard_choice_got_it">Đã hiểu → Hoàn tất</string>
+    <string name="wizard_choice_finish">Hoàn tất và vào 35Garaho</string>
+    <string name="wizard_choice_import">Nhập .vhlbackup (tự động chuyển đổi)</string>
+    <string name="wizard_soft_skip">Bỏ qua</string>
+    <string name="wizard_soft_select">Chọn</string>
+    <string name="wizard_soft_next">Tiếp</string>
+    <string name="wizard_soft_done">Xong</string>
+</resources>

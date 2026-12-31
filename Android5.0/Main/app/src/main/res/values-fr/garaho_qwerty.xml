@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="qwerty_title">Raccourcis QWERTY</string>
+    <string name="qwerty_subtitle">Maintenez une lettre ou un chiffre enfoncé sur l’accueil pour ouvrir une app ou lancer une action.</string>
+    <string name="qwerty_section_general">Réglages des raccourcis</string>
+    <string name="qwerty_enable">Raccourcis par appui long</string>
+    <string name="qwerty_value_on">Activé</string>
+    <string name="qwerty_value_off">Désactivé</string>
+    <string name="qwerty_value_on_default">Activé · valeur du préréglage</string>
+    <string name="qwerty_value_off_default">Désactivé · valeur du préréglage</string>
+    <string name="qwerty_threshold">Durée de l’appui long</string>
+    <string name="qwerty_value_ms">%1$d ms</string>
+    <string name="qwerty_drawer_search">Recherche instantanée du tiroir</string>
+    <string name="qwerty_drawer_search_note">Tapez une lettre ou un chiffre dans le tiroir des apps pour rechercher immédiatement. Retour arrière efface puis quitte une fois le champ vide ; Échap quitte aussi.</string>
+    <string name="qwerty_section_bindings">Touche → raccourci</string>
+    <string name="qwerty_add_binding">Ajouter une association</string>
+    <string name="qwerty_no_bindings">Aucun raccourci associé pour l’instant.</string>
+    <string name="qwerty_main_note">Une touche ne peut porter qu’un seul raccourci. Choisir à nouveau une touche déjà associée remplace sa cible.</string>
+    <string name="qwerty_binding_value">%1$s → %2$s</string>
+    <string name="qwerty_key_picker_title">Choisir une touche</string>
+    <string name="qwerty_key_picker_hint">A–Z et 0–9. Les touches marquées • ont déjà un raccourci ; les choisir permet de le modifier.</string>
+    <string name="qwerty_key_reserved">Réservée à la navigation par touche unique</string>
+    <string name="qwerty_key_replace_hint">%1$s est déjà associée à %2$s. Choisir une nouvelle cible la remplace.</string>
+    <string name="qwerty_target_title">Choisir une cible</string>
+    <string name="qwerty_target_hint">Choisissez une action ou une app installée pour cette touche.</string>
+    <string name="qwerty_section_actions">Actions</string>
+    <string name="qwerty_section_apps">Apps</string>
+    <string name="qwerty_action_pick_app">Choisir une app…</string>
+    <string name="qwerty_action_clear">Supprimer cette association</string>
+    <string name="qwerty_app_picker_title">Choisir une app</string>
+    <string name="qwerty_app_picker_hint">Apps installées. En choisir une l’associe à cette touche.</string>
+    <string name="qwerty_app_picker_empty">Aucune app lançable trouvée.</string>
+    <string name="qwerty_action_control_center">Centre de contrôle</string>
+    <string name="qwerty_action_notifications">Notifications</string>
+    <string name="qwerty_action_settings">Paramètres</string>
+    <string name="qwerty_action_wifi">Wi-Fi</string>
+    <string name="qwerty_action_bluetooth">Bluetooth</string>
+    <string name="qwerty_action_flashlight">Lampe torche</string>
+    <string name="qwerty_action_mute">Couper le son</string>
+    <string name="qwerty_action_lock_screen">Écran verrouillé</string>
+    <string name="qwerty_action_drawer">Tiroir des apps</string>
+    <string name="qwerty_action_search">Recherche d’apps</string>
+    <string name="qwerty_soft_close">Fermer</string>
+    <string name="qwerty_soft_select">Choisir</string>
+    <string name="qwerty_soft_back">Retour</string>
+    <string name="qwerty_soft_cancel">Annuler</string>
+</resources>

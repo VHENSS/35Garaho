@@ -1,0 +1,7 @@
+<resources>
+    <string name="motion_opens">Traditional,Modern,Center Expand,Fly In Up,Flipping Tile,Flipping Tile Pro</string>
+    <string name="motion_closes">Traditional,Modern,Center Shrink,Slide Out Down,Flipping Tile,Flipping Tile Pro</string>
+    <string name="motion_style_descs">Icon-following with deep push-through zoom &amp; subtle wallpaper scale|Icon-following with dynamic rounded spring card &amp; gentle desktop sink|Centered window zoom around screen center (no icon follow)|Vertical slide-in / slide-out card while desktop stays still|A measured turn with a gentle start and finish on return|Turns directly with the curve for a quicker face change and landing</string>
+    <string name="motion_show_icon_on_open_mask">Show Icon on Open Mask</string>
+    <string name="motion_show_icon_on_close_mask">Show Icon on Close Mask</string>
+</resources>

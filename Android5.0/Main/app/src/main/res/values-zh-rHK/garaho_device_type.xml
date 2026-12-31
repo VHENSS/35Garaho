@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="device_type_title">手機類型</string>
+    <string name="device_type_summary">將自動套用適合此手機類型的選項。</string>
+    <string name="device_type_custom_summary">已解鎖所有選項，現有設定保持不變。</string>
+    <string name="device_type_garaho_flip">日系摺疊手機 · 4 軟鍵</string>
+    <string name="device_type_keypad_t9_soft">九鍵 · 左右軟鍵</string>
+    <string name="device_type_keypad_t9_no_soft">九鍵 · 無軟鍵（觸控或按鍵）</string>
+    <string name="device_type_qwerty_dpad">全鍵盤 · 方向鍵</string>
+    <string name="device_type_qwerty_no_dpad">全鍵盤 · 無方向鍵</string>
+    <string name="device_type_custom">純自訂 · 解鎖所有選項</string>
+    <string name="device_type_section_qwerty">QWERTY 選項</string>
+    <string name="device_type_section_touch">觸控選項</string>
+    <string name="device_type_touchpad">觸控板 → 方向鍵</string>
+    <string name="device_type_touch_gestures">桌面觸控手勢</string>
+</resources>

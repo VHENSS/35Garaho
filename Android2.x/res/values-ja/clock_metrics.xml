@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="clock_metrics_section">ステータス指標</string>
+    <string name="clock_metrics_brightness">明るさ</string>
+    <string name="clock_metrics_volume">音量</string>
+    <string name="clock_metrics_battery">バッテリー</string>
+    <string name="clock_metrics_kind">指標</string>
+    <string name="clock_metrics_kinds">明るさ,音量,バッテリー</string>
+    <string name="clock_metrics_display">表示形式</string>
+    <string name="clock_metrics_displays">テキスト,リング,リング + ラベル</string>
+    <string name="clock_metrics_ring_width">リングの太さ</string>
+    <string name="clock_metrics_hint">明るさ・音量・バッテリーのブロックは追加ボタンから追加します。約 1 秒ごとに更新されます。テキスト形式は通常のブロック設定をすべて使え、リング形式も位置・サイズ・色・不透明度・回転・リングの太さを使えます。</string>
+</resources>

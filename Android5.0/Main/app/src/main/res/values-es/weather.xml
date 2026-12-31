@@ -1,0 +1,93 @@
+<resources>
+    <string name="wx_title">Tiempo</string>
+    <string name="wx_source">Proveedor</string>
+    <string name="wx_location">Ubicación</string>
+    <string name="wx_choose">Elegir una ciudad</string>
+    <string name="wx_choose_area">Seleccionar una zona de previsión</string>
+    <string name="wx_tap">Mantén pulsado para configurar</string>
+    <string name="wx_location_hint">Ciudad o latitud, longitud</string>
+    <string name="wx_find">Buscar</string>
+    <string name="wx_gps">Usar la ubicación actual una vez</string>
+    <string name="wx_here">Ubicación actual</string>
+    <string name="wx_gps_fail">No hay ubicación disponible. Comprueba los permisos y los servicios de ubicación, o elige una ciudad.</string>
+    <string name="wx_info">La búsqueda de ciudades usa Open-Meteo. Solo el proveedor seleccionado recibe las coordenadas guardadas al refrescar.</string>
+    <string name="wx_refresh">Intervalo de actualización</string>
+    <string name="wx_preview">Probar y previsualizar</string>
+    <string name="wx_save">Guardar</string>
+    <string name="wx_clear">Borrar los datos locales del tiempo</string>
+    <string name="wx_clear_confirm">¿Eliminar la ubicación guardada, los preajustes de disposición, las claves y la caché?</string>
+    <string name="wx_now">Actualizando…</string>
+    <string name="wx_retry">Toca para reintentar</string>
+    <string name="wx_cached">Última actualización</string>
+    <string name="wx_missing">Sin resultados. Prueba con otra ciudad.</string>
+    <string name="wx_fail">No se puede actualizar. Comprueba la conexión y el origen.</string>
+    <string name="wx_bad">Comprueba la ubicación, los ajustes del origen y los campos de respuesta.</string>
+    <string name="wx_host">Host de la API de QWeather</string>
+    <string name="wx_key">Clave de API</string>
+    <string name="wx_secret">Las claves permanecen en este dispositivo y solo se envían al proveedor configurado durante las peticiones. Se incluyen en una copia de seguridad detallada únicamente cuando se selecciona el elemento confidencial BYOK.</string>
+    <string name="wx_url">URL GET · HTTPS</string>
+    <string name="wx_headers">Cabeceras · un par nombre: valor por línea</string>
+    <string name="wx_mapping">JSONPath · la temperatura es obligatoria. Usa $.now.temp o $[0].value. Deja en blanco los campos no disponibles.</string>
+    <string name="wx_detail">Previsión</string>
+    <string name="wx_humid">Humedad</string>
+    <string name="wx_feels">Sensación térmica</string>
+    <string name="wx_precip">Riesgo de lluvia</string>
+    <string name="wx_wind">Velocidad del viento</string>
+    <string name="wx_wind_unit">km/h</string>
+    <string name="wx_forecast_only">Solo previsión</string>
+    <string name="wx_unavailable">No disponible</string>
+    <string name="wx_open">Open-Meteo · CC BY 4.0</string>
+    <string name="wx_jma">出典：気象庁ホームページ (https://www.jma.go.jp/)</string>
+    <string name="wx_area">Zona de previsión</string>
+    <string name="wx_gps_note">Usa una localización única y después resuelve el nombre del lugar más cercano. Si no hay nombre disponible, se conservan las coordenadas.</string>
+    <string name="wx_resolving">Resolviendo la ubicación…</string>
+    <string name="wx_located">Ubicación establecida: %1$s</string>
+    <string name="wx_reverse_fallback">Nombre del lugar no disponible. Se usan las coordenadas actuales.</string>
+    <string name="wx_jma_auto">Usa tu ubicación para seleccionar automáticamente la zona de previsión de JMA más cercana.</string>
+    <string name="wx_jma_far">Los pronósticos de la JMA solo cubren Japón. Elija una zona de pronóstico JMA.</string>
+    <string-array name="wx_sources">
+        <item>Open-Meteo</item>
+        <item>JMA · Japón</item>
+        <item>QWeather</item>
+        <item>OpenWeatherMap</item>
+        <item>Seniverse</item>
+        <item>JSON personalizado</item>
+    </string-array>
+    <string-array name="wx_skies">
+        <item>Soleado</item>
+        <item>Despejado</item>
+        <item>Parcialmente nublado</item>
+        <item>Parcialmente nublado</item>
+        <item>Cubierto</item>
+        <item>Lluvia ligera</item>
+        <item>Lluvia</item>
+        <item>Tormentas</item>
+        <item>Nieve ligera</item>
+        <item>Nieve</item>
+        <item>Aguanieve</item>
+        <item>Niebla o bruma</item>
+        <item>Ventoso</item>
+        <item>Desconocido</item>
+    </string-array>
+    <string-array name="wx_intervals">
+        <item>30 minutos</item>
+        <item>1 hora</item>
+        <item>2 horas</item>
+        <item>4 horas</item>
+        <item>6 horas</item>
+    </string-array>
+    <string-array name="wx_fields">
+        <item>Temperatura · °C</item>
+        <item>Descripción o código WMO</item>
+        <item>Máxima</item>
+        <item>Mínima</item>
+        <item>Humedad</item>
+            <item>Riesgo de lluvia · %</item>
+        <item>Velocidad del viento · km/h</item>
+</string-array>
+    <string name="wx_no_app">No se encontró ninguna aplicación del tiempo</string>
+    <string name="wx_location_source_title">Ubicación y fuente del tiempo</string>
+    <string name="wx_unconfigured_prompt">Sin ubicación — Toca para configurar</string>
+    <string name="wx_refresh_now">Actualizar ahora</string>
+    <string name="wx_layout_appearance">Diseño y apariencia</string>
+</resources>

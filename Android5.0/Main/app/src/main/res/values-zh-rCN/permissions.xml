@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="perm_title">权限与授权</string>
+    <string name="perm_summary_counts">可选权限已授权 %1$d / %2$d</string>
+    <string name="perm_summary_all_granted">可选权限 %1$d 项均已授权</string>
+    <string name="perm_status_denied">未授权</string>
+</resources>

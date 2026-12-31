@@ -1,0 +1,31 @@
+<resources>
+    <string name="about_tag">물리 키패드 피처폰과 키패드 기기를 위한 세로형 타일 런처.</string>
+    <string name="about_intro">물리 키패드 폴더폰과 비터치 키패드 Android 기기를 위해 설계한 세로형 타일 런처입니다. 세로 연속 스크롤, 기본 3×4 그리드, 배경·전경 불투명도와 타일별 불투명도, 동적 소프트키 바, 내장 제어 센터, 음악 제어, 세부 .vhlbackup 백업·복원을 지원합니다.</string>
+    <string name="about_free">무료로 사용할 수 있습니다. 광고·추적·사용 분석·클라우드 동기화 기능이 없고, 설정과 가져온 파일은 기기의 앱 저장소에 보관됩니다.</string>
+    <string name="about_permission">개인정보 및 권한</string>
+    <string name="about_calendar">캘린더 읽기 권한은 기기의 일정을 캘린더 타일에 표시하는 데 사용합니다. 일정을 추가하거나 수정하지 않습니다. 알람 타일은 다음 시스템 알람을 읽어 표시하고 시계 앱을 엽니다.</string>
+    <string name="about_location">위치 권한을 허용한 경우에만 날씨 설정에서 한 번 위치를 확인해 지역을 정합니다. 도시 검색어는 Open-Meteo로, 예보에 필요한 지역이나 좌표는 선택한 제공처로 전송됩니다.</string>
+    <string name="about_private">사용자 지정 주소, 헤더와 API 키는 기기에 저장됩니다. 이전 레이아웃 JSON 백업에는 포함되지 않으며, 세부 .vhlbackup에서 민감한 BYOK 항목을 직접 선택한 경우에만 포함됩니다. 날씨 요청을 보낼 때 인증 정보는 선택한 서비스의 주소로만 전송됩니다. 신뢰할 수 있는 HTTPS 주소를 사용하세요.</string>
+    <string name="about_music">선택적으로 알림 접근을 허용하면 활성 미디어 세션에서 앨범 정보와 앨범 커버를 읽어 표시하고 재생을 제어합니다. 알림 내용은 사용하지 않으며 저장하지 않습니다.</string>
+    <string name="about_controls">시스템 설정 변경 권한은 제어 센터의 해 모양 버튼으로 화면 밝기를 조절하는 데 사용합니다. 방해 금지 모드 정책 접근은 방해 금지 전환에, 블루투스 권한(Android 12 이상)은 블루투스 상태 확인에 사용합니다. 음량 버튼으로 미디어 음량을 바꾸거나 음소거합니다.</string>
+    <string name="about_files">글꼴, 배경화면, 아이콘과 백업 파일은 시스템 파일 선택기에서 사용자가 고른 항목만 읽습니다. 설치된 앱의 이름과 아이콘은 기기에서 가져옵니다.</string>
+    <string name="about_weather">날씨 데이터</string>
+    <string name="about_attribution">Open-Meteo 데이터는 CC BY 4.0으로 제공되며, 무료 API는 비상업적 이용을 전제로 합니다. 상업적으로 이용하기 전에 제공처의 조건을 확인하세요. 일본 내 위치에는 일본 기상청(JMA)만 예보 출처로 사용할 수 있습니다. 기상청 예보는 공식 웹사이트에서 수정 없이 원문 그대로 전달하며, 현재 상태를 표시할 때는 예보와 구분하여 AMeDAS 실황 관측으로 표시합니다. 기상청 예보는 일본만 대상으로 합니다. 出典：気象庁ホームページ (https://www.jma.go.jp/)</string>
+    <string name="about_terms">일본 기상청 데이터 이용 약관</string>
+    <string name="about_repo">GitHub 저장소</string>
+    <string name="about_unpublished">35Garaho는 독립 프로젝트이며, 라이선스 및 재배포 조건은 동봉된 LICENSE와 프로젝트 저장소를 참고하세요.</string>
+    <string name="about_project">프로젝트 및 라이선스</string>
+    <string name="about_license">라이선스 및 재배포 조건</string>
+    <string name="about_status">35Garaho는 독립 프로젝트이며, 라이선스 및 재배포 조건은 동봉된 LICENSE와 프로젝트 저장소를 참고하세요.</string>
+    <string name="about_font">내장 VHENSSans는 작성자가 만든 글꼴입니다. 글꼴의 저작권은 소스 코드와 별도로 작성자가 보유하며, 사용과 재배포 조건은 LICENSE와 프로젝트 저장소를 따릅니다.</string>
+    <string name="about_icons">서드파티 아이콘 팩 형식을 지원합니다. 각 아이콘의 저작권은 해당 제작자에게 있습니다.</string>
+    <string name="about_third">타사 오픈소스 라이선스</string>
+    <string name="about_dependencies">앱을 실행할 때 사용하는 라이브러리와 버전입니다. 아래 Apache 라이선스는 목록의 구성 요소에 적용됩니다.</string>
+    <string name="about_independent">35Garaho는 독립 프로젝트이며 어떤 회사와도 제휴, 후원 또는 보증 관계가 없습니다.</string>
+    <string name="about_weather_disclaimer">날씨 데이터는 제3자 공개 출처 또는 사용자가 설정한 제공처에서 가져옵니다. 값의 정확성과 가용성은 제공처의 사정에 따라 달라질 수 있으므로, 기상 경보나 안전 관련 판단에는 공식 기상 기관의 정보를 함께 확인하세요.</string>
+    <string name="about_licence_apache_title">Apache 라이선스 2.0</string>
+    <string name="about_licence_unicode_title">Unicode 라이선스 v3</string>
+    <string name="about_licence_unihan_title">Unicode Unihan 18.0 · Unicode 라이선스 v3</string>
+    <string name="about_licence_notice_title">Unicode 읽기 NOTICE</string>
+    <string name="about_licence_summary_title">라이선스 요약</string>
+</resources>

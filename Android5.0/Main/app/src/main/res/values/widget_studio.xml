@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="widget_studio_title">Appearance &amp; interaction</string>
+    <string name="widget_studio_open_app">Open app</string>
+    <string name="widget_studio_scale">Content scale</string>
+    <string name="widget_studio_dx">Horizontal offset</string>
+    <string name="widget_studio_dy">Vertical offset</string>
+    <string name="widget_studio_size">Tile size</string>
+    <string name="widget_studio_chooser_title">Tap action · %1$s</string>
+    <string name="widget_studio_open_none">No action</string>
+    <string name="widget_studio_no_apps">No installed apps available</string>
+    <string name="widget_studio_open_auto">Automatic · %1$s</string>
+    <string name="widget_studio_open_auto_none">Automatic · no matching app</string>
+    <string name="widget_studio_system_alarm">System alarm</string>
+    <string name="widget_studio_system_calendar">System calendar</string>
+    <string name="widget_studio_system_settings">System settings</string>
+</resources>

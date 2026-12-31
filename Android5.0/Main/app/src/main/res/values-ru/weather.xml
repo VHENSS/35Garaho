@@ -1,0 +1,93 @@
+<resources>
+    <string name="wx_title">Погода</string>
+    <string name="wx_source">Провайдер</string>
+    <string name="wx_location">Местоположение</string>
+    <string name="wx_choose">Выбрать город</string>
+    <string name="wx_choose_area">Выберите район прогноза</string>
+    <string name="wx_tap">Нажмите и удерживайте, чтобы настроить</string>
+    <string name="wx_location_hint">Город или широта, долгота</string>
+    <string name="wx_find">Найти</string>
+    <string name="wx_gps">Использовать текущее местоположение один раз</string>
+    <string name="wx_here">Текущее местоположение</string>
+    <string name="wx_gps_fail">Местоположение недоступно. Проверьте разрешения и службы геолокации или выберите город.</string>
+    <string name="wx_info">Поиск городов использует Open-Meteo. При обновлении сохранённые координаты получает только выбранный вами провайдер.</string>
+    <string name="wx_refresh">Интервал обновления</string>
+    <string name="wx_preview">Проверить и посмотреть</string>
+    <string name="wx_save">Сохранить</string>
+    <string name="wx_clear">Очистить локальные данные о погоде</string>
+    <string name="wx_clear_confirm">Удалить сохранённое местоположение, шаблоны макета, ключи и кэш?</string>
+    <string name="wx_now">Обновление…</string>
+    <string name="wx_retry">Нажмите, чтобы повторить</string>
+    <string name="wx_cached">Последнее обновление</string>
+    <string name="wx_missing">Нет результатов. Попробуйте другой город.</string>
+    <string name="wx_fail">Не удалось обновить. Проверьте подключение и источник.</string>
+    <string name="wx_bad">Проверьте местоположение, настройки источника и поля ответа.</string>
+    <string name="wx_host">Хост API QWeather</string>
+    <string name="wx_key">API-ключ</string>
+    <string name="wx_secret">Ключи остаются на этом устройстве и отправляются только настроенному провайдеру во время запросов. Они включаются в подробную резервную копию, только если выбран чувствительный пункт BYOK.</string>
+    <string name="wx_url">URL для GET · HTTPS</string>
+    <string name="wx_headers">Заголовки · по одному «имя: значение» в строке</string>
+    <string name="wx_mapping">JSONPath · обязательна температура. Используйте $.now.temp или $[0].value. Недоступные поля оставьте пустыми.</string>
+    <string name="wx_detail">Прогноз</string>
+    <string name="wx_humid">Влажность</string>
+    <string name="wx_feels">Ощущается как</string>
+    <string name="wx_precip">Шанс осадков</string>
+    <string name="wx_wind">Скорость ветра</string>
+    <string name="wx_wind_unit">км/ч</string>
+    <string name="wx_forecast_only">Только прогноз</string>
+    <string name="wx_unavailable">Недоступно</string>
+    <string name="wx_open">Open-Meteo · CC BY 4.0</string>
+    <string name="wx_jma">出典：気象庁ホームページ (https://www.jma.go.jp/)</string>
+    <string name="wx_area">Район прогноза</string>
+    <string name="wx_gps_note">Выполняется одно определение местоположения, затем подбирается ближайшее название места. Если название недоступно, сохраняются координаты.</string>
+    <string name="wx_resolving">Определение местоположения…</string>
+    <string name="wx_located">Местоположение задано: %1$s</string>
+    <string name="wx_reverse_fallback">Название места недоступно. Используются текущие координаты.</string>
+    <string name="wx_jma_auto">Использует ваше местоположение для автоматического выбора ближайшего района прогноза JMA.</string>
+    <string name="wx_jma_far">Прогнозы JMA охватывают только Японию. Выберите район прогноза JMA.</string>
+    <string-array name="wx_sources">
+        <item>Open-Meteo</item>
+        <item>JMA · Япония</item>
+        <item>QWeather</item>
+        <item>OpenWeatherMap</item>
+        <item>Seniverse</item>
+        <item>Свой JSON</item>
+    </string-array>
+    <string-array name="wx_skies">
+        <item>Солнечно</item>
+        <item>Ясно</item>
+        <item>Переменная облачность</item>
+        <item>Переменная облачность</item>
+        <item>Пасмурно</item>
+        <item>Небольшой дождь</item>
+        <item>Дождь</item>
+        <item>Гроза</item>
+        <item>Небольшой снег</item>
+        <item>Снег</item>
+        <item>Мокрый снег</item>
+        <item>Туман или дымка</item>
+        <item>Ветрено</item>
+        <item>Неизвестно</item>
+    </string-array>
+    <string-array name="wx_intervals">
+        <item>30 минут</item>
+        <item>1 час</item>
+        <item>2 часа</item>
+        <item>4 часа</item>
+        <item>6 часов</item>
+    </string-array>
+    <string-array name="wx_fields">
+        <item>Температура · °C</item>
+        <item>Описание или код WMO</item>
+        <item>Максимум</item>
+        <item>Минимум</item>
+        <item>Влажность</item>
+            <item>Шанс осадков · %</item>
+        <item>Скорость ветра · км/ч</item>
+</string-array>
+    <string name="wx_no_app">Приложение погоды не найдено</string>
+    <string name="wx_location_source_title">Регион и источник погоды</string>
+    <string name="wx_unconfigured_prompt">Регион не выбран — нажмите для настройки</string>
+    <string name="wx_refresh_now">Обновить сейчас</string>
+    <string name="wx_layout_appearance">Макет и внешний вид</string>
+</resources>

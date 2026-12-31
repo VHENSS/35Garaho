@@ -1,0 +1,93 @@
+<resources>
+    <string name="wx_title">Thời tiết</string>
+    <string name="wx_source">Nhà cung cấp</string>
+    <string name="wx_location">Vị trí</string>
+    <string name="wx_choose">Chọn thành phố</string>
+    <string name="wx_choose_area">Chọn vùng dự báo</string>
+    <string name="wx_tap">Nhấn giữ để thiết lập</string>
+    <string name="wx_location_hint">Thành phố hoặc vĩ độ, kinh độ</string>
+    <string name="wx_find">Tìm kiếm</string>
+    <string name="wx_gps">Dùng vị trí hiện tại một lần</string>
+    <string name="wx_here">Vị trí hiện tại</string>
+    <string name="wx_gps_fail">Không có vị trí. Hãy kiểm tra quyền truy cập và dịch vụ vị trí, hoặc chọn một thành phố.</string>
+    <string name="wx_info">Tìm kiếm thành phố dùng Open-Meteo. Chỉ nhà cung cấp bạn chọn mới nhận tọa độ đã lưu khi làm mới.</string>
+    <string name="wx_refresh">Chu kỳ làm mới</string>
+    <string name="wx_preview">Thử &amp; xem trước</string>
+    <string name="wx_save">Lưu</string>
+    <string name="wx_clear">Xóa dữ liệu thời tiết cục bộ</string>
+    <string name="wx_clear_confirm">Xóa vị trí đã lưu, mẫu bố cục, khóa API và bộ nhớ đệm?</string>
+    <string name="wx_now">Đang cập nhật…</string>
+    <string name="wx_retry">Chạm để thử lại</string>
+    <string name="wx_cached">Cập nhật lần cuối</string>
+    <string name="wx_missing">Không có kết quả. Hãy thử thành phố khác.</string>
+    <string name="wx_fail">Không thể cập nhật. Hãy kiểm tra kết nối và nguồn.</string>
+    <string name="wx_bad">Hãy kiểm tra vị trí, cài đặt nguồn và các trường phản hồi.</string>
+    <string name="wx_host">Máy chủ API QWeather</string>
+    <string name="wx_key">Khóa API</string>
+    <string name="wx_secret">Khóa API được lưu trên thiết bị này và chỉ gửi đến nhà cung cấp đã cấu hình trong lúc gửi yêu cầu. Chúng chỉ được đưa vào bản sao lưu chi tiết khi mục BYOK nhạy cảm được chọn.</string>
+    <string name="wx_url">URL GET · HTTPS</string>
+    <string name="wx_headers">Tiêu đề HTTP · mỗi dòng một cặp tên: giá trị</string>
+    <string name="wx_mapping">JSONPath · nhiệt độ là bắt buộc. Dùng $.now.temp hoặc $[0].value. Để trống các trường không khả dụng.</string>
+    <string name="wx_detail">Dự báo</string>
+    <string name="wx_humid">Độ ẩm</string>
+    <string name="wx_feels">Cảm giác như</string>
+    <string name="wx_precip">Xác suất mưa</string>
+    <string name="wx_wind">Tốc độ gió</string>
+    <string name="wx_wind_unit">km/h</string>
+    <string name="wx_forecast_only">Chỉ dự báo</string>
+    <string name="wx_unavailable">Không khả dụng</string>
+    <string name="wx_open">Open-Meteo · CC BY 4.0</string>
+    <string name="wx_jma">出典：気象庁ホームページ (https://www.jma.go.jp/)</string>
+    <string name="wx_area">Vùng dự báo</string>
+    <string name="wx_gps_note">Dùng một lần định vị, rồi xác định tên địa điểm gần nhất. Nếu không có tên, tọa độ được giữ lại.</string>
+    <string name="wx_resolving">Đang xác định vị trí…</string>
+    <string name="wx_located">Đã đặt vị trí: %1$s</string>
+    <string name="wx_reverse_fallback">Không có tên địa điểm. Đang dùng tọa độ hiện tại.</string>
+    <string name="wx_jma_auto">Dùng vị trí của bạn để tự động chọn vùng dự báo JMA gần nhất.</string>
+    <string name="wx_jma_far">Dự báo JMA chỉ áp dụng cho Nhật Bản. Hãy chọn khu vực dự báo JMA.</string>
+    <string-array name="wx_sources">
+        <item>Open-Meteo</item>
+        <item>JMA · Nhật Bản</item>
+        <item>QWeather</item>
+        <item>OpenWeatherMap</item>
+        <item>Seniverse</item>
+        <item>JSON tùy chỉnh</item>
+    </string-array>
+    <string-array name="wx_skies">
+        <item>Nắng</item>
+        <item>Trời quang</item>
+        <item>Ít mây</item>
+        <item>Ít mây</item>
+        <item>Nhiều mây</item>
+        <item>Mưa nhẹ</item>
+        <item>Mưa</item>
+        <item>Dông</item>
+        <item>Tuyết nhẹ</item>
+        <item>Tuyết</item>
+        <item>Mưa tuyết</item>
+        <item>Sương mù hoặc mù</item>
+        <item>Gió</item>
+        <item>Không rõ</item>
+    </string-array>
+    <string-array name="wx_intervals">
+        <item>30 phút</item>
+        <item>1 giờ</item>
+        <item>2 giờ</item>
+        <item>4 giờ</item>
+        <item>6 giờ</item>
+    </string-array>
+    <string-array name="wx_fields">
+        <item>Nhiệt độ · °C</item>
+        <item>Mô tả hoặc mã WMO</item>
+        <item>Cao nhất</item>
+        <item>Thấp nhất</item>
+        <item>Độ ẩm</item>
+            <item>Xác suất mưa · %</item>
+        <item>Tốc độ gió · km/h</item>
+</string-array>
+    <string name="wx_no_app">Không tìm thấy ứng dụng thời tiết</string>
+    <string name="wx_location_source_title">Vị trí &amp; nguồn thời tiết</string>
+    <string name="wx_unconfigured_prompt">Chưa đặt vị trí — Chạm để cấu hình</string>
+    <string name="wx_refresh_now">Làm mới ngay</string>
+    <string name="wx_layout_appearance">Bố cục &amp; giao diện</string>
+</resources>

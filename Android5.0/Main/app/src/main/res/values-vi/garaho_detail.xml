@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="detail_month_fmt">‹ %1$s ›   (* / #)</string>
+    <string name="detail_today">Hôm nay</string>
+    <string name="detail_tomorrow">Ngày mai</string>
+    <string name="detail_yesterday">Hôm qua</string>
+    <string name="detail_in_days">Sau %1$d ngày</string>
+    <string name="detail_days_ago">%1$d ngày trước</string>
+    <string name="detail_agenda">Lịch biểu</string>
+    <string name="detail_view_agenda">Xem lịch ngày</string>
+    <string name="detail_refresh">Làm mới lịch</string>
+    <string name="detail_no_events">Không có sự kiện</string>
+    <string name="detail_empty_hint">0 Hôm nay · Phím mềm trái: Lịch</string>
+    <string name="detail_all_day">Cả ngày</string>
+    <string name="detail_prev_month">* Tháng trước</string>
+    <string name="detail_next_month"># Tháng sau</string>
+    <string name="detail_system_calendar">Lịch hệ thống</string>
+    <string name="detail_back">Quay lại</string>
+</resources>

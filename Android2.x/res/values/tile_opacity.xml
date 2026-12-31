@@ -1,0 +1,7 @@
+<resources>
+    <string name="z_tile_opacity">Tile opacity</string>
+    <string name="z_tile_opacity_following">Following the global opacity (%1$d%%)</string>
+    <string name="z_tile_opacity_value">Custom opacity: %1$d%%</string>
+    <string name="z_tile_opacity_hint">A tile with its own opacity ignores later changes to the global slider. Use “Follow global opacity” to return it to the shared value.</string>
+    <string name="z_follow_global">Follow global opacity</string>
+</resources>

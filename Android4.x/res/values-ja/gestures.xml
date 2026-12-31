@@ -1,0 +1,5 @@
+<resources>
+    <string name="z_gestures">スワイプ操作</string>
+    <string name="z_swipe_drawer">上へスワイプしてドロワーを開く</string>
+    <string name="z_swipe_settings">下へスワイプして設定を開く</string>
+</resources>

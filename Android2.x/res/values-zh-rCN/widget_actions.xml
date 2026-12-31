@@ -1,0 +1,5 @@
+<resources>
+    <string name="z_widget_edit">编辑组件</string>
+    <string name="z_widget_delete">删除组件</string>
+    <string name="z_pinned">已添加到桌面</string>
+</resources>

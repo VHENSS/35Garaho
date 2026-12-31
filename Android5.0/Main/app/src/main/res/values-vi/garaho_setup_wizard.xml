@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="wiz2_title_mode">Chào mừng đến với 35Garaho</string>
+    <string name="wiz2_lead_mode">Chọn cách bắt đầu. Bạn có thể tinh chỉnh mọi thứ sau.</string>
+    <string name="wiz2_title_keys">Thiết bị &amp; phím</string>
+    <string name="wiz2_lead_keys">Chọn cách hoạt động của phím trên thiết bị này. Mặc định phù hợp với hầu hết điện thoại nắp gập.</string>
+    <string name="wiz2_title_home">Bố cục màn hình chính</string>
+    <string name="wiz2_lead_home">Chọn lưới ô phù hợp với cách bạn dùng bàn phím.</string>
+    <string name="wiz2_title_tiles">Kiểu ô</string>
+    <string name="wiz2_lead_tiles">Chọn mức nền ô hiển thị.</string>
+    <string name="wiz2_title_launcher">Ứng dụng màn hình chính mặc định</string>
+    <string name="wiz2_title_permissions">Quyền</string>
+    <string name="wiz2_title_demo">Thử phím</string>
+    <string name="wiz2_lead_demo">Nhấn phím điều hướng và OK để xem phản hồi.</string>
+    <string name="wiz2_title_ready">Sẵn sàng</string>
+    <string name="wiz2_lead_ready">Mọi thứ đã thiết lập. Bạn có thể thay đổi sau trong Cài đặt.</string>
+    <string name="wiz2_lead_language">Chọn ngôn ngữ dùng cho 35Garaho. Có thể đổi sau.</string>
+    <string name="wiz2_back">Quay lại</string>
+    <string name="wiz2_continue">Tiếp tục</string>
+    <string name="wiz2_start">Bắt đầu dùng 35Garaho</string>
+    <string name="wiz2_section_device">Thiết bị</string>
+    <string name="wiz2_section_keys">Phím</string>
+    <string name="wiz2_section_profile">Hồ sơ phím</string>
+    <string name="wiz2_softkey_layout">Bố trí phím mềm</string>
+    <string name="wiz2_key_learning">Học phím có hướng dẫn</string>
+    <string name="wiz2_key_learning_detail">Học LT, RT, LB, RB và Xóa theo thứ tự.</string>
+    <string name="wiz2_continue_home">Tiếp tục: bố cục màn hình chính</string>
+    <string name="wiz2_language_keep">Giữ ngôn ngữ hiện tại</string>
+    <string name="wiz2_language_change">Đổi ngôn ngữ</string>
+    <string name="wiz2_demo_pressed">Phím đã nhấn</string>
+    <string name="wiz2_demo_waiting">Đang chờ phím…</string>
+    <string name="wiz2_demo_try_ok">Thử phím OK</string>
+</resources>

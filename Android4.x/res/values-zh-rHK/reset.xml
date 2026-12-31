@@ -1,0 +1,17 @@
+<resources>
+    <string name="reset_default">恢復默認</string>
+    <string name="reset_all">全部桌面設置</string>
+    <string name="reset_shadow">陰影與光澤</string>
+    <string name="reset_grid">僅網格與間距</string>
+    <string name="reset_question">確認將此項恢復為默認值？其他設置保持不變。</string>
+    <string name="reset_warning">確認恢復兩個桌面佈局、外觀、抽屜、動效、語言與組件設置？保留隱藏應用、讀音、導入文件、天氣數據和系統授權。</string>
+    <string name="reset_layout_warn">將兩個桌面模式的磁貼、網格和間距恢復為初始佈局？已隱藏應用仍保持隱藏。</string>
+    <string name="reset_light_warn">恢復默認陰影、光澤、光照方向和按壓深度？底色、圓角與佈局保持不變。</string>
+    <string name="reset_drawer_warn">恢復抽屜模式、自由排列位置、間距、快捷菜單與抽屜動畫？</string>
+    <string name="neo_shadow">陰影強度</string>
+    <string name="neo_gloss">光澤強度</string>
+    <string name="neo_custom">自定義</string>
+    <string name="reset_theme">恢復主題默認值</string>
+    <string name="reset_lights">恢復默認陰影與光澤</string>
+    <string name="reset_board">恢復兩個桌面的佈局</string>
+</resources>

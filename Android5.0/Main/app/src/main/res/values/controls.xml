@@ -1,0 +1,28 @@
+<resources>
+    <string name="ctrl_settings">Music &amp; device controls</string>
+    <string name="ctrl_album_radius">Album cover corner radius</string>
+    <string name="ctrl_enable_media">Enable album information</string>
+    <string name="ctrl_media">Media access</string>
+    <string name="ctrl_media_info">To see the current album and cover, allow notification access for 35Garaho. Only media sessions are used; notification content is not read or stored. Playback keys also work without access on supported players.</string>
+    <string name="ctrl_brightness">Change screen brightness</string>
+    <string name="ctrl_brightness_info">The two sun buttons adjust screen brightness across apps and need permission to modify system settings. The other three buttons change media volume.</string>
+    <string name="ctrl_auto">Turn off automatic brightness to set a manual brightness level for this device?</string>
+    <string name="ctrl_idle">No music playing</string>
+    <string name="ctrl_denied">This control is unavailable on this device.</string>
+    <string name="ctrl_fixed">Media volume is fixed on this device.</string>
+    <string name="ctrl_enabled">Allowed</string>
+    <string name="ctrl_level_layout">Brightness &amp; volume layout</string>
+    <string name="ctrl_level_layout_row">Even single row</string>
+    <string name="ctrl_level_layout_grid">Two-row grid</string>
+    <string name="ctrl_level_layout_compact">Centered compact</string>
+    <string name="ctrl_level_layout_hint">Choose how the 4×2 brightness and volume widget arranges its buttons. Their order stays brightness down, brightness up, volume down, volume up, mute.</string>
+    <string name="ctrl_level_buttons">Buttons to show</string>
+    <string name="ctrl_level_buttons_hint">Keep only the functions you need. At least one button must stay visible.</string>
+    <string name="ctrl_level_keep_one">At least one button must stay visible.</string>
+    <string name="ctrl_level_bright_down">Brightness down</string>
+    <string name="ctrl_level_bright_up">Brightness up</string>
+    <string name="ctrl_level_volume_down">Volume down</string>
+    <string name="ctrl_level_volume_up">Volume up</string>
+    <string name="ctrl_level_mute">Mute / unmute</string>
+    <string name="ctrl_music_text">Music text</string>
+</resources>

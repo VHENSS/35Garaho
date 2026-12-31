@@ -1,0 +1,12 @@
+<resources>
+    <string name="reset_default">Khôi phục mặc định</string>
+    <string name="reset_all">Tất cả cài đặt màn hình chính</string>
+    <string name="reset_shadow">Bóng &amp; vùng sáng</string>
+    <string name="reset_grid">Chỉ lưới &amp; khoảng cách</string>
+    <string name="reset_question">Khôi phục mặc định cho mục này? Các cài đặt khác sẽ giữ nguyên.</string>
+    <string name="neo_shadow">Cường độ bóng</string>
+    <string name="neo_gloss">Cường độ vùng sáng</string>
+    <string name="neo_custom">Tùy chỉnh</string>
+    <string name="reset_theme">Khôi phục mặc định chủ đề</string>
+    <string name="reset_lights">Khôi phục mặc định bóng &amp; vùng sáng</string>
+</resources>

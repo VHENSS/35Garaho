@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="z_auto_fill">削除後に自動で詰める</string>
+    <string name="z_bounce">端での跳ね返りの強さ</string>
+    <string name="z_drawer_rows">アプリ一覧の行数</string>
+    <string name="z_gap_link">横と縦の間隔を連動</string>
+</resources>

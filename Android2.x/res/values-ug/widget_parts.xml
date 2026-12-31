@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="widget_parts_title">ئېلېمېنتلار ۋە ئورۇنلار</string>
+    <string name="widget_parts_intro">ھەر بىر ئېلېمېنت مۇستەقىل كۆرسىتىلىدۇ ياكى يوشۇرۇلىدۇ، يۆتكىلىدۇ ۋە چوڭلۇقى ئۆزگەرتىلىدۇ. ئۆزگىرىشلەر كاتەكچىدە دەرھال قوللىنىلىدۇ. سائەت بۆلەكلىرى سائەت تەھرىرلىگۈچىنى ئىشلىتىدۇ؛ بۆلەك بويىچە خەت نۇسخىلىرى «بۆلەك بويىچە خەت نۇسخىلىرى» بۆلىكىدە.</string>
+    <string name="widget_parts_show">بۇ ئېلېمېنتنى كۆرسىتىش</string>
+    <string name="widget_parts_dx">توغرا يۆنىلىش چەتنىشى</string>
+    <string name="widget_parts_dy">تىك يۆنىلىش چەتنىشى</string>
+    <string name="widget_parts_scale">ئېلېمېنت چوڭلۇقى</string>
+    <string name="widget_parts_hidden">يوشۇرۇلغان</string>
+    <string name="widget_parts_reset">بۇ ئېلېمېنتنى قايتا تەڭشەش</string>
+    <string name="widget_parts_reset_all">بارلىق ئېلېمېنتلارنى قايتا تەڭشەش</string>
+    <string name="widget_parts_reset_done">ئېلېمېنت ئورۇنلاشتۇرمىسى قايتا تەڭشەلدى</string>
+    <string name="widget_parts_icon">سىنبەلگە</string>
+    <string name="widget_parts_cover">مۇقاۋا رەسىمى</string>
+    <string name="widget_parts_prev">ئالدىنقى كۇنۇپكا</string>
+    <string name="widget_parts_play">قويۇش / توختىتىش</string>
+    <string name="widget_parts_next">كېيىنكى كۇنۇپكا</string>
+    <string name="widget_parts_bright_down">يورۇقلۇقنى تۆۋەنلىتىش</string>
+    <string name="widget_parts_bright_up">يورۇقلۇقنى ئاشۇرۇش</string>
+    <string name="widget_parts_vol_down">ئاۋازنى تۆۋەنلىتىش</string>
+    <string name="widget_parts_vol_up">ئاۋازنى ئاشۇرۇش</string>
+    <string name="widget_parts_mute">ئاۋازسىزلاشتۇرۇش / ئاۋازنى ئېچىش</string>
+    <string name="widget_parts_forecast">ئالدىن مۆلچەر</string>
+    <string name="widget_parts_align">توغرىلاش</string>
+    <string name="widget_parts_align_follow">ئالدىن بېكىتىلگەنگە ئەگىشىش</string>
+    <string name="widget_parts_align_left">سول</string>
+    <string name="widget_parts_align_center">ئوتتۇرا</string>
+    <string name="widget_parts_align_right">ئوڭ</string>
+    <string name="widget_parts_line_hint">قۇر ئارىلىقى بىر قانچە قۇرلۇق بۆلەكلەرنىڭ قۇر ياكى كۆپ قۇرلۇق ئارىلىقلىرىنى ئۆزگەرتىدۇ؛ يەككە قۇرغا تەسىر كۆرسەتمەيدۇ.</string>
+    <string name="widget_parts_line">قۇر ئارىلىقى</string>
+</resources>

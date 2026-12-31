@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="touchpad_section_title">Vollständige Tastatur &amp; Touchpad</string>
+    <string name="touchpad_enabled_title">Touchpad → Steuerkreuz</string>
+    <string name="touchpad_scope_title">Touchpad-Bereich</string>
+    <string name="touchpad_scope_home">Nur Startseite</string>
+    <string name="touchpad_scope_home_drawer">Startseite + App-Schublade</string>
+    <string name="touchpad_scope_global">Alle Garaho-Oberflächen</string>
+    <string name="touchpad_sensitivity_title">Touchpad-Empfindlichkeit</string>
+    <string name="touchpad_sensitivity_low">Niedrig</string>
+    <string name="touchpad_sensitivity_medium">Mittel</string>
+    <string name="touchpad_sensitivity_high">Hoch</string>
+    <string name="touchpad_invert_vertical_title">Vertikales Wischen umkehren</string>
+    <string name="touchpad_invert_horizontal_title">Horizontales Wischen umkehren</string>
+</resources>

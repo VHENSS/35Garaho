@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="board_mode">Режим главного экрана</string>
+    <string name="board_infinite">Бесконечное пространство</string>
+    <string name="board_set_space_home">Сделать текущую область домашней</string>
+    <string name="board_space_home_saved">Стартовая область сохранена</string>
+    <string name="board_choose_space_home">Выбрать стартовую область</string>
+    <string name="board_space_home_hint">Перемещайте сетку под неподвижной рамкой. Подтвердите выбор, чтобы расширить стол во все стороны.</string>
+    <string name="board_go_space_home">Домой</string>
+    <string name="board_space_home_invalid">В области должна быть хотя бы одна плитка. Передвиньте рамку так, чтобы её края не пересекали плитки.</string>
+    <string name="board_custom_home">Своя стартовая область</string>
+    <string name="board_home_x">Начальный столбец (X)</string>
+    <string name="board_home_y">Начальная строка (Y)</string>
+</resources>

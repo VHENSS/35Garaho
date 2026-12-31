@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="touchpad_section_title">Полная клавиатура и тачпад</string>
+    <string name="touchpad_enabled_title">Тачпад → крестовина</string>
+    <string name="touchpad_scope_title">Область тачпада</string>
+    <string name="touchpad_scope_home">Только рабочий стол</string>
+    <string name="touchpad_scope_home_drawer">Рабочий стол и меню приложений</string>
+    <string name="touchpad_scope_global">Все экраны Garaho</string>
+    <string name="touchpad_sensitivity_title">Чувствительность тачпада</string>
+    <string name="touchpad_sensitivity_low">Низкая</string>
+    <string name="touchpad_sensitivity_medium">Средняя</string>
+    <string name="touchpad_sensitivity_high">Высокая</string>
+    <string name="touchpad_invert_vertical_title">Обратное вертикальное скольжение</string>
+    <string name="touchpad_invert_horizontal_title">Обратное горизонтальное скольжение</string>
+</resources>

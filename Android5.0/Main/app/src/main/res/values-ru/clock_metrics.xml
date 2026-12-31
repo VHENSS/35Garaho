@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="clock_metrics_brightness">Яркость</string>
+    <string name="clock_metrics_volume">Громкость</string>
+    <string name="clock_metrics_battery">Батарея</string>
+    <string name="clock_metrics_kind">Показатель</string>
+    <string name="clock_metrics_kinds">Яркость,Громкость,Батарея</string>
+    <string name="clock_metrics_display">Отображение</string>
+    <string name="clock_metrics_displays">Текст,Кольцо,Кольцо + подпись</string>
+    <string name="clock_metrics_ring_width">Толщина кольца</string>
+    <string name="clock_metrics_hint">Новые блоки яркости, громкости и батареи добавляются кнопкой добавления. Они обновляются примерно раз в секунду. Текстовый режим использует все обычные настройки блока; режимы кольца также используют положение, размер, цвет, непрозрачность, поворот и толщину кольца.</string>
+</resources>

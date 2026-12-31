@@ -1,0 +1,7 @@
+<resources>
+    <string name="z_tile_opacity">Kachel-Deckkraft</string>
+    <string name="z_tile_opacity_following">Folgt der globalen Deckkraft (%1$d%%)</string>
+    <string name="z_tile_opacity_value">Eigene Deckkraft: %1$d%%</string>
+    <string name="z_tile_opacity_hint">Eine Kachel mit eigener Deckkraft ignoriert spätere Änderungen am globalen Schieberegler. Verwende „Globale Deckkraft verwenden“, um sie wieder an den gemeinsamen Wert zu binden.</string>
+    <string name="z_follow_global">Globale Deckkraft verwenden</string>
+</resources>

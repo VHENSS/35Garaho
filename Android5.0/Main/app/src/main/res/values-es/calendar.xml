@@ -1,0 +1,24 @@
+<resources>
+    <string name="cal_heading">Título del calendario</string>
+    <string name="cal_year">Mostrar año</string>
+    <string name="cal_month">Mostrar mes</string>
+    <string name="cal_size">Tamaño del título</string>
+    <string name="cal_edge">Posición</string>
+    <string name="cal_edges">Arriba,Abajo,Izquierda,Derecha</string>
+    <string name="cal_align">Alineación</string>
+    <string name="cal_aligns">Izquierda,Centro,Derecha</string>
+    <string name="cal_offset_x">Desplazamiento horizontal</string>
+    <string name="cal_offset_y">Desplazamiento vertical</string>
+    <string name="cal_list">Mostrar lista de eventos</string>
+    <string name="cal_list_hint">Oculta la lista para dar más espacio a la cuadrícula. Los puntos de eventos siguen visibles.</string>
+    <string name="cal_dates">Semana y días de descanso</string>
+    <string name="cal_preview">Tamaño de vista previa</string>
+    <string name="cal_all_off">Oculta ambos para quitar el título.</string>
+    <string name="cal_events">Eventos</string>
+    <string name="cal_wide_mode">Contenido de 4 × 2</string>
+    <string name="cal_wide_calendar">Solo calendario</string>
+    <string name="cal_wide_agenda">Solo agenda</string>
+    <string name="cal_wide_hint">Un calendario de 4 × 2 muestra la cuadrícula del mes o la lista de eventos, no ambas a la vez. Elegir «Solo agenda» activa también los eventos del sistema y la lista de eventos. El interruptor de la lista se aplica al 4 × 2 de solo agenda y al 4 × 4; el 2 × 2 no cambia.</string>
+    <string name="calendar_language">Idioma del calendario</string>
+    <string name="calendar_language_follow">Seguir el idioma de la aplicación</string>
+</resources>

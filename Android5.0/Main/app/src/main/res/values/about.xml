@@ -1,0 +1,31 @@
+<resources>
+    <string name="about_tag">Portrait physical-keypad tile launcher for Garaho flip phones.</string>
+    <string name="about_intro">A tile-based Android launcher built for portrait Garaho flip phones and other physical-keypad devices. It combines vertical continuous scrolling, a 3 × 4 default grid, layered tile transparency, a softkey bar, Control Center, Music Control, and fine-grained .vhlbackup backup and restore.</string>
+    <string name="about_free">Free to use. This release includes no advertising, analytics, crash reporting or cloud sync.</string>
+    <string name="about_permission">Privacy and permissions</string>
+    <string name="about_calendar">Calendar access lets the Calendar tile read events from your device calendar. The Alarm tile reads the next system alarm and opens the clock app.</string>
+    <string name="about_location">Location access is optional and used once to set a weather location. City searches are sent to Open-Meteo. A forecast request sends the selected forecast area or coordinates to the weather provider you choose.</string>
+    <string name="about_private">Custom weather URLs, headers and API keys are stored in the app’s private storage. Layout JSON backups exclude them; a fine-grained .vhlbackup includes them only when the sensitive BYOK item is selected. Requests send credentials only to the weather service you choose. Use trusted HTTPS endpoints.</string>
+    <string name="about_music">Notification access is optional. It lets the Music tile find active media sessions, show album art and control playback. Notification content is not read or saved.</string>
+    <string name="about_controls">Modify system settings allows the brightness buttons to adjust screen brightness. Media controls change or mute media volume.</string>
+    <string name="about_files">You choose fonts, wallpapers, icons and backup files through the system file picker, which gives the app access only to the file you select. Installed app names and icons are read locally.</string>
+    <string name="about_weather">Weather data</string>
+    <string name="about_attribution">Open-Meteo data is provided under the Creative Commons Attribution 4.0 International license (CC BY 4.0); its free API is intended for non-commercial use — review its terms before commercial use. For locations in Japan, the Japan Meteorological Agency (JMA) is the only permitted forecast source. JMA forecasts are relayed verbatim from the official JMA website without modification; current conditions, when shown, are official AMeDAS observations kept separate from the forecast. JMA forecasts cover Japan only. 出典：気象庁ホームページ (https://www.jma.go.jp/)</string>
+    <string name="about_terms">JMA data usage terms</string>
+    <string name="about_repo">Project repository</string>
+    <string name="about_unpublished">This build does not include a public repository link. Licensing and redistribution details are set out in the bundled LICENSE file.</string>
+    <string name="about_project">Project and licenses</string>
+    <string name="about_license">Licensing</string>
+    <string name="about_status">35Garaho is an independent project. Licensing and redistribution details follow the bundled LICENSE file and the project repository.</string>
+    <string name="about_font">VHENSSans is the author’s original typeface. Its copyright is held separately from the source code; distribution terms for the font are set out in the bundled LICENSE file.</string>
+    <string name="about_icons">Supports third-party icon pack formats. Icons belong to their respective creators.</string>
+    <string name="about_third">Third-party licenses</string>
+    <string name="about_dependencies">Runtime dependencies and their versions. The Apache License 2.0 text below applies to the listed components.</string>
+    <string name="about_independent">35Garaho is an independent project. It is not affiliated with, sponsored by or endorsed by any company.</string>
+    <string name="about_weather_disclaimer">Weather data comes from public third-party services or endpoints you configure. Accuracy, completeness and availability are not guaranteed; do not rely on it as the sole basis for severe-weather warnings or safety decisions.</string>
+    <string name="about_licence_apache_title">Apache License 2.0</string>
+    <string name="about_licence_unicode_title">Unicode License v3</string>
+    <string name="about_licence_unihan_title">Unicode Unihan 18.0 · Unicode License v3</string>
+    <string name="about_licence_notice_title">Unicode readings NOTICE</string>
+    <string name="about_licence_summary_title">License summary</string>
+</resources>

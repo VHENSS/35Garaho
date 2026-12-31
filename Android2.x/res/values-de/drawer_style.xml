@@ -1,0 +1,5 @@
+<resources>
+    <string name="z_rise_bottom">Von unten aufsteigen</string>
+    <string name="z_zoom_tile">Zoom aus der Schubladen-Kachel</string>
+    <string name="z_drawer_labels">App-Namen in der Schublade anzeigen</string>
+</resources>

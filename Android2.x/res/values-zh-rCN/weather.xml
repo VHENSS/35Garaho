@@ -1,0 +1,91 @@
+<resources>
+    <string name="wx_title">天气</string>
+    <string name="wx_source">天气来源</string>
+    <string name="wx_location">地点</string>
+    <string name="wx_choose">选择城市</string>
+    <string name="wx_choose_area">选择预报地区</string>
+    <string name="wx_tap">长按设置</string>
+    <string name="wx_location_hint">城市名或纬度, 经度</string>
+    <string name="wx_find">搜索</string>
+    <string name="wx_gps">使用一次当前位置</string>
+    <string name="wx_here">当前位置</string>
+    <string name="wx_gps_fail">未能定位。请检查权限和定位服务，或手动选择城市。</string>
+    <string name="wx_info">城市搜索由 Open-Meteo 提供。刷新时，已保存的坐标仅发送给所选天气源。</string>
+    <string name="wx_refresh">刷新间隔</string>
+    <string name="wx_preview">测试解析并预览</string>
+    <string name="wx_save">保存</string>
+    <string name="wx_clear">清除本地天气数据</string>
+    <string name="wx_clear_confirm">删除已保存的地点、布局预设、密钥与天气缓存？</string>
+    <string name="wx_now">正在更新…</string>
+    <string name="wx_retry">轻触重试</string>
+    <string name="wx_cached">上次更新</string>
+    <string name="wx_missing">未找到匹配城市，请更换关键词。</string>
+    <string name="wx_fail">更新失败，请检查网络和天气来源。</string>
+    <string name="wx_bad">请检查地点、天气源配置和返回字段。</string>
+    <string name="wx_host">和风天气专属主机名</string>
+    <string name="wx_key">API 密钥</string>
+    <string name="wx_secret">密钥保存在本机，请求时仅发送到配置的服务端；仅在细粒度备份中勾选敏感 BYOK 项时才会写入备份文件。</string>
+    <string name="wx_url">GET 地址 · HTTPS</string>
+    <string name="wx_headers">请求头，每行一个 名称: 值</string>
+    <string name="wx_mapping">JSONPath 温度必填，如 $.now.temp 或 $[0].value。没有的字段留空。</string>
+    <string name="wx_detail">天气预报</string>
+    <string name="wx_humid">湿度</string>
+    <string name="wx_feels">体感</string>
+    <string name="wx_forecast_only">仅有预报</string>
+    <string name="wx_unavailable">暂不可用</string>
+    <string name="wx_open">Open-Meteo · CC BY 4.0</string>
+    <string name="wx_jma">出典：気象庁ホームページ (https://www.jma.go.jp/)</string>
+    <string name="wx_area">预报地区</string>
+    <string name="wx_gps_note">使用一次定位后会解析最近的地名；无法解析地名时保留当前坐标。</string>
+    <string name="wx_resolving">正在解析位置…</string>
+    <string name="wx_located">已定位：%1$s</string>
+    <string name="wx_reverse_fallback">未能解析地名，已使用当前坐标。</string>
+    <string name="wx_jma_auto">按当前位置自动选择最近的日本气象厅预报地区。</string>
+    <string name="wx_jma_far">气象厅预报仅覆盖日本。请选择气象厅预报区域。</string>
+    <string-array name="wx_sources">
+        <item>Open-Meteo</item>
+        <item>日本气象厅 JMA</item>
+        <item>和风天气</item>
+        <item>OpenWeatherMap</item>
+        <item>心知天气</item>
+        <item>自定义 JSON</item>
+    </string-array>
+    <string-array name="wx_skies">
+        <item>晴</item>
+        <item>晴夜</item>
+        <item>多云</item>
+        <item>夜间多云</item>
+        <item>阴</item>
+        <item>小雨</item>
+        <item>中大雨</item>
+        <item>雷阵雨</item>
+        <item>小雪</item>
+        <item>降雪</item>
+        <item>雨夹雪</item>
+        <item>雾霾</item>
+        <item>大风</item>
+        <item>未知</item>
+    </string-array>
+    <string-array name="wx_intervals">
+        <item>30 分钟</item>
+        <item>1 小时</item>
+        <item>2 小时</item>
+        <item>4 小时</item>
+        <item>6 小时</item>
+    </string-array>
+    <string-array name="wx_fields">
+        <item>当前温度 · °C</item>
+        <item>描述或 WMO 天气代码</item>
+        <item>最高温</item>
+        <item>最低温</item>
+        <item>湿度</item>
+    </string-array>
+    <string name="wx_no_app">未找到天气应用</string>
+    <string name="wx_location_source_title">地区与数据源</string>
+    <string name="wx_unconfigured_prompt">未设置地区 — 点击配置</string>
+    <string name="wx_configure_now">配置地区与天气源</string>
+    <string name="wx_refresh_now">立即刷新</string>
+    <string name="wx_layout_appearance">排版与外观</string>
+    <string name="wx_jma_obs">实况 · AMeDAS（日本气象厅）</string>
+    <string name="wx_jma_verbatim">预报 · 从日本气象厅官网的日语原文转载，不作改动</string>
+</resources>

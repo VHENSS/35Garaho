@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- JMA compliance notices and backup category titles. -->
+<resources>
+    <string name="dsh_backup_orientation">Bildschirmausrichtung</string>
+    <string name="dsh_wx_jma_only_title">Japan-Wetter: nur JMA</string>
+    <string name="dsh_wx_jma_only_notice">Dieser Ort liegt in Japan. Nach dem japanischen Wetterdienstgesetz stammen Vorhersagen für Japan ausschließlich von der Japanischen Wetterbehörde (JMA). Andere Vorhersagequellen sind für diesen Ort gesperrt. Wählen Sie „Zu JMA wechseln“, um das nächstgelegene offizielle JMA-Vorhersagegebiet zu verwenden.</string>
+    <string name="dsh_wx_jma_switch">Zu JMA wechseln</string>
+    <string name="dsh_wx_jma_blocked_tile">Japan: nur JMA. Zum Wechseln tippen.</string>
+    <string name="dsh_wx_tls_failure">Die sichere Verbindung konnte nicht aufgebaut werden. Es wurden keine Daten angezeigt. Bitte prüfen Sie das Netzwerk und versuchen Sie es erneut.</string>
+    <string name="dsh_wx_obs_temp">Temperatur</string>
+    <string name="dsh_wx_obs_humidity">Luftfeuchtigkeit</string>
+    <string name="dsh_wx_obs_high">Heutige Höchsttemperatur (Beobachtung)</string>
+    <string name="dsh_wx_obs_low">Heutige Tiefsttemperatur (Beobachtung)</string>
+    <string name="dsh_wx_jma_publishing_office">Herausgeber</string>
+    <string name="dsh_wx_jma_report_datetime">Ausgegeben am</string>
+    <string name="dsh_wx_jma_target_area">Zielgebiet</string>
+    <string name="dsh_wx_jma_overview">Wetterüberblick (unverändert)</string>
+</resources>

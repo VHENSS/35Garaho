@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="settings_section_reset">Restablecer</string>
+    <string name="settings_theme_shape">Forma y esquinas</string>
+    <string name="settings_theme_surface">Superficie</string>
+    <string name="settings_theme_lighting">Relieve y luz</string>
+    <string name="settings_theme_frost">Escarcha y desenfoque</string>
+</resources>

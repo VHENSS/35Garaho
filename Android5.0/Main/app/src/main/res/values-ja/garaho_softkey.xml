@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="softkey_bar_engine">ソフトキーバー方式</string>
+    <string name="softkey_engine_custom">アプリ独自バー（標準）</string>
+    <string name="softkey_engine_oem">システムソフトキー連動</string>
+    <string name="softkey_auto_hide_sys_nav">システムナビバーを自動で隠す</string>
+    <string name="softkey_oem_detected">システムソフトキー連動に対応：%1$s</string>
+    <string name="softkey_oem_unsupported">この端末はシステムソフトキー連動に対応していないため、アプリ独自バーを使用します。</string>
+    <string name="drawer_icon_size">アプリ一覧のアイコンサイズ</string>
+    <string name="show_shortcut_indicators">ショートカットキーを表示</string>
+</resources>

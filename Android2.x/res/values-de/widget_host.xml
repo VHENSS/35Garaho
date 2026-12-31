@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="widget_host_add">Drittanbieter-Widget hinzufügen</string>
+    <string name="widget_host_experimental">Drittanbieter-Widgets lassen sich wie andere Kacheln verschieben, vergrößern und entfernen; die Schaltflächen im Widget sind bedienbar. Manche Widgets werden möglicherweise nicht korrekt dargestellt.</string>
+    <string name="widget_host_failed">Widget konnte nicht hinzugefügt werden</string>
+    <string name="widget_host_tile">App-Widget · %1$s</string>
+</resources>

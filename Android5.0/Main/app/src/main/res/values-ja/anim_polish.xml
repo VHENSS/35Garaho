@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="motion_all_off">すべてのアニメーションを無効化</string>
+    <string name="motion_all_off_hint">下のすべてのアニメーション設定より優先されます。アプリの開閉、アプリ一覧、ダイアログ、ボタンの反応、テーマのフェード、ホームの動きはすべて即時になります。個別スイッチの値は保持されます。</string>
+</resources>

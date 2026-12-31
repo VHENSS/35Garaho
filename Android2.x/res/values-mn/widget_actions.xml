@@ -1,0 +1,5 @@
+<resources>
+    <string name="z_widget_edit">Виджет засварлах</string>
+    <string name="z_widget_delete">Виджет устгах</string>
+    <string name="z_pinned">Дэлгэцэнд нэмэгдлээ</string>
+</resources>

@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="drawer_anim_section">Drawer animations</string>
+    <string name="drawer_hide_hint">Show Drawer Top Hint</string>
+    <string name="drawer_open_anim">Open animation</string>
+    <string name="drawer_open_anim_hint">Applies the selected transition when the app drawer opens.</string>
+    <string name="drawer_close_anim">Close animation</string>
+    <string name="drawer_close_anim_hint">Applies the selected transition when the app drawer closes.</string>
+    <string name="drawer_anim_all_off">All motion off</string>
+</resources>

@@ -1,0 +1,7 @@
+<resources>
+    <string name="z_tile_opacity">Хавтангийн тунгалалт</string>
+    <string name="z_tile_opacity_following">Ерөнхий тунгалалтыг дагаж байна (%1$d%%)</string>
+    <string name="z_tile_opacity_value">Өөрийн тунгалалт: %1$d%%</string>
+    <string name="z_tile_opacity_hint">Өөрийн тунгалалттай хавтан нь ерөнхий гулсуурын дараагийн өөрчлөлтийг үл тоомсорлоно. Хуваалцсан утга руу буцаахын тулд “Ерөнхий тунгалалтыг дагах”-ыг ашиглана уу.</string>
+    <string name="z_follow_global">Ерөнхий тунгалалтыг дагах</string>
+</resources>

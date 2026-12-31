@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="widget_studio_title">外觀與交互</string>
+    <string name="widget_studio_hint">調整此組件的繪製方式與點擊行為，修改會立即生效。</string>
+    <string name="widget_studio_open_app">點擊打開</string>
+    <string name="widget_studio_appearance">內容縮放與偏移</string>
+    <string name="widget_studio_scale">內容縮放</string>
+    <string name="widget_studio_dx">水平偏移</string>
+    <string name="widget_studio_dy">垂直偏移</string>
+    <string name="widget_studio_padding">組件內邊距…</string>
+    <string name="widget_studio_size">磁貼尺寸</string>
+    <string name="widget_studio_edit_content">編輯內容 / 按鈕</string>
+    <string name="widget_studio_reset">重置縮放、偏移與點擊目標</string>
+    <string name="widget_studio_reset_done">已重置組件默認設置</string>
+    <string name="widget_studio_chooser_title">點擊動作 · %1$s</string>
+    <string name="widget_studio_chooser_hint">選擇點擊這個組件時執行的動作。自動推薦會挑選已安裝應用，找不到時使用系統入口。</string>
+    <string name="widget_studio_open_none">不執行操作</string>
+    <string name="widget_studio_installed_apps">已安裝應用</string>
+    <string name="widget_studio_no_apps">沒有可用的已安裝應用</string>
+    <string name="widget_studio_open_auto">自動推薦 · %1$s</string>
+    <string name="widget_studio_open_auto_none">自動推薦 · 沒有匹配的應用</string>
+    <string name="widget_studio_system_alarm">系統鬧鐘</string>
+    <string name="widget_studio_system_calendar">系統日曆</string>
+    <string name="widget_studio_system_weather">網頁搜索天氣</string>
+    <string name="widget_studio_system_settings">系統設置</string>
+</resources>

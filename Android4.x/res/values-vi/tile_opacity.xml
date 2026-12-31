@@ -1,0 +1,7 @@
+<resources>
+    <string name="z_tile_opacity">Độ mờ ô</string>
+    <string name="z_tile_opacity_following">Đang theo độ mờ chung (%1$d%%)</string>
+    <string name="z_tile_opacity_value">Độ mờ tùy chỉnh: %1$d%%</string>
+    <string name="z_tile_opacity_hint">Ô có độ mờ riêng sẽ bỏ qua các thay đổi sau đó của thanh trượt chung. Dùng “Theo độ mờ chung” để đưa ô về giá trị dùng chung.</string>
+    <string name="z_follow_global">Theo độ mờ chung</string>
+</resources>

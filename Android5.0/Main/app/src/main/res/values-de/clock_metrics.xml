@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="clock_metrics_brightness">Helligkeit</string>
+    <string name="clock_metrics_volume">Lautstärke</string>
+    <string name="clock_metrics_battery">Akku</string>
+    <string name="clock_metrics_kind">Messwert</string>
+    <string name="clock_metrics_kinds">Helligkeit,Lautstärke,Akku</string>
+    <string name="clock_metrics_display">Anzeige</string>
+    <string name="clock_metrics_displays">Text,Ring,Ring + Beschriftung</string>
+    <string name="clock_metrics_ring_width">Ringdicke</string>
+    <string name="clock_metrics_hint">Neue Blöcke für Helligkeit, Lautstärke und Akku fügen Sie über die Schaltfläche „Hinzufügen“ hinzu. Sie aktualisieren sich etwa einmal pro Sekunde. Der Textmodus nutzt alle normalen Blocksteuerungen; die Ringmodi nutzen zusätzlich Position, Größe, Farbe, Deckkraft, Drehung und Ringdicke.</string>
+</resources>

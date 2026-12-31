@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="widget_host_add">Thêm widget bên thứ ba</string>
+    <string name="widget_host_failed">Không thể thêm widget</string>
+</resources>

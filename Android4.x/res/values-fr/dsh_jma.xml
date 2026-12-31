@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- JMA compliance notices and backup category titles. -->
+<resources>
+    <string name="dsh_backup_orientation">Orientation de l\'écran</string>
+    <string name="dsh_wx_jma_only_title">Prévisions pour le Japon : JMA uniquement</string>
+    <string name="dsh_wx_jma_only_notice">Ce lieu se trouve au Japon. Conformément à la loi japonaise sur les services météorologiques, les prévisions pour le Japon proviennent uniquement de l\'Agence météorologique du Japon (JMA). Les autres sources de prévision sont bloquées pour ce lieu. Appuyez sur « Passer à la JMA » pour utiliser le bureau de prévision officiel de la JMA le plus proche.</string>
+    <string name="dsh_wx_jma_switch">Passer à la JMA</string>
+    <string name="dsh_wx_jma_blocked_tile">Japon : JMA uniquement. Appuyez pour changer.</string>
+    <string name="dsh_wx_tls_failure">La connexion sécurisée n\'a pas pu être établie. Aucune donnée n\'a été affichée. Vérifiez le réseau et réessayez.</string>
+    <string name="dsh_wx_obs_temp">Température</string>
+    <string name="dsh_wx_obs_humidity">Humidité</string>
+    <string name="dsh_wx_obs_high">Maximum du jour (observé)</string>
+    <string name="dsh_wx_obs_low">Minimum du jour (observé)</string>
+    <string name="dsh_wx_jma_publishing_office">Bureau émetteur</string>
+    <string name="dsh_wx_jma_report_datetime">Publié le</string>
+    <string name="dsh_wx_jma_target_area">Zone concernée</string>
+    <string name="dsh_wx_jma_overview">Aperçu (texte original)</string>
+</resources>

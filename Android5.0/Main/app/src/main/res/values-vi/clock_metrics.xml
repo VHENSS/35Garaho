@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="clock_metrics_brightness">Độ sáng</string>
+    <string name="clock_metrics_volume">Âm lượng</string>
+    <string name="clock_metrics_battery">Pin</string>
+    <string name="clock_metrics_kind">Chỉ số</string>
+    <string name="clock_metrics_kinds">Độ sáng,Âm lượng,Pin</string>
+    <string name="clock_metrics_display">Hiển thị</string>
+    <string name="clock_metrics_displays">Văn bản,Vòng,Vòng + nhãn</string>
+    <string name="clock_metrics_ring_width">Độ dày vòng</string>
+    <string name="clock_metrics_hint">Các khối mới cho độ sáng, âm lượng và pin được thêm từ nút thêm. Chúng làm mới khoảng mỗi giây. Chế độ văn bản dùng mọi điều khiển khối thông thường; chế độ vòng còn dùng vị trí, cỡ, màu, độ mờ, xoay và độ dày vòng.</string>
+</resources>

@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="wle_title">Editar %1$s</string>
+    <string name="wle_hint">Arrastra un tirador en la cuadrícula: se ajusta a la cuadrícula, al centro y a los demás elementos. Toca un tirador o elige un elemento de la lista superior.</string>
+    <string name="wle_snap">Ajuste a la cuadrícula y los elementos</string>
+    <string name="wle_align_tile">Alinear al mosaico</string>
+    <string name="wle_left">Izquierda</string>
+    <string name="wle_center">Centro</string>
+    <string name="wle_right">Derecha</string>
+    <string name="wle_top">Arriba</string>
+    <string name="wle_middle">Medio</string>
+    <string name="wle_bottom">Abajo</string>
+    <string name="wle_font">Fuente de este elemento</string>
+    <string name="wle_content">Contenido, botones e interruptores…</string>
+    <string name="wle_whole">Widget completo</string>
+    <string name="wle_whole_hint">Afecta a todos los elementos a la vez; los desplazamientos por elemento se mantienen aparte.</string>
+    <string name="wle_reset_layout">Restablecer disposición</string>
+    <string name="wle_reset_done">Disposición restablecida</string>
+    <string name="wle_not_drawn">Este elemento no se dibuja en la disposición actual del mosaico. Sus ajustes se guardan y se aplicarán cuando la disposición del contenido lo muestre.</string>
+</resources>

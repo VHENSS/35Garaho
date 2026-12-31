@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="widget_parts_title">元素与位置</string>
+    <string name="widget_parts_intro">每个元素都可单独显示或隐藏、移动和缩放，修改会在磁贴上实时生效。时钟的各个块请使用时钟编辑器；逐部分字体在“逐部分字体”中设置。</string>
+    <string name="widget_parts_show">显示这个元素</string>
+    <string name="widget_parts_dx">水平偏移</string>
+    <string name="widget_parts_dy">垂直偏移</string>
+    <string name="widget_parts_scale">元素大小</string>
+    <string name="widget_parts_hidden">已隐藏</string>
+    <string name="widget_parts_reset">重置这个元素</string>
+    <string name="widget_parts_reset_all">重置所有元素</string>
+    <string name="widget_parts_reset_done">元素布局已重置</string>
+    <string name="widget_parts_icon">图标</string>
+    <string name="widget_parts_cover">封面</string>
+    <string name="widget_parts_prev">上一首按钮</string>
+    <string name="widget_parts_play">播放 / 暂停</string>
+    <string name="widget_parts_next">下一首按钮</string>
+    <string name="widget_parts_bright_down">降低亮度</string>
+    <string name="widget_parts_bright_up">提高亮度</string>
+    <string name="widget_parts_vol_down">降低音量</string>
+    <string name="widget_parts_vol_up">提高音量</string>
+    <string name="widget_parts_mute">静音 / 取消静音</string>
+    <string name="widget_parts_forecast">预报</string>
+    <string name="widget_parts_align">对齐</string>
+    <string name="widget_parts_align_follow">跟随预设</string>
+    <string name="widget_parts_align_left">左对齐</string>
+    <string name="widget_parts_align_center">居中</string>
+    <string name="widget_parts_align_right">右对齐</string>
+    <string name="widget_parts_line_hint">行距用于有多行/多列的部件；单行文字不受影响。</string>
+    <string name="widget_parts_line">行距</string>
+</resources>

@@ -1,0 +1,24 @@
+<resources>
+    <string name="cal_heading">Calendar title</string>
+    <string name="cal_year">Show year</string>
+    <string name="cal_month">Show month</string>
+    <string name="cal_size">Title size</string>
+    <string name="cal_edge">Position</string>
+    <string name="cal_edges">Top,Bottom,Left,Right</string>
+    <string name="cal_align">Alignment</string>
+    <string name="cal_aligns">Left,Center,Right</string>
+    <string name="cal_offset_x">Horizontal offset</string>
+    <string name="cal_offset_y">Vertical offset</string>
+    <string name="cal_list">Show event list</string>
+    <string name="cal_list_hint">Hide the list to give the grid more room. Event dots stay visible.</string>
+    <string name="cal_dates">Week and days off</string>
+    <string name="cal_preview">Preview size</string>
+    <string name="cal_all_off">Hide both to remove the title.</string>
+    <string name="cal_events">Events</string>
+    <string name="cal_wide_mode">4 × 2 content</string>
+    <string name="cal_wide_calendar">Calendar only</string>
+    <string name="cal_wide_agenda">Agenda only</string>
+    <string name="cal_wide_hint">A 4 × 2 calendar shows either the month grid or the event list, not both. Choosing Agenda also turns on system events and the event list. The list switch applies to Agenda-only 4 × 2 and to 4 × 4; 2 × 2 is unchanged.</string>
+    <string name="calendar_language">Calendar language</string>
+    <string name="calendar_language_follow">Follow app language</string>
+</resources>

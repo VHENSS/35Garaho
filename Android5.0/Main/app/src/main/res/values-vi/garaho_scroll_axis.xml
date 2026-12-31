@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="scroll_axis_home_direction">Hướng cuộn màn hình chính</string>
+    <string name="scroll_axis_drawer_direction">Hướng cuộn ngăn ứng dụng</string>
+    <string name="scroll_axis_down">Vô hạn xuống dưới</string>
+    <string name="scroll_axis_right">Vô hạn sang phải</string>
+</resources>

@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="widget_parts_title">Элемент ба байрлал</string>
+    <string name="widget_parts_intro">Элемент бүрийг тус тусад нь харуулах, нуух, хөдөлгөх, хэмжээг өөрчлөх боломжтой. Өөрчлөлтүүд хавтан дээр шууд хэрэгжинэ. Цагны блокуудыг цагны засварлагчаар засварлана; хэсэг тус бүрийн фонт нь “Хэсэг тус бүрийн фонт” хэсэгт байна.</string>
+    <string name="widget_parts_show">Энэ элементийг харуулах</string>
+    <string name="widget_parts_dx">Хэвтээ шилжилт</string>
+    <string name="widget_parts_dy">Босоо шилжилт</string>
+    <string name="widget_parts_scale">Элементийн хэмжээ</string>
+    <string name="widget_parts_hidden">Нуугдсан</string>
+    <string name="widget_parts_reset">Энэ элементийг сэргээх</string>
+    <string name="widget_parts_reset_all">Бүх элементийг сэргээх</string>
+    <string name="widget_parts_reset_done">Элементийн байрлал сэргээгдлээ</string>
+    <string name="widget_parts_icon">Дүрс</string>
+    <string name="widget_parts_cover">Цомгийн зураг</string>
+    <string name="widget_parts_prev">Өмнөх товч</string>
+    <string name="widget_parts_play">Тоглуулах / түр зогсоох</string>
+    <string name="widget_parts_next">Дараах товч</string>
+    <string name="widget_parts_bright_down">Гэрэлтүүлэг багасгах</string>
+    <string name="widget_parts_bright_up">Гэрэлтүүлэг нэмэх</string>
+    <string name="widget_parts_vol_down">Дуу багасгах</string>
+    <string name="widget_parts_vol_up">Дуу нэмэх</string>
+    <string name="widget_parts_mute">Дуугүй болгох / дуу оруулах</string>
+    <string name="widget_parts_forecast">Урьдчилсан мэдээ</string>
+    <string name="widget_parts_align">Зэрэгцүүлэлт</string>
+    <string name="widget_parts_align_follow">Урьдчилан тохируулгыг дагах</string>
+    <string name="widget_parts_align_left">Зүүн</string>
+    <string name="widget_parts_align_center">Төв</string>
+    <string name="widget_parts_align_right">Баруун</string>
+    <string name="widget_parts_line_hint">Мөрийн зай нь хэд хэдэн мөртэй хэсгүүдийн мөр эсвэл олон мөрийн завыг өөрчилнө; нэг мөрөнд үйлчлэхгүй.</string>
+    <string name="widget_parts_line">Мөрийн зай</string>
+</resources>

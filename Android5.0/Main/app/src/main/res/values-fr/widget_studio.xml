@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="widget_studio_title">Apparence &amp; interaction</string>
+    <string name="widget_studio_open_app">Ouvrir l\'application</string>
+    <string name="widget_studio_scale">Échelle du contenu</string>
+    <string name="widget_studio_dx">Décalage horizontal</string>
+    <string name="widget_studio_dy">Décalage vertical</string>
+    <string name="widget_studio_size">Taille de la tuile</string>
+    <string name="widget_studio_chooser_title">Action au toucher · %1$s</string>
+    <string name="widget_studio_open_none">Aucune action</string>
+    <string name="widget_studio_no_apps">Aucune application installée disponible</string>
+    <string name="widget_studio_open_auto">Automatique · %1$s</string>
+    <string name="widget_studio_open_auto_none">Automatique · aucune application correspondante</string>
+    <string name="widget_studio_system_alarm">Alarme système</string>
+    <string name="widget_studio_system_calendar">Calendrier système</string>
+    <string name="widget_studio_system_settings">Réglages système</string>
+</resources>

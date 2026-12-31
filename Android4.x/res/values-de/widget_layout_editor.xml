@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="wle_title">%1$s bearbeiten</string>
+    <string name="wle_hint">Ziehe einen Griff im Raster — er rastet am Raster, an der Mitte und an anderen Elementen ein. Tippe auf einen Griff oder wähle ein Element aus der Liste oben.</string>
+    <string name="wle_snap">An Raster &amp; Elementen einrasten</string>
+    <string name="wle_align_tile">An Kachel ausrichten</string>
+    <string name="wle_left">Links</string>
+    <string name="wle_center">Mitte</string>
+    <string name="wle_right">Rechts</string>
+    <string name="wle_top">Oben</string>
+    <string name="wle_middle">Mitte</string>
+    <string name="wle_bottom">Unten</string>
+    <string name="wle_font">Schrift für dieses Element</string>
+    <string name="wle_content">Inhalt, Schaltflächen &amp; Schalter…</string>
+    <string name="wle_whole">Gesamtes Widget</string>
+    <string name="wle_whole_hint">Wirkt gemeinsam auf alle Elemente; die Versätze pro Element bleiben getrennt.</string>
+    <string name="wle_reset_layout">Layout zurücksetzen</string>
+    <string name="wle_reset_done">Layout zurückgesetzt</string>
+    <string name="wle_not_drawn">Dieses Element wird im aktuellen Kachel-Layout nicht dargestellt. Seine Einstellungen werden gespeichert und gelten, sobald das Inhalts-Layout es anzeigt.</string>
+</resources>

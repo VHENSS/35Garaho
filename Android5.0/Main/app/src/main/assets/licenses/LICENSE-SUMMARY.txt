@@ -1,0 +1,14 @@
+Third-party licence summary (Main_Android5 build)
+================================================
+
+AndroidX libraries (androidx.*)  — Apache License 2.0
+Kotlin standard library (org.jetbrains.kotlin:kotlin-stdlib) — Apache License 2.0
+Kotlin Coroutines (org.jetbrains.kotlinx:kotlinx-coroutines-*) — Apache License 2.0
+JetBrains annotations (org.jetbrains:annotations) — Apache License 2.0
+Guava listenablefuture (com.google.guava:listenablefuture) — Apache License 2.0
+Google desugar_jdk_libs 2.1.5 (com.android.tools:desugar_jdk_libs) —
+  GPL-2.0 with the Classpath Exception
+  https://github.com/google/desugar_jdk_libs/blob/master/LICENSE
+  https://www.gnu.org/licenses/old-licenses/gpl-2.0.html
+The full Apache License 2.0 text is in Apache-2.0.txt; the complete list of
+resolved coordinates is in modules.txt.

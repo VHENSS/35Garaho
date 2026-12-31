@@ -1,0 +1,5 @@
+<resources>
+    <string name="number_edit_range">Cho phép: %1$s – %2$s</string>
+    <string name="number_edit_error">Nhập giá trị từ %1$s đến %2$s.</string>
+    <string name="number_edit_hint">Chạm hai lần để nhập giá trị</string>
+</resources>

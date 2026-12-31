@@ -1,0 +1,5 @@
+<resources>
+    <string name="z_rise_bottom">Доороос дээш гарах</string>
+    <string name="z_zoom_tile">Шүүгээний хавтангаас томрох</string>
+    <string name="z_drawer_labels">Шүүгээнд аппын нэрийг харуулах</string>
+</resources>

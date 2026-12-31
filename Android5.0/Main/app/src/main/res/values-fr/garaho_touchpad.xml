@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="touchpad_section_title">Clavier complet et pavé tactile</string>
+    <string name="touchpad_enabled_title">Pavé tactile → croix directionnelle</string>
+    <string name="touchpad_scope_title">Portée du pavé tactile</string>
+    <string name="touchpad_scope_home">Accueil uniquement</string>
+    <string name="touchpad_scope_home_drawer">Accueil + tiroir des applications</string>
+    <string name="touchpad_scope_global">Tous les écrans Garaho</string>
+    <string name="touchpad_sensitivity_title">Sensibilité du pavé tactile</string>
+    <string name="touchpad_sensitivity_low">Faible</string>
+    <string name="touchpad_sensitivity_medium">Moyenne</string>
+    <string name="touchpad_sensitivity_high">Élevée</string>
+    <string name="touchpad_invert_vertical_title">Inverser le balayage vertical</string>
+    <string name="touchpad_invert_horizontal_title">Inverser le balayage horizontal</string>
+</resources>

@@ -1,0 +1,24 @@
+<resources>
+    <string name="cal_heading">日历标题</string>
+    <string name="cal_year">显示年份</string>
+    <string name="cal_month">显示月份</string>
+    <string name="cal_size">标题字号</string>
+    <string name="cal_edge">标题位置</string>
+    <string name="cal_edges">上方,下方,左侧,右侧</string>
+    <string name="cal_align">水平对齐</string>
+    <string name="cal_aligns">居左,居中,居右</string>
+    <string name="cal_offset_x">左右偏移</string>
+    <string name="cal_offset_y">上下偏移</string>
+    <string name="cal_list">显示日程列表</string>
+    <string name="cal_list_hint">隐藏列表后，月历会铺满空出的区域，并保留日程圆点。</string>
+    <string name="cal_dates">星期与休息日</string>
+    <string name="cal_preview">预览尺寸</string>
+    <string name="cal_all_off">两项均关闭即可隐藏标题。</string>
+    <string name="cal_events">日程</string>
+    <string name="cal_wide_mode">4 × 2 内容</string>
+    <string name="cal_wide_calendar">仅日历</string>
+    <string name="cal_wide_agenda">仅日程</string>
+    <string name="cal_wide_hint">4 × 2 日历只显示月历或日程列表其中之一，不会并排完整显示。选择「仅日程」会同时开启系统日程与日程列表；「显示日程列表」开关作用于「仅日程」的 4 × 2 与 4 × 4，2 × 2 保持不变。</string>
+    <string name="calendar_language">日历语言</string>
+    <string name="calendar_language_follow">跟随应用语言</string>
+</resources>

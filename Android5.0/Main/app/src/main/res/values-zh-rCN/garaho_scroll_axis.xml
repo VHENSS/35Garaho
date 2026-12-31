@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="scroll_axis_home_direction">桌面滚动方向</string>
+    <string name="scroll_axis_drawer_direction">应用抽屉滚动方向</string>
+    <string name="scroll_axis_down">无限向下</string>
+    <string name="scroll_axis_right">无限向右</string>
+</resources>

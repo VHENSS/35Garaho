@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="wle_title">Chỉnh sửa %1$s</string>
+    <string name="wle_hint">Kéo một tay nắm trên lưới — tay nắm sẽ bắt dính vào lưới, tâm và các phần tử khác. Chạm vào tay nắm hoặc chọn một phần tử từ danh sách phía trên.</string>
+    <string name="wle_snap">Bắt dính vào lưới &amp; phần tử</string>
+    <string name="wle_align_tile">Căn theo ô</string>
+    <string name="wle_left">Trái</string>
+    <string name="wle_center">Giữa</string>
+    <string name="wle_right">Phải</string>
+    <string name="wle_top">Trên</string>
+    <string name="wle_middle">Giữa dọc</string>
+    <string name="wle_bottom">Dưới</string>
+    <string name="wle_font">Phông chữ cho phần tử này</string>
+    <string name="wle_content">Nội dung, nút &amp; công tắc…</string>
+    <string name="wle_whole">Toàn bộ tiện ích</string>
+    <string name="wle_whole_hint">Ảnh hưởng đến mọi phần tử cùng lúc; độ lệch riêng của từng phần tử vẫn tách biệt.</string>
+    <string name="wle_reset_layout">Đặt lại bố cục</string>
+    <string name="wle_reset_done">Đã đặt lại bố cục</string>
+    <string name="wle_not_drawn">Phần tử này không được vẽ trong bố cục ô hiện tại. Cài đặt của nó vẫn được lưu và sẽ áp dụng khi bố cục nội dung hiển thị nó.</string>
+</resources>

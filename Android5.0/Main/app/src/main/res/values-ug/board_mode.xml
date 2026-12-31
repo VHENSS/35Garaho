@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="board_mode">ئۈستەل يۈزى ھالىتى</string>
+    <string name="board_infinite">چەكسىز بوشلۇق</string>
+    <string name="board_set_space_home">نۆۋەتتىكى كۆرۈنۈشنى باش بەت قىلىش</string>
+    <string name="board_space_home_saved">باش بەت دائىرىسى ساقلاندى</string>
+    <string name="board_choose_space_home">باش بەت دائىرىسىنى تاللاش</string>
+    <string name="board_space_home_hint">كاتەكچىنى مۇقىم رامكا ئاستىدا سۆرەڭ. جەزملەشتۈرگەندىن كېيىن تۆت تەرەپكە كېڭەيتەلەيسىز.</string>
+    <string name="board_go_space_home">باش بەتكە قايتىش</string>
+    <string name="board_space_home_invalid">ئاز دېگەندە بىر كاتەكچە بولۇشى كېرەك. رامكىنىڭ ھېچبىر چېتى كاتەكچەنى كېسىپ ئۆتمەيدىغان قىلىپ تاللانمىنى يۆتكەڭ.</string>
+    <string name="board_custom_home">ئىختىيارى باش بەت دائىرىسى</string>
+    <string name="board_home_x">باشلىنىش ستونى (X)</string>
+    <string name="board_home_y">باشلىنىش قۇرى (Y)</string>
+</resources>

@@ -1,0 +1,5 @@
+<resources>
+    <string name="z_rise_bottom">Monter depuis le bas</string>
+    <string name="z_zoom_tile">Zoom depuis la tuile du tiroir</string>
+    <string name="z_drawer_labels">Afficher les noms d\'applications dans le tiroir</string>
+</resources>

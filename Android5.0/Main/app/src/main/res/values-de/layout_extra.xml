@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="z_auto_fill">Lücken nach dem Entfernen automatisch füllen</string>
+    <string name="z_bounce">Federstärke am Rand</string>
+    <string name="z_drawer_rows">App-Listen-Zeilen</string>
+    <string name="z_gap_link">Horizontalen &amp; vertikalen Abstand verknüpfen</string>
+</resources>

@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="settings_section_reset">قايتا تەڭشەش</string>
+    <string name="settings_theme_shape">شەكىل ۋە بۇرجەكلەر</string>
+    <string name="settings_theme_surface">يۈز</string>
+    <string name="settings_theme_lighting">بارىلېف ۋە نۇر</string>
+    <string name="settings_theme_frost">مۇز ۋە خىرەلەش</string>
+</resources>

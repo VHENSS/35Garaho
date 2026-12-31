@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="touchpad_section_title">پۈتۈن ھەرپ تاختىسى ۋە سەزگۈر تاختا</string>
+    <string name="touchpad_enabled_title">سەزگۈر تاختا → يۆنىلىش كۇنۇپكىسى</string>
+    <string name="touchpad_scope_title">سەزگۈر تاختا دائىرىسى</string>
+    <string name="touchpad_scope_home">پەقەت باش ئېكران</string>
+    <string name="touchpad_scope_home_drawer">باش ئېكران ۋە ئەپ تارتمىسى</string>
+    <string name="touchpad_scope_global">بارلىق Garaho كۆرۈنۈشلىرى</string>
+    <string name="touchpad_sensitivity_title">سەزگۈر تاختا سەزگۈرلۈكى</string>
+    <string name="touchpad_sensitivity_low">تۆۋەن</string>
+    <string name="touchpad_sensitivity_medium">ئوتتۇرا</string>
+    <string name="touchpad_sensitivity_high">يۇقىرى</string>
+    <string name="touchpad_invert_vertical_title">بويىغا سىيرىشنى تەتۈرلەش</string>
+    <string name="touchpad_invert_horizontal_title">توغرىسىغا سىيرىشنى تەتۈرلەش</string>
+</resources>

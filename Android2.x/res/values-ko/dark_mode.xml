@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="v_dark_mode">다크 모드</string>
+    <string name="v_dark_hint">시스템 설정을 따르거나 모든 테마, 배경, 대화상자, 위젯을 라이트/다크로 고정합니다. 다크 모드는 전용 어두운 표면 팔레트를 사용하며 라이트 모드의 색상 선택은 유지됩니다.</string>
+    <string name="v_dark_follow">시스템 설정 따르기</string>
+    <string name="v_dark_light">라이트</string>
+    <string name="v_dark_dark">다크</string>
+    <string name="v_wall_dim">배경화면 어둡게</string>
+    <string name="v_wall_dim_hint">사용자 지정 배경 이미지에만 검은 오버레이를 겹칩니다(단색, 기본 배경, 시스템 배경화면에는 적용되지 않음). 0%는 그대로 둡니다.</string>
+    <string name="v_dark_neo_note">다크 모드에서는 어두운 릴리프 팔레트를 사용합니다. 라이트 모드의 베이스 선택은 유지되며 돌아가면 복원됩니다.</string>
+</resources>

@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="wle_whole">整個元件</string>
+    <string name="wle_reset_layout">重置佈局</string>
+    <string name="wle_reset_done">佈局已重置</string>
+</resources>

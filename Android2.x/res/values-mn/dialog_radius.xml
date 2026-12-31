@@ -1,0 +1,11 @@
+<resources>
+    <string name="dialog_radius_heading">Диалогийн булангийн радиус</string>
+    <string name="dialog_radius_hint">Тохиргооны диалогийн гадна буланг тогтооно. “Бие даасан” нь доорх гулсуурыг ашиглана; “Хавтангийн буланг дагах” нь идэвхтэй загварын хавтангийн буланг ашиглана; “Дүрсний буланг дагах” нь өөрийн дүрсний булангийн утгыг dp-ээр ашиглана. Дотоод картууд жижиг булангаа хэвээр үлдээх бөгөөд диалог нь хэт том утгыг 96 dp-ээр хязгаарлана.</string>
+    <string name="dialog_radius_mode_independent">Бие даасан</string>
+    <string name="dialog_radius_mode_tile">Хавтангийн буланг дагах</string>
+    <string name="dialog_radius_mode_icon">Дүрсний буланг дагах</string>
+    <string name="dialog_radius_slider">Булангийн радиус</string>
+    <string name="dialog_radius_following">Одоогийн диалогийн булан: %1$d dp</string>
+    <string name="dialog_corners_disable">Цонхны булангийн дугуйлалтыг унтраах</string>
+    <string name="dialog_corners_disable_hint">Диалог болон тохиргооны цонхыг шулуун булантай харуулах</string>
+</resources>

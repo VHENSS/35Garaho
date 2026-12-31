@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="widget_host_add">Thêm widget bên thứ ba</string>
+    <string name="widget_host_experimental">Widget bên thứ ba có thể di chuyển, đổi kích thước và gỡ bỏ như ô thông thường, các nút bên trong có thể thao tác. Một số widget có thể hiển thị không đúng.</string>
+    <string name="widget_host_failed">Không thể thêm widget</string>
+    <string name="widget_host_tile">Widget ứng dụng · %1$s</string>
+</resources>

@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="widget_parts_title">Элементы и положение</string>
+    <string name="widget_parts_intro">Каждый элемент можно показывать или скрывать, перемещать и изменять в размере независимо. Изменения сразу применяются к плитке. Блоки часов настраиваются в редакторе часов; шрифты отдельных частей — в разделе «Шрифты для элементов».</string>
+    <string name="widget_parts_show">Показывать этот элемент</string>
+    <string name="widget_parts_dx">Горизонтальное смещение</string>
+    <string name="widget_parts_dy">Вертикальное смещение</string>
+    <string name="widget_parts_scale">Размер элемента</string>
+    <string name="widget_parts_hidden">Скрыто</string>
+    <string name="widget_parts_reset">Сбросить этот элемент</string>
+    <string name="widget_parts_reset_all">Сбросить все элементы</string>
+    <string name="widget_parts_reset_done">Расположение элементов сброшено</string>
+    <string name="widget_parts_icon">Значок</string>
+    <string name="widget_parts_cover">Обложка</string>
+    <string name="widget_parts_prev">Кнопка «Предыдущий»</string>
+    <string name="widget_parts_play">Воспроизведение / пауза</string>
+    <string name="widget_parts_next">Кнопка «Следующий»</string>
+    <string name="widget_parts_bright_down">Яркость ниже</string>
+    <string name="widget_parts_bright_up">Яркость выше</string>
+    <string name="widget_parts_vol_down">Громкость ниже</string>
+    <string name="widget_parts_vol_up">Громкость выше</string>
+    <string name="widget_parts_mute">Выключить / включить звук</string>
+    <string name="widget_parts_forecast">Прогноз</string>
+    <string name="widget_parts_align">Выравнивание</string>
+    <string name="widget_parts_align_follow">Как в шаблоне</string>
+    <string name="widget_parts_align_left">Слева</string>
+    <string name="widget_parts_align_center">По центру</string>
+    <string name="widget_parts_align_right">Справа</string>
+    <string name="widget_parts_line_hint">Межстрочный интервал меняет расстояние между строками в многострочных элементах; для одной строки он не действует.</string>
+    <string name="widget_parts_line">Межстрочный интервал</string>
+</resources>

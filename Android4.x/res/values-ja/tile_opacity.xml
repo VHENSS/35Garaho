@@ -1,0 +1,7 @@
+<resources>
+    <string name="z_tile_opacity">タイルの不透明度</string>
+    <string name="z_tile_opacity_following">全体の不透明度に追従（%1$d%%）</string>
+    <string name="z_tile_opacity_value">個別の不透明度：%1$d%%</string>
+    <string name="z_tile_opacity_hint">個別に調整したタイルは、あとから全体のスライダーを動かしても変わりません。「全体の不透明度に戻す」で共有値に戻せます。</string>
+    <string name="z_follow_global">全体の不透明度に戻す</string>
+</resources>

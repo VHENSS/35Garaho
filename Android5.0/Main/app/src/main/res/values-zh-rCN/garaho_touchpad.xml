@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="touchpad_section_title">全键盘与触摸板</string>
+    <string name="touchpad_enabled_title">触摸板 → 方向键</string>
+    <string name="touchpad_scope_title">触摸板作用范围</string>
+    <string name="touchpad_scope_home">仅桌面</string>
+    <string name="touchpad_scope_home_drawer">桌面与应用抽屉</string>
+    <string name="touchpad_scope_global">全部 Garaho 界面</string>
+    <string name="touchpad_sensitivity_title">触摸板灵敏度</string>
+    <string name="touchpad_sensitivity_low">低</string>
+    <string name="touchpad_sensitivity_medium">中</string>
+    <string name="touchpad_sensitivity_high">高</string>
+    <string name="touchpad_invert_vertical_title">纵向反向滑动</string>
+    <string name="touchpad_invert_horizontal_title">水平反向滑动</string>
+</resources>

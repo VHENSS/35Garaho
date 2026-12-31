@@ -1,0 +1,11 @@
+<resources>
+    <string name="tile_layout_editor">직사각형 타일 배치</string>
+    <string name="tile_layout_2x1">2 × 1 앱 타일</string>
+    <string name="tile_layout_4x2">4 × 2 앱 타일</string>
+    <string name="tile_layout_1x2">1 × 2 앱 타일</string>
+    <string name="tile_layout_2x4">2 × 4 앱 타일</string>
+    <string name="tile_layout_elements">아이콘,이름</string>
+    <string name="tile_layout_show_icon">아이콘 표시</string>
+    <string name="tile_layout_show_label">이름 표시</string>
+    <string name="tile_layout_max_lines">최대 줄 수</string>
+</resources>

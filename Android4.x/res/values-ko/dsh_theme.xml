@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="dsh_v_modern">모던</string>
+    <string name="dsh_text_color">홈 글자 색</string>
+    <string name="dsh_text_theme_default">테마 기본값</string>
+    <string name="dsh_text_custom">사용자 지정 RGB</string>
+    <string name="dsh_red">빨강</string>
+    <string name="dsh_green">초록</string>
+    <string name="dsh_blue">파랑</string>
+    <string name="dsh_text_presets">프리셋</string>
+    <string name="dsh_drawer_text">서랍 글자 색</string>
+    <string name="dsh_follow_home">홈 따라가기</string>
+    <string name="dsh_independent">개별 설정</string>
+    <string name="dsh_modern_hint">배경 화면 위 투명 타일과 깔끔한 강조 포커스 링을 사용합니다.</string>
+    <string name="dsh_panel_motion">패널 동작</string>
+    <string name="dsh_panel_open_style">열기 스타일</string>
+    <string name="dsh_panel_close_style">닫기 스타일</string>
+    <string name="dsh_panel_instant">즉시</string>
+    <string name="dsh_panel_slide">아래에서 슬라이드</string>
+    <string name="dsh_panel_fade">페이드</string>
+    <string name="dsh_panel_duration">시간</string>
+    <string name="dsh_panel_motion_hint">최상위 패널에만 적용됩니다. 설정 하위 페이지와 선택 화면은 즉시 표시됩니다.</string>
+    <string name="dsh_text_hint">자동은 테마 글자 색을 유지합니다. 사용자 지정은 아래 RGB 값을 사용합니다.</string>
+</resources>

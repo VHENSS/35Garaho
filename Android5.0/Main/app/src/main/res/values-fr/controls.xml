@@ -1,0 +1,28 @@
+<resources>
+    <string name="ctrl_settings">Musique &amp; commandes de l\'appareil</string>
+    <string name="ctrl_album_radius">Rayon d\'angle de l\'album</string>
+    <string name="ctrl_enable_media">Activer les informations d\'album</string>
+    <string name="ctrl_media">Accès multimédia</string>
+    <string name="ctrl_media_info">Pour voir l’album et la pochette en cours, autorisez l’accès aux notifications pour 35Garaho. Seules les sessions multimédia sont utilisées. Le contenu des notifications n’est ni lu ni enregistré. Les touches de lecture fonctionnent aussi sans accès sur les lecteurs compatibles.</string>
+    <string name="ctrl_brightness">Modifier la luminosité de l\'écran</string>
+    <string name="ctrl_brightness_info">Les deux boutons soleil règlent la luminosité de l\'écran dans toutes les applications. Seuls ces boutons nécessitent l\'autorisation de modifier les réglages système. Les trois autres boutons changent le volume multimédia.</string>
+    <string name="ctrl_auto">Désactiver la luminosité automatique pour définir un niveau de luminosité manuel sur cet appareil ?</string>
+    <string name="ctrl_idle">Aucune musique en lecture</string>
+    <string name="ctrl_denied">Cette commande n\'est pas disponible sur cet appareil.</string>
+    <string name="ctrl_fixed">Le volume multimédia est fixe sur cet appareil.</string>
+    <string name="ctrl_enabled">Autorisé</string>
+    <string name="ctrl_level_layout">Disposition de la luminosité &amp; du volume</string>
+    <string name="ctrl_level_layout_row">Ligne unique régulière</string>
+    <string name="ctrl_level_layout_grid">Grille à deux lignes</string>
+    <string name="ctrl_level_layout_compact">Compact centré</string>
+    <string name="ctrl_level_layout_hint">Choisissez comment le widget de luminosité et de volume 4×2 organise ses boutons. Leur ordre reste : luminosité −, luminosité +, volume −, volume +, muet.</string>
+    <string name="ctrl_level_buttons">Boutons à afficher</string>
+    <string name="ctrl_level_buttons_hint">Ne gardez que les fonctions dont vous avez besoin. Au moins un bouton doit rester visible.</string>
+    <string name="ctrl_level_keep_one">Au moins un bouton doit rester visible.</string>
+    <string name="ctrl_level_bright_down">Réduire la luminosité</string>
+    <string name="ctrl_level_bright_up">Augmenter la luminosité</string>
+    <string name="ctrl_level_volume_down">Réduire le volume</string>
+    <string name="ctrl_level_volume_up">Augmenter le volume</string>
+    <string name="ctrl_level_mute">Couper / rétablir le son</string>
+    <string name="ctrl_music_text">Texte de la musique</string>
+</resources>

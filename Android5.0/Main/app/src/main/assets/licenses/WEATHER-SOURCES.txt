@@ -1,0 +1,68 @@
+35Garaho — weather data sources, attribution and disclaimer
+================================================================
+
+This app supports six weather data sources. You choose one provider in the
+weather editor; only that provider receives the saved coordinates (or the JMA
+forecast area code) when the widget refreshes. No analytics, ads or telemetry.
+
+Japan locations — JMA only
+--------------------------
+For a location in Japan (a JMA forecast area, country code JP, or coordinates
+inside Japan), the Japan Meteorological Agency (JMA) is the only permitted
+forecast provider. The app blocks a non-JMA provider for Japan with a calm
+notice and a one-step switch to JMA; it never sends a Japan forecast query to
+Open-Meteo, QWeather, OpenWeatherMap, Seniverse or a custom endpoint, and it
+never falls back to any of them when JMA fails. Non-Japan locations keep the
+existing providers. Selecting JMA for a known non-Japan location tells the
+user that JMA forecasts cover Japan only.
+
+1. Open-Meteo — https://open-meteo.com/
+   Data: Creative Commons Attribution 4.0 International (CC BY 4.0)
+   https://creativecommons.org/licenses/by/4.0/
+   The free Open-Meteo API is intended for non-commercial use; review its
+   terms (https://open-meteo.com/en/terms) before commercial use.
+   City / place search also uses Open-Meteo's geocoding API.
+
+2. Japan Meteorological Agency (JMA) — https://www.jma.go.jp/
+   Required attribution, shown whenever JMA data is displayed:
+   出典：気象庁ホームページ (https://www.jma.go.jp/)
+   JMA forecasts are relayed verbatim, without modification: the official
+   publishing office, report time, weather wording, winds, precipitation
+   probabilities, temperatures and the official overview text are shown as
+   published. Missing official values stay missing (—), never invented. Only
+   official HTTPS www.jma.go.jp/bosai endpoints are used, with a polite
+   minimum gap between requests, a cached refresh interval and a failure
+   cooldown. The public JSON feed may change without notice.
+   JMA data usage terms:
+   https://www.jma.go.jp/jma/kishou/info/coment.html
+
+   Current conditions, when shown, are official AMeDAS observations
+   (observation time, station, temperature, humidity, wind in m/s, observed
+   high/low). They are kept separate from the JMA forecast and labelled as
+   observation (実況 · アメダス); observation values are not rounded or
+   converted in that block.
+
+   The JMA forecast-area picker uses the official JMA area master
+   (https://www.jma.go.jp/bosai/common/const/area.json). A bundled copy of
+   its 58 forecast offices (codes and Japanese/English names) is used only
+   to keep the picker available when that official file cannot be fetched;
+   the JMA forecast API accepts only these six-digit office codes. The
+   nearest-office lookup is an approximation and is not an official boundary.
+
+3-5. QWeather, OpenWeatherMap and Seniverse — bring your own key.
+   Requests go only to the provider you selected, with the API key you enter.
+   Each provider's own terms (including billing and rate limits) apply.
+   Keys stay on this device and are never written to logs.
+
+6. Custom JSON — any HTTPS endpoint you configure.
+   The app sends requests only to the URL you enter. Use endpoints you trust.
+
+Disclaimers
+- Weather data comes from third-party public or user-configured sources.
+  Accuracy, completeness and availability are not guaranteed.
+- Do not rely on this app's weather data as the sole basis for severe-weather
+  warnings or safety decisions. Always consult official sources.
+- 35Garaho is independent and is not affiliated with, sponsored by, or
+  endorsed by any of these providers. Their names and trademarks belong to
+  their respective owners.
+- Weather icons and illustrations are original vector drawables by the author.

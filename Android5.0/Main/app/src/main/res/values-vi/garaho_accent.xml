@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 35Garaho MD2 dual-polarity accent presets (14-language, keep key sets identical) -->
+<resources>
+    <string name="accent_preset_cobalt">Xanh coban</string>
+    <string name="accent_preset_graphite">Than chì</string>
+    <string name="accent_preset_turquoise">Ngọc lam</string>
+    <string name="accent_preset_forest">Rừng</string>
+    <string name="accent_preset_dusk_indigo">Chàm hoàng hôn</string>
+    <string name="accent_preset_mist_orchid">Lan tím sương</string>
+    <string name="accent_preset_warm_terracotta">Đất nung ấm</string>
+    <string name="accent_preset_quiet_violet">Tím tĩnh lặng</string>
+    <string name="backup_accent_dark">Màu nhấn cho nền tối</string>
+</resources>

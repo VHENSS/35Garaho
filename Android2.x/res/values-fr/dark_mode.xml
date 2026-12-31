@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="v_dark_mode">Mode sombre</string>
+    <string name="v_dark_hint">Suis le système ou force le mode clair/sombre pour chaque thème, fond, boîte de dialogue et widget. Le mode sombre utilise sa propre palette de surfaces sombres ; les choix de couleurs du mode clair sont conservés.</string>
+    <string name="v_dark_follow">Suivre le système</string>
+    <string name="v_dark_light">Clair</string>
+    <string name="v_dark_dark">Sombre</string>
+    <string name="v_wall_dim">Assombrissement du fond d\'écran</string>
+    <string name="v_wall_dim_hint">Ajoute un voile noir sur l\'image de fond personnalisée uniquement (pas sur les couleurs unies, les fonds par défaut ni le fond d\'écran système). 0% laisse l\'image intacte.</string>
+    <string name="v_dark_neo_note">Le mode sombre utilise la palette de relief sombre ; le choix de base néo du mode clair est conservé pour quand tu reviendras.</string>
+</resources>

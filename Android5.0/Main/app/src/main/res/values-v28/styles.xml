@@ -1,0 +1,14 @@
+<resources>
+    <style name="HomeTheme" parent="AppTheme">
+        <item name="android:windowAnimationStyle">@style/HomeWindowAnimation</item>
+        <!-- KYF42 hardware ENDCALL is intercepted pre-dispatch by KCfpEndKeyManagerService,
+             which finishes the Home task and starts a NEW Home task. Avoid the opaque
+             grey starting window (the blank light-grey flash) while the new instance builds. -->
+        <item name="android:windowDisablePreview">true</item>
+        <item name="android:windowBackground">@android:color/transparent</item>
+        <item name="android:windowDrawsSystemBarBackgrounds">true</item>
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@android:color/transparent</item>
+        <item name="android:windowLayoutInDisplayCutoutMode">shortEdges</item>
+    </style>
+</resources>

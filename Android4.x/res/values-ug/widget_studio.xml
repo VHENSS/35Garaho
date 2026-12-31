@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="widget_studio_title">كۆرۈنۈش ۋە ئۆزئارا تەسىر</string>
+    <string name="widget_studio_hint">بۇ تەركىبنىڭ قانداق سىزىلىشى ۋە بېسىش نېمە قىلىشىنى تەڭشەڭ. تەڭشەشلەر دەرھال قوللىنىلىدۇ.</string>
+    <string name="widget_studio_open_app">ئەپنى ئېچىش</string>
+    <string name="widget_studio_appearance">مەزمۇن ئۆزگەرتىش</string>
+    <string name="widget_studio_scale">مەزمۇن چوڭلۇقى</string>
+    <string name="widget_studio_dx">توغرا يۆنىلىش چەتنىشى</string>
+    <string name="widget_studio_dy">تىك يۆنىلىش چەتنىشى</string>
+    <string name="widget_studio_padding">ئىچكى ئارىلىق…</string>
+    <string name="widget_studio_size">كاتەكچە چوڭلۇقى</string>
+    <string name="widget_studio_edit_content">مەزمۇن / كۇنۇپكىلارنى تەھرىرلەش</string>
+    <string name="widget_studio_reset">چوڭلۇق، چەتنەش ۋە بېسىش نىشانىنى قايتا تەڭشەش</string>
+    <string name="widget_studio_reset_done">تەركىب سۈكۈتتىكىلىرى ئەسلىگە كەلتۈرۈلدى</string>
+    <string name="widget_studio_chooser_title">بېسىش ھەرىكىتى · %1$s</string>
+    <string name="widget_studio_chooser_hint">بۇ تەركىبنى بېسىش نېمە قىلىشىنى تاللاڭ. ئاپتوماتىك قاچىلانغان ئەپنى تەۋسىيە قىلىدۇ، بولمىسا سىستېما تۈرىگە قايتىدۇ.</string>
+    <string name="widget_studio_open_none">ھەرىكەت يوق</string>
+    <string name="widget_studio_installed_apps">قاچىلانغان ئەپلەر</string>
+    <string name="widget_studio_no_apps">قاچىلانغان ئەپ يوق</string>
+    <string name="widget_studio_open_auto">ئاپتوماتىك · %1$s</string>
+    <string name="widget_studio_open_auto_none">ئاپتوماتىك · ماس ئەپ يوق</string>
+    <string name="widget_studio_system_alarm">سىستېما سىگنالى</string>
+    <string name="widget_studio_system_calendar">سىستېما كالېندارى</string>
+    <string name="widget_studio_system_weather">تور ھاۋارايى ئىزدەش</string>
+    <string name="widget_studio_system_settings">سىستېما تەڭشەكلىرى</string>
+</resources>

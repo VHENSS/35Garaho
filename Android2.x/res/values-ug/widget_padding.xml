@@ -1,0 +1,7 @@
+<resources>
+    <string name="widget_padding_title">ۋىجېت ئىچكى گىرۋەك ئارىلىقلىرى</string>
+    <string name="widget_padding_hint">گىرۋەك ئارىلىقلىرى ۋىجېت مەزمۇنىنى كاتەكچىسىنىڭ ئىچىگە كىرگۈزىدۇ. ھەر ۋىجېتنى ئايرىم تەھرىرلەڭ ياكى بىر قېتىم بېسىش بىلەن باشقا ۋىجېتكە ئەگىشىپ، ئىككىسى ئوخشاش ئارىلىقنى جانلىق ئورتاقلىشىسۇن.</string>
+    <string name="widget_padding_independent">مۇستەقىل گىرۋەك ئارىلىقلىرى</string>
+    <string name="widget_padding_follow">ئەگىشىش: %1$s</string>
+    <string name="widget_padding_following">ئەگىشىۋاتىدۇ: %1$s. ئۇنىڭ گىرۋەك ئارىلىقلىرى جانلىق ئىشلىتىلىدۇ؛ بۇ ۋىجېتنىڭ ئۆز قىممەتلىرىنى تەھرىرلەش ئۈچۈن مۇستەقىل گىرۋەك ئارىلىقلىرىنى تاللاڭ.</string>
+</resources>

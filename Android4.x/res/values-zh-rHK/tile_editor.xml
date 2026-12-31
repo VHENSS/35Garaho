@@ -1,0 +1,13 @@
+<resources>
+    <string name="tile_layout_editor">長方形磁貼佈局</string>
+    <string name="tile_layout_2x1">2 × 1 軟件磁貼</string>
+    <string name="tile_layout_4x2">4 × 2 軟件磁貼</string>
+    <string name="tile_layout_1x2">1 × 2 軟件磁貼</string>
+    <string name="tile_layout_2x4">2 × 4 軟件磁貼</string>
+    <string name="tile_layout_guidance">拖動圖示或名稱吸附到網格。</string>
+    <string name="tile_layout_elements">圖示,名稱</string>
+    <string name="tile_layout_show_icon">顯示圖示</string>
+    <string name="tile_layout_show_label">顯示名稱</string>
+    <string name="tile_layout_max_lines">最大行數</string>
+    <string name="tile_layout_global_hidden">全域「隱藏應用程式名稱」已開啟，桌面將隱藏名稱，但自訂圖示位置與大小仍生效。</string>
+</resources>

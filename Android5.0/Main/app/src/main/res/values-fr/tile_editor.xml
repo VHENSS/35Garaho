@@ -1,0 +1,11 @@
+<resources>
+    <string name="tile_layout_editor">Disposition des tuiles rectangulaires</string>
+    <string name="tile_layout_2x1">Tuile d’app 2 × 1</string>
+    <string name="tile_layout_4x2">Tuile d’app 4 × 2</string>
+    <string name="tile_layout_1x2">Tuile d’app 1 × 2</string>
+    <string name="tile_layout_2x4">Tuile d’app 2 × 4</string>
+    <string name="tile_layout_elements">Icône,Nom</string>
+    <string name="tile_layout_show_icon">Afficher l’icône</string>
+    <string name="tile_layout_show_label">Afficher le nom</string>
+    <string name="tile_layout_max_lines">Lignes max.</string>
+</resources>

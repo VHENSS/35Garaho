@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="widget_fonts_title">分部件字体</string>
+    <string name="widget_fonts_intro">每个文字部分都能独立选择字体，不受整体字体影响；未单独设置的部分跟随整体字体。</string>
+    <string name="widget_fonts_clock_note">时钟按文字块在时钟编辑器里分别设置字体、字重与大小。</string>
+    <string name="widget_fonts_calendar">日历</string>
+    <string name="widget_fonts_weather">天气</string>
+    <string name="widget_fonts_alarm">闹钟</string>
+    <string name="widget_fonts_music">音乐</string>
+    <string name="widget_fonts_cal_title">标题</string>
+    <string name="widget_fonts_cal_weekday">星期</string>
+    <string name="widget_fonts_cal_day">日期数字</string>
+    <string name="widget_fonts_cal_agenda">日程</string>
+    <string name="widget_fonts_wx_value">温度</string>
+    <string name="widget_fonts_wx_city">地点</string>
+    <string name="widget_fonts_wx_status">天气状态</string>
+    <string name="widget_fonts_wx_details">详情与预报</string>
+    <string name="widget_fonts_alarm_time">时间</string>
+    <string name="widget_fonts_alarm_weekday">星期</string>
+    <string name="widget_fonts_alarm_countdown">倒计时</string>
+    <string name="widget_fonts_music_caption">音乐文字</string>
+    <string name="widget_fonts_follow">跟随整体字体</string>
+    <string name="widget_fonts_builtin">VHENSSans</string>
+    <string name="widget_fonts_sans">系统无衬线</string>
+    <string name="widget_fonts_serif">系统衬线</string>
+    <string name="widget_fonts_mono">系统等宽</string>
+    <string name="widget_fonts_imported">导入的字体</string>
+    <string name="widget_fonts_imported_missing">未导入字体（回退整体字体）</string>
+</resources>

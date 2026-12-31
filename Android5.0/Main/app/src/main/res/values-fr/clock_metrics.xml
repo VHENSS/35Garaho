@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="clock_metrics_brightness">Luminosité</string>
+    <string name="clock_metrics_volume">Volume</string>
+    <string name="clock_metrics_battery">Batterie</string>
+    <string name="clock_metrics_kind">Indicateur</string>
+    <string name="clock_metrics_kinds">Luminosité,Volume,Batterie</string>
+    <string name="clock_metrics_display">Affichage</string>
+    <string name="clock_metrics_displays">Texte,Anneau,Anneau + étiquette</string>
+    <string name="clock_metrics_ring_width">Épaisseur de l\'anneau</string>
+    <string name="clock_metrics_hint">De nouveaux blocs de luminosité, de volume et de batterie s\'ajoutent depuis le bouton d\'ajout. Ils se rafraîchissent environ une fois par seconde. Le mode texte utilise toutes les commandes normales de bloc ; les modes en anneau utilisent aussi la position, la taille, la couleur, l\'opacité, la rotation et l\'épaisseur de l\'anneau.</string>
+</resources>

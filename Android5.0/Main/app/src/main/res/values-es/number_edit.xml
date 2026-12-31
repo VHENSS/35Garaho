@@ -1,0 +1,5 @@
+<resources>
+    <string name="number_edit_range">Permitido: %1$s – %2$s</string>
+    <string name="number_edit_error">Introduce un valor de %1$s a %2$s.</string>
+    <string name="number_edit_hint">Toca dos veces para escribir un valor</string>
+</resources>

@@ -1,0 +1,24 @@
+<resources>
+    <string name="cal_heading">Заголовок календаря</string>
+    <string name="cal_year">Показывать год</string>
+    <string name="cal_month">Показывать месяц</string>
+    <string name="cal_size">Размер заголовка</string>
+    <string name="cal_edge">Положение</string>
+    <string name="cal_edges">Сверху,Снизу,Слева,Справа</string>
+    <string name="cal_align">Выравнивание</string>
+    <string name="cal_aligns">Слева,По центру,Справа</string>
+    <string name="cal_offset_x">Горизонтальное смещение</string>
+    <string name="cal_offset_y">Вертикальное смещение</string>
+    <string name="cal_list">Показывать список событий</string>
+    <string name="cal_list_hint">Скройте список, чтобы сетка получила больше места. Точки событий останутся видны.</string>
+    <string name="cal_dates">Неделя и выходные дни</string>
+    <string name="cal_preview">Размер предпросмотра</string>
+    <string name="cal_all_off">Скройте оба, чтобы убрать заголовок.</string>
+    <string name="cal_events">События</string>
+    <string name="cal_wide_mode">Содержимое 4 × 2</string>
+    <string name="cal_wide_calendar">Только календарь</string>
+    <string name="cal_wide_agenda">Только список событий</string>
+    <string name="cal_wide_hint">Календарь 4 × 2 показывает либо сетку месяца, либо список событий, но не оба сразу. Выбор «Только список событий» также включает системные события и список событий. Переключатель списка действует на режим 4 × 2 «Только список событий» и на 4 × 4; 2 × 2 не меняется.</string>
+    <string name="calendar_language">Язык календаря</string>
+    <string name="calendar_language_follow">Как язык приложения</string>
+</resources>

@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="motion_all_off">Alle Animationen deaktivieren</string>
+    <string name="motion_all_off_hint">Hat Vorrang vor allen Animationseinstellungen unten: Das Öffnen von Apps, die Rückkehr, die App-Liste, Dialoge, Schaltflächen-Feedback, Design-Überblendungen und Rasterbewegung werden sofort ausgeführt. Die einzelnen Schalter behalten ihre gespeicherten Werte.</string>
+</resources>

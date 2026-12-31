@@ -1,0 +1,93 @@
+<resources>
+    <string name="wx_title">ھاۋارايى</string>
+    <string name="wx_source">تەمىنلىگۈچى</string>
+    <string name="wx_location">ئورۇن</string>
+    <string name="wx_choose">شەھەر تاللاڭ</string>
+    <string name="wx_choose_area">ئالدىن مۆلچەر رايونىنى تاللاڭ</string>
+    <string name="wx_tap">تەڭشەش ئۈچۈن ئۇزۇن بېسىڭ</string>
+    <string name="wx_location_hint">شەھەر ياكى كەڭلىك، ئۇزۇنلۇق</string>
+    <string name="wx_find">ئىزدەش</string>
+    <string name="wx_gps">نۆۋەتتىكى ئورۇننى بىر قېتىم ئىشلىتىش</string>
+    <string name="wx_here">نۆۋەتتىكى ئورۇن</string>
+    <string name="wx_gps_fail">ئورۇن ئىشلەتمىدى. ئىجازەتلەر ۋە ئورۇن مۇلازىمىتىنى تەكشۈرۈڭ ياكى شەھەر تاللاڭ.</string>
+    <string name="wx_info">شەھەر ئىزدەش Open-Meteo نى ئىشلىتىدۇ. يېڭىلىغاندا ساقلانغان كوئوردىناتلارنى پەقەت سىز تاللىغان تەمىنلىگۈچى ئالىدۇ.</string>
+    <string name="wx_refresh">يېڭىلاش ئارىلىقى</string>
+    <string name="wx_preview">سىناپ ئالدىن كۆرۈش</string>
+    <string name="wx_save">ساقلاش</string>
+    <string name="wx_clear">يەرلىك ھاۋارايى سانلىق مەلۇماتلىرىنى تازىلاش</string>
+    <string name="wx_clear_confirm">ساقلانغان ئورۇن، ئورۇنلاشتۇرما ئالدىن بېكىتىلگەنلىرى، ئاچقۇچلار ۋە غەملەك ئۆچۈرۈلسۇنمۇ؟</string>
+    <string name="wx_now">يېڭىلىنىۋاتىدۇ…</string>
+    <string name="wx_retry">قايتا سىناش ئۈچۈن بېسىڭ</string>
+    <string name="wx_cached">ئاخىرقى يېڭىلاش</string>
+    <string name="wx_missing">نەتىجە يوق. باشقا شەھەرنى سىناڭ.</string>
+    <string name="wx_fail">يېڭىلىغىلى بولمىدى. ئۇلىنىش ۋە مەنبەنى تەكشۈرۈڭ.</string>
+    <string name="wx_bad">ئورۇن، مەنبە تەڭشەكلىرى ۋە جاۋاب ساھەلىرىنى تەكشۈرۈڭ.</string>
+    <string name="wx_host">QWeather API ئادرېسى</string>
+    <string name="wx_key">API ئاچقۇچى</string>
+    <string name="wx_secret">ئاچقۇچلار بۇ ئۈسكۈنىدە قالىدۇ ۋە تەلەپ ۋاقتىدا پەقەت سەپلەنگەن تەمىنلىگۈچىگە ئەۋەتىلىدۇ. ئۇلار ئىنچىكە زاپاسلىققا پەقەت سەزگۈر BYOK تۈرى تاللانغاندىلا قوشۇلىدۇ.</string>
+    <string name="wx_url">GET URL · HTTPS</string>
+    <string name="wx_headers">ماۋزۇلار · ھەر قۇردا بىر نام: قىممەت</string>
+    <string name="wx_mapping">JSONPath · تېمپېراتۇرا مەجبۇرىي. $.now.temp ياكى $[0].value نى ئىشلىتىڭ. مەۋجۇت بولمىغان ساھەلەرنى بوش قويۇڭ.</string>
+    <string name="wx_detail">ئالدىن مۆلچەر</string>
+    <string name="wx_humid">نەملىك</string>
+    <string name="wx_feels">ھېس قىلىنىشى</string>
+    <string name="wx_precip">يامغۇر ئېھتىماللىقى</string>
+    <string name="wx_wind">شامال سۈرئىتى</string>
+    <string name="wx_wind_unit">km/h</string>
+    <string name="wx_forecast_only">پەقەت ئالدىن مۆلچەر</string>
+    <string name="wx_unavailable">ئىشلەتمىدى</string>
+    <string name="wx_open">Open-Meteo · CC BY 4.0</string>
+    <string name="wx_jma">出典：気象庁ホームページ (https://www.jma.go.jp/)</string>
+    <string name="wx_area">ئالدىن مۆلچەر رايونى</string>
+    <string name="wx_gps_note">بىر قېتىملىق ئورۇن ئېنىقلاشنى ئىشلىتىپ، ئەڭ يېقىن جاي نامىنى ئېنىقلايدۇ. نام تېپىلمىسا، كوئوردىناتلار ساقلىنىپ قالىدۇ.</string>
+    <string name="wx_resolving">ئورۇن ئېنىقلىنىۋاتىدۇ…</string>
+    <string name="wx_located">ئورۇن تەڭشەلدى: %1$s</string>
+    <string name="wx_reverse_fallback">جاي نامى ئىشلەتمىدى. نۆۋەتتىكى كوئوردىناتلار ئىشلىتىلىۋاتىدۇ.</string>
+    <string name="wx_jma_auto">ئورنىڭىزنى ئىشلىتىپ ئەڭ يېقىن JMA ئالدىن مۆلچەر رايونىنى ئاپتوماتىك تاللايدۇ.</string>
+    <string name="wx_jma_far">JMA ئالدىن مۆلچەرى پەقەت ژاپونىيەنى قاپلايدۇ. JMA ئالدىن مۆلچەر رايونىنى تاللاڭ.</string>
+    <string-array name="wx_sources">
+        <item>Open-Meteo</item>
+        <item>JMA · ياپونىيە</item>
+        <item>QWeather</item>
+        <item>OpenWeatherMap</item>
+        <item>Seniverse</item>
+        <item>ئىختىيارىي JSON</item>
+    </string-array>
+    <string-array name="wx_skies">
+        <item>ئاپتاپلىق</item>
+        <item>ئوچۇق</item>
+        <item>قىسمەن بۇلۇتلۇق</item>
+        <item>قىسمەن بۇلۇتلۇق</item>
+        <item>تولۇق بۇلۇتلۇق</item>
+        <item>يېنىك يامغۇر</item>
+        <item>يامغۇر</item>
+        <item>چاقماقلىق بوران</item>
+        <item>يېنىك قار</item>
+        <item>قار</item>
+        <item>قار-يامغۇر</item>
+        <item>تۇمان ياكى غۇبەر</item>
+        <item>شاماللىق</item>
+        <item>نامەلۇم</item>
+    </string-array>
+    <string-array name="wx_intervals">
+        <item>30 مىنۇت</item>
+        <item>1 سائەت</item>
+        <item>2 سائەت</item>
+        <item>4 سائەت</item>
+        <item>6 سائەت</item>
+    </string-array>
+    <string-array name="wx_fields">
+        <item>تېمپېراتۇرا · °C</item>
+        <item>چۈشەندۈرۈش ياكى WMO كودى</item>
+        <item>يۇقىرى</item>
+        <item>تۆۋەن</item>
+        <item>نەملىك</item>
+            <item>يامغۇر ئېھتىماللىقى · %</item>
+        <item>شامال سۈرئىتى · km/h</item>
+</string-array>
+    <string name="wx_no_app">ھاۋارايى ئەپى تېپىلمىدى</string>
+    <string name="wx_location_source_title">ئورۇن ۋە ھاۋارايى مەنبەسى</string>
+    <string name="wx_unconfigured_prompt">ئورۇن بەلگىلەنمىگەن — بېسىپ تەڭشەڭ</string>
+    <string name="wx_refresh_now">ھازىر يېڭىلاش</string>
+    <string name="wx_layout_appearance">ئورۇنلاشتۇرۇش ۋە كۆرۈنۈش</string>
+</resources>

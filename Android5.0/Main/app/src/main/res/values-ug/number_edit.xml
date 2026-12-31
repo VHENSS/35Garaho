@@ -1,0 +1,5 @@
+<resources>
+    <string name="number_edit_range">رۇخسەت قىلىنىدىغان: %1$s – %2$s</string>
+    <string name="number_edit_error">%1$s دىن %2$s غىچە قىممەت كىرگۈزۈڭ.</string>
+    <string name="number_edit_hint">قىممەت كىرگۈزۈش ئۈچۈن ئىككى قېتىم بېسىڭ</string>
+</resources>

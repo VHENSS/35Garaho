@@ -1,0 +1,17 @@
+<resources>
+    <string name="reset_default">Standard wiederherstellen</string>
+    <string name="reset_all">Alle Desktop-Einstellungen</string>
+    <string name="reset_shadow">Schatten und Glanzlichter</string>
+    <string name="reset_grid">Nur Raster und Abstände</string>
+    <string name="reset_question">Standard für diesen Bereich wiederherstellen? Andere Einstellungen bleiben unverändert.</string>
+    <string name="reset_warning">Beide Desktops, Darstellung, Schublade, Animationen, Sprache und Widget-Einstellungen zurücksetzen? Ausgeblendete Apps, Namensaussprachen, importierte Dateien, Wetterdaten und Berechtigungen bleiben erhalten.</string>
+    <string name="reset_layout_warn">Raster, Abstände und Kacheln für beide Desktop-Modi wiederherstellen? Ausgeblendete Apps bleiben ausgeblendet.</string>
+    <string name="reset_light_warn">Schatten, Glanzlicht, Beleuchtung und Drucktiefe zurücksetzen? Farbe, Ecken und Layout bleiben unverändert.</string>
+    <string name="reset_drawer_warn">Schubladenmodus, eigene Positionen, Abstände, Verknüpfungen und Öffnungsanimation zurücksetzen?</string>
+    <string name="neo_shadow">Schattenstärke</string>
+    <string name="neo_gloss">Glanzlichtstärke</string>
+    <string name="neo_custom">Benutzerdefiniert</string>
+    <string name="reset_theme">Design-Standard wiederherstellen</string>
+    <string name="reset_lights">Schatten- und Glanzlicht-Standard wiederherstellen</string>
+    <string name="reset_board">Beide Desktop-Layouts wiederherstellen</string>
+</resources>

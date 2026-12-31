@@ -1,0 +1,11 @@
+<resources>
+    <string name="dialog_radius_heading">دىئالوگ بۇرجەك رادىئۇسى</string>
+    <string name="dialog_radius_hint">تەڭشەك دىئالوگلىرىنىڭ سىرتقى بۇرجەكلىرىنى بەلگىلەيدۇ. مۇستەقىل تۆۋەندىكى سىيرىغۇچنى ئىشلىتىدۇ؛ كاتەكچىگە ئەگىشىش نۆۋەتتىكى تېمىنىڭ كاتەكچە بۇرجىكىنى ئىشلىتىدۇ؛ سىنبەلگىگە ئەگىشىش ئىختىيارىي سىنبەلگە بۇرجەك قىممىتىنى dp سۈپىتىدە ئىشلىتىدۇ. ئىچكى كارتاچىلار كىچىك بۇرجەكلىرىنى ساقلايدۇ، دىئالوگلار بەك چوڭ قىممەتلەرنى 96 dp بىلەن چەكلەيدۇ.</string>
+    <string name="dialog_radius_mode_independent">مۇستەقىل</string>
+    <string name="dialog_radius_mode_tile">كاتەكچە بۇرجىكىگە ئەگىشىش</string>
+    <string name="dialog_radius_mode_icon">سىنبەلگە بۇرجىكىگە ئەگىشىش</string>
+    <string name="dialog_radius_slider">بۇرجەك رادىئۇسى</string>
+    <string name="dialog_radius_following">نۆۋەتتىكى دىئالوگ بۇرجىكى: %1$d dp</string>
+    <string name="dialog_corners_disable">كۆزنەك يۇمىلاق بۇلۇڭىنى ئېتىش</string>
+    <string name="dialog_corners_disable_hint">دىئالوگ ۋە تەڭشەك كۆزنەكلىرىنى تىك بۇلۇڭلۇق قىلىپ كۆرسىتىش</string>
+</resources>

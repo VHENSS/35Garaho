@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="softkey_bar_engine">ئاستى يۇمشاق كۇنۇپكا بالداق ھالىتى</string>
+    <string name="softkey_engine_custom">ئەپ ئۆز بالدىقى (كۆڭۈلدىكى)</string>
+    <string name="softkey_engine_oem">سىستېما ئەسلى بالدىقىغا بىرلەشتۈرۈش</string>
+    <string name="softkey_auto_hide_sys_nav">سىستېما يول بالدىقى</string>
+    <string name="softkey_oem_detected">سىستېما قوللىشى بايقالدى: %1$s</string>
+    <string name="softkey_oem_unsupported">بۇ ئۈسكۈنە سىستېما ئەسلى بالدىقىنى قوللىمايدۇ؛ ئەپ ئۆز بالدىقىغا قايتتى.</string>
+    <string name="drawer_icon_size">تىزىملىك سىنبەلگە چوڭلۇقى</string>
+    <string name="show_shortcut_indicators">تېزلەتمە كۇنۇپكا كۆرسەتكۈچىنى كۆرسىتىش</string>
+</resources>

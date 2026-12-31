@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="settings_section_reset">Reset</string>
+    <string name="settings_theme_shape">Shape &amp; corners</string>
+    <string name="settings_theme_surface">Surface</string>
+    <string name="settings_theme_lighting">Relief &amp; light</string>
+    <string name="settings_theme_frost">Frost &amp; blur</string>
+</resources>

@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="wle_title">%1$s 편집</string>
+    <string name="wle_hint">그리드의 핸들을 끌어 이동하세요. 그리드, 중앙, 다른 요소에 자석처럼 붙습니다. 핸들을 탭하거나 위쪽 목록에서 요소를 선택하세요.</string>
+    <string name="wle_snap">그리드와 요소에 스냅</string>
+    <string name="wle_align_tile">타일에 정렬</string>
+    <string name="wle_left">왼쪽</string>
+    <string name="wle_center">가운데</string>
+    <string name="wle_right">오른쪽</string>
+    <string name="wle_top">위</string>
+    <string name="wle_middle">가운데</string>
+    <string name="wle_bottom">아래</string>
+    <string name="wle_font">이 요소의 글꼴</string>
+    <string name="wle_content">콘텐츠, 버튼 및 스위치…</string>
+    <string name="wle_whole">위젯 전체</string>
+    <string name="wle_whole_hint">모든 요소에 함께 적용됩니다. 요소별 오프셋은 따로 저장됩니다.</string>
+    <string name="wle_reset_layout">레이아웃 초기화</string>
+    <string name="wle_reset_done">레이아웃 초기화됨</string>
+    <string name="wle_not_drawn">이 요소는 현재 타일 레이아웃에 그려지지 않습니다. 설정은 저장되며 콘텐츠 레이아웃에서 표시될 때 적용됩니다.</string>
+</resources>

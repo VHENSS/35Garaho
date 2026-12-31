@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="qwerty_title">QWERTY товчлол</string>
+    <string name="qwerty_subtitle">Нүүр дэлгэц дээр үсэг эсвэл тоог удаан дарж апп нээх эсвэл үйлдэл хийно.</string>
+    <string name="qwerty_section_general">Товчлолын тохиргоо</string>
+    <string name="qwerty_enable">Удаан даралтын товчлол</string>
+    <string name="qwerty_value_on">Асаалттай</string>
+    <string name="qwerty_value_off">Унтраалттай</string>
+    <string name="qwerty_value_on_default">Асаалттай · урьдчилсан тохиргоо</string>
+    <string name="qwerty_value_off_default">Унтраалттай · урьдчилсан тохиргоо</string>
+    <string name="qwerty_threshold">Удаан дарах хугацаа</string>
+    <string name="qwerty_value_ms">%1$d мс</string>
+    <string name="qwerty_drawer_search">Шүүгээнд шууд хайх</string>
+    <string name="qwerty_drawer_search_note">Аппын шүүгээнд үсэг эсвэл тоо бичихэд шууд хайна. Backspace тэмдэгтийг устгаж, хоосон болоход гарна; Esc ч гарна.</string>
+    <string name="qwerty_section_bindings">Товч → товчлол</string>
+    <string name="qwerty_add_binding">Холбоос нэмэх</string>
+    <string name="qwerty_no_bindings">Одоогоор товчлол оноогоогүй.</string>
+    <string name="qwerty_main_note">Нэг товчид зөвхөн нэг товчлол хадгална. Оноосон товчийг дахин сонговол очих цэг нь солигдоно.</string>
+    <string name="qwerty_binding_value">%1$s → %2$s</string>
+    <string name="qwerty_key_picker_title">Товч сонгох</string>
+    <string name="qwerty_key_picker_hint">A–Z ба 0–9. • тэмдэгтэй товчид товчлол бий; сонговол засна.</string>
+    <string name="qwerty_key_reserved">Ганц товчийн навигацид зориулсан</string>
+    <string name="qwerty_key_replace_hint">%1$s нь %2$s-д аль хэдийн оноосон. Шинэ очих цэг сонговол солигдоно.</string>
+    <string name="qwerty_target_title">Очих цэг сонгох</string>
+    <string name="qwerty_target_hint">Энэ товчид үйлдэл эсвэл суулгасан апп сонгоно уу.</string>
+    <string name="qwerty_section_actions">Үйлдэл</string>
+    <string name="qwerty_section_apps">Апп</string>
+    <string name="qwerty_action_pick_app">Апп сонгох…</string>
+    <string name="qwerty_action_clear">Энэ холбоосыг устгах</string>
+    <string name="qwerty_app_picker_title">Апп сонгох</string>
+    <string name="qwerty_app_picker_hint">Суулгасан аппууд. Сонговол энэ товчид оноогдоно.</string>
+    <string name="qwerty_app_picker_empty">Нээх боломжтой апп олдсонгүй.</string>
+    <string name="qwerty_action_control_center">Удирдлагын төв</string>
+    <string name="qwerty_action_notifications">Мэдэгдэл</string>
+    <string name="qwerty_action_settings">Тохиргоо</string>
+    <string name="qwerty_action_wifi">Wi-Fi</string>
+    <string name="qwerty_action_bluetooth">Bluetooth</string>
+    <string name="qwerty_action_flashlight">Гар чийдэн</string>
+    <string name="qwerty_action_mute">Дуугүй</string>
+    <string name="qwerty_action_lock_screen">Түгжээтэй дэлгэц</string>
+    <string name="qwerty_action_drawer">Аппын шүүгээ</string>
+    <string name="qwerty_action_search">Апп хайх</string>
+    <string name="qwerty_soft_close">Хаах</string>
+    <string name="qwerty_soft_select">Сонгох</string>
+    <string name="qwerty_soft_back">Буцах</string>
+    <string name="qwerty_soft_cancel">Цуцлах</string>
+</resources>

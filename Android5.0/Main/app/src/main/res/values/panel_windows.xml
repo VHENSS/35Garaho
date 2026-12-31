@@ -1,0 +1,220 @@
+<resources>
+    <!-- WindowManager reads both halves from one style. Rows are enter styles, columns are exits. -->
+    <style name="PanelVertical" parent="@android:style/Animation.Dialog">
+        <item name="android:windowEnterAnimation">@anim/panel_bottom_enter</item>
+    </style>
+    <style name="PanelVerticalToVertical" parent="PanelVertical">
+        <item name="android:windowExitAnimation">@anim/panel_bottom_exit</item>
+    </style>
+    <style name="PanelVerticalToCenter" parent="PanelVertical">
+        <item name="android:windowExitAnimation">@anim/native_center_exit</item>
+    </style>
+    <style name="PanelVerticalToSide" parent="PanelVertical">
+        <item name="android:windowExitAnimation">@android:anim/slide_out_right</item>
+    </style>
+    <style name="PanelVerticalToFade" parent="PanelVertical">
+        <item name="android:windowExitAnimation">@android:anim/fade_out</item>
+    </style>
+    <style name="PanelVerticalToNone" parent="PanelVertical">
+        <item name="android:windowExitAnimation">@null</item>
+    </style>
+    <style name="PanelCenter" parent="@android:style/Animation.Dialog">
+        <item name="android:windowEnterAnimation">@anim/panel_center_enter</item>
+    </style>
+    <style name="PanelCenterToVertical" parent="PanelCenter">
+        <item name="android:windowExitAnimation">@anim/panel_bottom_exit</item>
+    </style>
+    <style name="PanelCenterToCenter" parent="PanelCenter">
+        <item name="android:windowExitAnimation">@anim/native_center_exit</item>
+    </style>
+    <style name="PanelCenterToSide" parent="PanelCenter">
+        <item name="android:windowExitAnimation">@android:anim/slide_out_right</item>
+    </style>
+    <style name="PanelCenterToFade" parent="PanelCenter">
+        <item name="android:windowExitAnimation">@android:anim/fade_out</item>
+    </style>
+    <style name="PanelCenterToNone" parent="PanelCenter">
+        <item name="android:windowExitAnimation">@null</item>
+    </style>
+    <style name="PanelSide" parent="@android:style/Animation.Dialog">
+        <item name="android:windowEnterAnimation">@android:anim/slide_in_left</item>
+    </style>
+    <style name="PanelSideToVertical" parent="PanelSide">
+        <item name="android:windowExitAnimation">@anim/panel_bottom_exit</item>
+    </style>
+    <style name="PanelSideToCenter" parent="PanelSide">
+        <item name="android:windowExitAnimation">@anim/native_center_exit</item>
+    </style>
+    <style name="PanelSideToSide" parent="PanelSide">
+        <item name="android:windowExitAnimation">@android:anim/slide_out_right</item>
+    </style>
+    <style name="PanelSideToFade" parent="PanelSide">
+        <item name="android:windowExitAnimation">@android:anim/fade_out</item>
+    </style>
+    <style name="PanelSideToNone" parent="PanelSide">
+        <item name="android:windowExitAnimation">@null</item>
+    </style>
+    <style name="PanelFade" parent="@android:style/Animation.Dialog">
+        <item name="android:windowEnterAnimation">@android:anim/fade_in</item>
+    </style>
+    <style name="PanelFadeToVertical" parent="PanelFade">
+        <item name="android:windowExitAnimation">@anim/panel_bottom_exit</item>
+    </style>
+    <style name="PanelFadeToCenter" parent="PanelFade">
+        <item name="android:windowExitAnimation">@anim/native_center_exit</item>
+    </style>
+    <style name="PanelFadeToSide" parent="PanelFade">
+        <item name="android:windowExitAnimation">@android:anim/slide_out_right</item>
+    </style>
+    <style name="PanelFadeToFade" parent="PanelFade">
+        <item name="android:windowExitAnimation">@android:anim/fade_out</item>
+    </style>
+    <style name="PanelFadeToNone" parent="PanelFade">
+        <item name="android:windowExitAnimation">@null</item>
+    </style>
+    <style name="PanelNone" parent="@android:style/Animation.Dialog">
+        <item name="android:windowEnterAnimation">@null</item>
+    </style>
+    <style name="PanelNoneToVertical" parent="PanelNone">
+        <item name="android:windowExitAnimation">@anim/panel_bottom_exit</item>
+    </style>
+    <style name="PanelNoneToCenter" parent="PanelNone">
+        <item name="android:windowExitAnimation">@anim/native_center_exit</item>
+    </style>
+    <style name="PanelNoneToSide" parent="PanelNone">
+        <item name="android:windowExitAnimation">@android:anim/slide_out_right</item>
+    </style>
+    <style name="PanelNoneToFade" parent="PanelNone">
+        <item name="android:windowExitAnimation">@android:anim/fade_out</item>
+    </style>
+    <style name="PanelNoneToNone" parent="PanelNone">
+        <item name="android:windowExitAnimation">@null</item>
+    </style>
+    <style name="PanelSystem" parent="@android:style/Animation.Dialog">
+    </style>
+    <style name="PanelSystemToVertical" parent="PanelSystem">
+        <item name="android:windowExitAnimation">@anim/panel_bottom_exit</item>
+    </style>
+    <style name="PanelSystemToCenter" parent="PanelSystem">
+        <item name="android:windowExitAnimation">@anim/native_center_exit</item>
+    </style>
+    <style name="PanelSystemToSide" parent="PanelSystem">
+        <item name="android:windowExitAnimation">@android:anim/slide_out_right</item>
+    </style>
+    <style name="PanelSystemToFade" parent="PanelSystem">
+        <item name="android:windowExitAnimation">@android:anim/fade_out</item>
+    </style>
+    <style name="PanelSystemToNone" parent="PanelSystem">
+        <item name="android:windowExitAnimation">@null</item>
+    </style>
+    <array name="panel_window_styles">
+        <item>@style/PanelVerticalToVertical</item>
+        <item>@style/PanelVerticalToCenter</item>
+        <item>@style/PanelVerticalToSide</item>
+        <item>@style/PanelVerticalToFade</item>
+        <item>@style/PanelVerticalToNone</item>
+        <item>@style/PanelVertical</item>
+        <item>@style/PanelCenterToVertical</item>
+        <item>@style/PanelCenterToCenter</item>
+        <item>@style/PanelCenterToSide</item>
+        <item>@style/PanelCenterToFade</item>
+        <item>@style/PanelCenterToNone</item>
+        <item>@style/PanelCenter</item>
+        <item>@style/PanelSideToVertical</item>
+        <item>@style/PanelSideToCenter</item>
+        <item>@style/PanelSideToSide</item>
+        <item>@style/PanelSideToFade</item>
+        <item>@style/PanelSideToNone</item>
+        <item>@style/PanelSide</item>
+        <item>@style/PanelFadeToVertical</item>
+        <item>@style/PanelFadeToCenter</item>
+        <item>@style/PanelFadeToSide</item>
+        <item>@style/PanelFadeToFade</item>
+        <item>@style/PanelFadeToNone</item>
+        <item>@style/PanelFade</item>
+        <item>@style/PanelNoneToVertical</item>
+        <item>@style/PanelNoneToCenter</item>
+        <item>@style/PanelNoneToSide</item>
+        <item>@style/PanelNoneToFade</item>
+        <item>@style/PanelNoneToNone</item>
+        <item>@style/PanelNone</item>
+        <item>@style/PanelSystemToVertical</item>
+        <item>@style/PanelSystemToCenter</item>
+        <item>@style/PanelSystemToSide</item>
+        <item>@style/PanelSystemToFade</item>
+        <item>@style/PanelSystemToNone</item>
+        <item>@style/PanelSystem</item>
+    </array>
+
+    <!-- When the OEM notification list is a separate Activity, request the same exit. -->
+    <style name="PanelReturnVertical" parent="@android:style/Animation.Activity">
+        <item name="android:activityCloseEnterAnimation">@anim/anim_stay_260</item>
+        <item name="android:activityCloseExitAnimation">@anim/panel_bottom_exit</item>
+        <item name="android:taskCloseEnterAnimation">@anim/anim_stay_260</item>
+        <item name="android:taskCloseExitAnimation">@anim/panel_bottom_exit</item>
+        <item name="android:taskToBackEnterAnimation">@anim/anim_stay_260</item>
+        <item name="android:taskToBackExitAnimation">@anim/panel_bottom_exit</item>
+        <item name="android:taskToFrontEnterAnimation">@anim/anim_stay_260</item>
+        <item name="android:taskToFrontExitAnimation">@anim/panel_bottom_exit</item>
+        <item name="android:wallpaperOpenEnterAnimation">@anim/anim_stay_260</item>
+        <item name="android:wallpaperOpenExitAnimation">@anim/panel_bottom_exit</item>
+        <item name="android:wallpaperIntraOpenEnterAnimation">@anim/anim_stay_260</item>
+        <item name="android:wallpaperIntraOpenExitAnimation">@anim/panel_bottom_exit</item>
+    </style>
+    <style name="PanelReturnCenter" parent="@android:style/Animation.Activity">
+        <item name="android:activityCloseEnterAnimation">@anim/anim_stay_260</item>
+        <item name="android:activityCloseExitAnimation">@anim/native_center_exit</item>
+        <item name="android:taskCloseEnterAnimation">@anim/anim_stay_260</item>
+        <item name="android:taskCloseExitAnimation">@anim/native_center_exit</item>
+        <item name="android:taskToBackEnterAnimation">@anim/anim_stay_260</item>
+        <item name="android:taskToBackExitAnimation">@anim/native_center_exit</item>
+        <item name="android:taskToFrontEnterAnimation">@anim/anim_stay_260</item>
+        <item name="android:taskToFrontExitAnimation">@anim/native_center_exit</item>
+        <item name="android:wallpaperOpenEnterAnimation">@anim/anim_stay_260</item>
+        <item name="android:wallpaperOpenExitAnimation">@anim/native_center_exit</item>
+        <item name="android:wallpaperIntraOpenEnterAnimation">@anim/anim_stay_260</item>
+        <item name="android:wallpaperIntraOpenExitAnimation">@anim/native_center_exit</item>
+    </style>
+    <style name="PanelReturnSide" parent="@android:style/Animation.Activity">
+        <item name="android:activityCloseEnterAnimation">@anim/anim_stay_260</item>
+        <item name="android:activityCloseExitAnimation">@android:anim/slide_out_right</item>
+        <item name="android:taskCloseEnterAnimation">@anim/anim_stay_260</item>
+        <item name="android:taskCloseExitAnimation">@android:anim/slide_out_right</item>
+        <item name="android:taskToBackEnterAnimation">@anim/anim_stay_260</item>
+        <item name="android:taskToBackExitAnimation">@android:anim/slide_out_right</item>
+        <item name="android:taskToFrontEnterAnimation">@anim/anim_stay_260</item>
+        <item name="android:taskToFrontExitAnimation">@android:anim/slide_out_right</item>
+        <item name="android:wallpaperOpenEnterAnimation">@anim/anim_stay_260</item>
+        <item name="android:wallpaperOpenExitAnimation">@android:anim/slide_out_right</item>
+        <item name="android:wallpaperIntraOpenEnterAnimation">@anim/anim_stay_260</item>
+        <item name="android:wallpaperIntraOpenExitAnimation">@android:anim/slide_out_right</item>
+    </style>
+    <style name="PanelReturnFade" parent="@android:style/Animation.Activity">
+        <item name="android:activityCloseEnterAnimation">@anim/anim_stay_260</item>
+        <item name="android:activityCloseExitAnimation">@android:anim/fade_out</item>
+        <item name="android:taskCloseEnterAnimation">@anim/anim_stay_260</item>
+        <item name="android:taskCloseExitAnimation">@android:anim/fade_out</item>
+        <item name="android:taskToBackEnterAnimation">@anim/anim_stay_260</item>
+        <item name="android:taskToBackExitAnimation">@android:anim/fade_out</item>
+        <item name="android:taskToFrontEnterAnimation">@anim/anim_stay_260</item>
+        <item name="android:taskToFrontExitAnimation">@android:anim/fade_out</item>
+        <item name="android:wallpaperOpenEnterAnimation">@anim/anim_stay_260</item>
+        <item name="android:wallpaperOpenExitAnimation">@android:anim/fade_out</item>
+        <item name="android:wallpaperIntraOpenEnterAnimation">@anim/anim_stay_260</item>
+        <item name="android:wallpaperIntraOpenExitAnimation">@android:anim/fade_out</item>
+    </style>
+    <style name="PanelReturnNone" parent="@android:style/Animation.Activity">
+        <item name="android:activityCloseEnterAnimation">@anim/anim_stay_260</item>
+        <item name="android:activityCloseExitAnimation">@anim/anim_none</item>
+        <item name="android:taskCloseEnterAnimation">@anim/anim_stay_260</item>
+        <item name="android:taskCloseExitAnimation">@anim/anim_none</item>
+        <item name="android:taskToBackEnterAnimation">@anim/anim_stay_260</item>
+        <item name="android:taskToBackExitAnimation">@anim/anim_none</item>
+        <item name="android:taskToFrontEnterAnimation">@anim/anim_stay_260</item>
+        <item name="android:taskToFrontExitAnimation">@anim/anim_none</item>
+        <item name="android:wallpaperOpenEnterAnimation">@anim/anim_stay_260</item>
+        <item name="android:wallpaperOpenExitAnimation">@anim/anim_none</item>
+        <item name="android:wallpaperIntraOpenEnterAnimation">@anim/anim_stay_260</item>
+        <item name="android:wallpaperIntraOpenExitAnimation">@anim/anim_none</item>
+    </style>
+</resources>

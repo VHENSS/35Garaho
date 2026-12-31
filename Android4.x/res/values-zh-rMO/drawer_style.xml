@@ -1,0 +1,5 @@
+<resources>
+    <string name="z_rise_bottom">從底部升起</string>
+    <string name="z_zoom_tile">從抽屜按鈕縮放</string>
+    <string name="z_drawer_labels">抽屜顯示軟件名稱</string>
+</resources>

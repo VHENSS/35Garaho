@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="garaho_wx_jma_attribution">出典：気象庁ホームページ (https://www.jma.go.jp/)</string>
+    <string name="garaho_wx_jma_verbatim">Dự báo của JMA được truyền nguyên văn, không chỉnh sửa.</string>
+    <string name="garaho_wx_jma_source_title">Cơ quan Khí tượng Nhật Bản (JMA)</string>
+    <string name="garaho_wx_jma_about">Đối với các địa điểm ở Nhật Bản, Cơ quan Khí tượng Nhật Bản (JMA) là nguồn dự báo duy nhất được phép. Dự báo JMA được truyền nguyên văn từ trang web chính thức, không chỉnh sửa; điều kiện hiện tại, khi được hiển thị, là quan trắc AMeDAS chính thức được tách riêng khỏi dự báo. Dự báo JMA chỉ áp dụng cho Nhật Bản.</string>
+    <string name="garaho_wx_jma_forecast_heading">Nội dung dự báo chính thức của JMA</string>
+    <string name="garaho_wx_jma_overview_heading">Tổng quan chính thức của JMA</string>
+    <string name="garaho_wx_jma_pop_heading">Xác suất mưa (chính thức)</string>
+    <string name="garaho_wx_jma_observation_heading">Quan trắc · 実況 (AMeDAS)</string>
+    <string name="garaho_wx_jma_issued">Cơ quan phát hành · thời gian báo cáo</string>
+    <string name="garaho_wx_jma_observation_temp">Nhiệt độ</string>
+    <string name="garaho_wx_jma_title">Dự báo Nhật Bản chỉ dùng JMA</string>
+    <string name="garaho_wx_jma_blocked">Đối với các địa điểm ở Nhật Bản, Cơ quan Khí tượng Nhật Bản (JMA) là nhà cung cấp dự báo duy nhất được phép. Nhà cung cấp này không được dùng cho Nhật Bản. Hãy chuyển sang JMA để tiếp tục.</string>
+    <string name="garaho_wx_jma_switch">Chuyển sang JMA</string>
+    <string name="garaho_wx_jma_change_location">Chọn địa điểm khác</string>
+    <string name="garaho_wx_jma_japan_only">Dự báo JMA chỉ áp dụng cho Nhật Bản. Hãy chọn khu vực dự báo JMA.</string>
+    <string name="garaho_wx_jma_required">Địa điểm ở Nhật Bản · cần dự báo JMA</string>
+    <string name="garaho_wx_jma_rate_limited">Yêu cầu thời tiết đang tạm dừng. Thử lại sau %1$d giây.</string>
+</resources>

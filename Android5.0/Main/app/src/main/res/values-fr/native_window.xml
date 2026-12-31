@@ -1,0 +1,24 @@
+<resources>
+    <string name="native_open_style">Style d’ouverture natif</string>
+    <string name="native_return_style">Style de retour natif</string>
+    <string name="native_icon_scale">Zoom depuis l’icône</string>
+    <string name="native_icon_reveal">Déploiement depuis l’icône</string>
+    <string name="native_bottom">Depuis le bas</string>
+    <string name="native_center">Zoom depuis le centre</string>
+    <string name="native_system">Par défaut système</string>
+    <string name="native_home_return">Vers le bas</string>
+    <string name="native_task_return">Balayage latéral</string>
+    <string name="native_center_return">Réduire au centre</string>
+    <string name="panel_motion_section">Réglages, commandes, avis et édition</string>
+    <string name="panel_open_style">Ouverture du volet</string>
+    <string name="panel_close_style">Fermeture du volet</string>
+    <string name="native_bottom_slide">Glisser depuis le bas</string>
+    <string name="panel_slide_in">Glisser depuis le bas</string>
+    <string name="panel_slide_out">Glisser vers le bas</string>
+    <string name="panel_zoom_in">Zoom avant</string>
+    <string name="panel_zoom_out">Zoom arrière</string>
+    <string name="panel_fade_in">Fondu d’entrée</string>
+    <string name="panel_fade_out">Fondu de sortie</string>
+    <string name="panel_side_in">Glisser depuis la gauche</string>
+    <string name="panel_side_out">Glisser vers la droite</string>
+</resources>

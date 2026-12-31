@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- JMA compliance notices and backup category titles. -->
+<resources>
+    <string name="dsh_backup_orientation">Hướng màn hình</string>
+    <string name="dsh_wx_jma_only_title">Dự báo Nhật Bản: chỉ JMA</string>
+    <string name="dsh_wx_jma_only_notice">Vị trí này ở Nhật Bản. Theo Luật Dịch vụ Khí tượng Nhật Bản, dự báo cho Nhật Bản chỉ đến từ Cơ quan Khí tượng Nhật Bản (JMA). Các nguồn dự báo khác bị chặn tại vị trí này. Nhấn “Chuyển sang JMA” để dùng văn phòng dự báo chính thức của JMA gần nhất.</string>
+    <string name="dsh_wx_jma_switch">Chuyển sang JMA</string>
+    <string name="dsh_wx_jma_blocked_tile">Nhật Bản: chỉ JMA. Nhấn để chuyển.</string>
+    <string name="dsh_wx_tls_failure">Không thể thiết lập kết nối an toàn. Chưa hiển thị dữ liệu. Vui lòng kiểm tra mạng và thử lại.</string>
+    <string name="dsh_wx_obs_temp">Nhiệt độ</string>
+    <string name="dsh_wx_obs_humidity">Độ ẩm</string>
+    <string name="dsh_wx_obs_high">Cao nhất hôm nay (quan trắc)</string>
+    <string name="dsh_wx_obs_low">Thấp nhất hôm nay (quan trắc)</string>
+    <string name="dsh_wx_jma_publishing_office">Cơ quan phát hành</string>
+    <string name="dsh_wx_jma_report_datetime">Thời gian phát hành</string>
+    <string name="dsh_wx_jma_target_area">Khu vực dự báo</string>
+    <string name="dsh_wx_jma_overview">Tổng quan (nguyên văn)</string>
+</resources>

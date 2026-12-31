@@ -1,0 +1,31 @@
+<resources>
+    <string name="about_tag">Lanceur à tuiles portrait piloté par clavier physique pour téléphones à clapet Garaho.</string>
+    <string name="about_intro">Un lanceur à tuiles conçu pour les téléphones à clapet Garaho et les appareils Android à clavier physique sans écran tactile. Défilement vertical continu, grille 3×4 par défaut, transparence des tuiles sur trois niveaux, barre de touches dynamique, centre de contrôle intégré, commandes musicales et sauvegarde fine .vhlbackup.</string>
+    <string name="about_free">Utilisable gratuitement. Sans publicité, suivi, analyse en arrière-plan ni synchronisation cloud.</string>
+    <string name="about_permission">Confidentialité et autorisations</string>
+    <string name="about_calendar">L’accès au calendrier affiche les événements de votre appareil. La tuile Alarme lit la prochaine alarme système et ouvre l’application Horloge.</string>
+    <string name="about_location">Une localisation ponctuelle facultative définit un point météo. Open-Meteo reçoit les recherches de villes. Une demande de prévision envoie la zone ou les coordonnées choisies à votre fournisseur.</string>
+    <string name="about_private">Les URL personnalisées, les en-têtes et les clés API sont stockés localement. Les sauvegardes JSON de disposition les excluent ; une sauvegarde détaillée .vhlbackup ne les inclut que si l’entrée sensible BYOK est sélectionnée. Les requêtes n’envoient les identifiants qu’au service météo que vous choisissez. Utilisez des points de terminaison HTTPS de confiance.</string>
+    <string name="about_music">L’accès facultatif aux notifications permet à la tuile Musique de trouver les sessions multimédia actives, d’afficher la pochette d’album et de contrôler la lecture. Les messages des notifications ne sont pas enregistrés.</string>
+    <string name="about_controls">La modification des réglages système permet aux boutons de luminosité de régler l’écran. Les commandes audio changent ou coupent le volume multimédia.</string>
+    <string name="about_files">Le sélecteur système permet de choisir les fichiers de police, de fond d’écran, d’icônes et de disposition ; seul le fichier sélectionné est lu. Les noms et icônes des applications installées sont lus localement.</string>
+    <string name="about_weather">Données météo</string>
+    <string name="about_attribution">Les données Open-Meteo sont fournies sous CC BY 4.0 ; son API gratuite est destinée à un usage non commercial — consultez ses conditions avant un usage commercial. Pour les lieux au Japon, l’Agence météorologique du Japon (JMA) est la seule source de prévision autorisée. Les prévisions de la JMA proviennent telles quelles du site officiel, sans modification ; les conditions actuelles, lorsqu’elles sont affichées, sont des observations officielles AMeDAS séparées de la prévision. Les prévisions de la JMA ne couvrent que le Japon. 出典：気象庁ホームページ (https://www.jma.go.jp/)</string>
+    <string name="about_terms">Conditions d’utilisation des données JMA</string>
+    <string name="about_repo">Dépôt du projet</string>
+    <string name="about_unpublished">35Garaho est un projet indépendant. Les conditions de licence et de redistribution figurent dans le fichier LICENSE fourni et dans le dépôt du projet.</string>
+    <string name="about_project">Projet et licences</string>
+    <string name="about_license">Licence et conditions de redistribution</string>
+    <string name="about_status">35Garaho est un logiciel gratuit, sans publicité ni suivi. Les conditions de licence et de redistribution figurent dans le fichier LICENSE fourni et dans le dépôt du projet.</string>
+    <string name="about_font">VHENSSans est la police originale de l’auteur. Ses droits d’auteur sont distincts de ceux du code source ; la redistribution de la police nécessite une autorisation distincte.</string>
+    <string name="about_icons">Prend en charge les formats de packs d’icônes tiers. Les icônes appartiennent à leurs créateurs respectifs.</string>
+    <string name="about_third">Licences tierces</string>
+    <string name="about_dependencies">Dépendances d’exécution et leurs versions. La licence Apache ci-dessous s’applique aux composants listés.</string>
+    <string name="about_independent">35Garaho est un projet indépendant. Il n’entretient aucun lien d’affiliation, de parrainage ou de soutien avec une quelconque entreprise.</string>
+    <string name="about_weather_disclaimer">Les données météo proviennent de sources publiques ou configurées par l’utilisateur. Elles peuvent être incomplètes, retardées ou indisponibles ; ne les utilisez pas comme seule base pour des alertes météo graves ou des décisions de sécurité.</string>
+    <string name="about_licence_apache_title">Licence Apache 2.0</string>
+    <string name="about_licence_unicode_title">Licence Unicode v3</string>
+    <string name="about_licence_unihan_title">Unicode Unihan 18.0 · Licence Unicode v3</string>
+    <string name="about_licence_notice_title">Lectures Unicode : avis</string>
+    <string name="about_licence_summary_title">Résumé des licences</string>
+</resources>

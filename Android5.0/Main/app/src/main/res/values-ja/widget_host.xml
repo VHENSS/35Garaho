@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="widget_host_add">サードパーティ製ウィジェットを追加</string>
+    <string name="widget_host_failed">ウィジェットを追加できませんでした</string>
+</resources>

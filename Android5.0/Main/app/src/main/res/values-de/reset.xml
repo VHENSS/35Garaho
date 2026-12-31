@@ -1,0 +1,12 @@
+<resources>
+    <string name="reset_default">Standard wiederherstellen</string>
+    <string name="reset_all">Alle Einstellungen</string>
+    <string name="reset_shadow">Schatten und Glanzlichter</string>
+    <string name="reset_grid">Nur Raster und Abstände</string>
+    <string name="reset_question">Standard für diesen Bereich wiederherstellen? Andere Einstellungen bleiben unverändert.</string>
+    <string name="neo_shadow">Schattenstärke</string>
+    <string name="neo_gloss">Glanzlichtstärke</string>
+    <string name="neo_custom">Benutzerdefiniert</string>
+    <string name="reset_theme">Design-Standard wiederherstellen</string>
+    <string name="reset_lights">Schatten- und Glanzlicht-Standard wiederherstellen</string>
+</resources>

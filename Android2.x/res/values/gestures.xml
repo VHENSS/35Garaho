@@ -1,0 +1,5 @@
+<resources>
+    <string name="z_gestures">Swipe gestures</string>
+    <string name="z_swipe_drawer">Swipe up to open drawer</string>
+    <string name="z_swipe_settings">Swipe down to open settings</string>
+</resources>

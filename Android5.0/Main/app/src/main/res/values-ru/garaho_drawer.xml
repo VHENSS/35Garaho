@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="drawer_anim_section">Анимации меню приложений</string>
+    <string name="drawer_hide_hint">Подсказка сверху меню</string>
+    <string name="drawer_open_anim">Анимация открытия</string>
+    <string name="drawer_open_anim_hint">Плавно показывает меню приложений при открытии.</string>
+    <string name="drawer_close_anim">Анимация закрытия</string>
+    <string name="drawer_close_anim_hint">Плавно скрывает меню приложений перед возвратом на главный экран.</string>
+    <string name="drawer_anim_all_off">Все анимации отключены</string>
+</resources>
