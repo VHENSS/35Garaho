@@ -74,11 +74,11 @@ Official binaries are attached to [GitHub Releases](https://github.com/VHENSS/35
 
 | Edition | Android | minSdk / targetSdk | Implementation | Release asset | Size | SHA-256 |
 |---|---|---:|---|---|---:|---|
-| **Android 5.0+ (Main)** | 5.0 and newer | 21 / 35 | Kotlin, AndroidX, Gradle | `35Garaho-Android5.0-release.apk` | 7,827,153 B | `5a9a1e35f8171afdfd4f531c047cb23a1ba84d8eeaca64c9f73cbb76d4c0f3b1` |
-| **Android 4.x (Legacy)** | 4.0–4.4 | 14 / 19 | Pure Java, SDK build tools | `35Garaho-Android4.x-release.apk` | 2,964,822 B | `6b244e8a124ebecc253d487c8174604d934a1436fd189fd9a89e2c217df8eafe` |
-| **Android 2.x (Ultra-Legacy)** | 2.2–2.3 | 8 / 10 | Pure Java, SDK build tools | `35Garaho-Android2.x-release.apk` | 2,956,684 B | `6a258395d5f5dbeb2745d87cd96bd7b89828d57bd446104ae797665fc49b279b` |
+| **Android 5.0+ (Main)** | 5.0 and newer | 21 / 35 | Kotlin, AndroidX, Gradle | `35Garaho-Android5.0-release.apk` | 7,827,664 B | `3eb92fac815459135cc217d87f27a17ecb24eff4e01c8e946a351529b91bdfad` |
+| **Android 4.x (Legacy)** | 4.0–4.4 | 14 / 19 | Pure Java, SDK build tools | `35Garaho-Android4.x-release.apk` | 2,964,822 B | `0f913f7f84e4607126bb7ca1a750be0421f814ca93de83e1f8407520350f083b` |
+| **Android 2.x (Ultra-Legacy)** | 2.2–2.3 | 8 / 10 | Pure Java, SDK build tools | `35Garaho-Android2.x-release.apk` | 2,956,686 B | `4e987dd506d32ffd62f311cd91a07126aff56b6c907b9989d80ae52a1ec89525` |
 
-- Android 5.0+ is the full-featured primary edition (versionName `0.1.1`). Android 4.x and 2.x are compatibility editions with the same package name and feature scope where the platform allows it (versionName `0.1.1-android4` / `0.1.1-android2`).
+- Android 5.0+ is the full-featured primary edition (versionName `0.1.2`). Android 4.x and 2.x are compatibility editions with the same package name and feature scope where the platform allows it (versionName `0.1.2-android4` / `0.1.2-android2`).
 - All three editions use the package name `zes.grh`, so only one can be installed on a device at a time. Uninstall one before installing another, or use `adb install -r -d` only when updating within the same edition.
 - The three files attached to the latest GitHub Release are the current release set; `SHA256SUMS.txt` is the flip-phone-only checksum file (three entries). The Android 5.0+ build is signed with v1 + v2 + v3 schemes, Android 4.x with v1 + v2, and Android 2.x with v1 only.
 - Verify a download before installing:
@@ -201,6 +201,7 @@ Real-device testing has been performed only on the following phones:
 - **Long-press behaviour:** physical long-press timing and some dedicated keys depend on vendor firmware. The launcher's long-press timing is configurable in the key settings.
 - **Legacy device testing:** Android 4.x / 2.x builds are exercised via the KYF31 (API 22) and policy/unit tests; genuine Android 2.x/4.x hardware and ROMs have not been tested. TLS 1.0/1.1 limits and Dalvik heap boundaries on old ROMs are handled defensively in code, but not device-verified.
 - **Weather provider terms:** Open-Meteo's free API is intended for non-commercial use and is CC BY 4.0; BYOK providers (QWeather, OpenWeatherMap, Seniverse) and custom endpoints are subject to your own keys and their terms. See [Data sources and attribution](#data-sources-and-attribution).
+- **True immersive status bar on KYF42:** KYF42's SystemUI always renders white status icons even when dark icons are requested, so true immersive mode keeps the bar transparent and shadow-free but the icons can be hard to see on very light or white backgrounds. On such devices, use Status Bar Shadow, Pseudo-Immersive, a custom colour, or a darker background.
 - **F-03L / KYF31 coverage:** the current 5.0+ build has not been re-installed on the F-03L, and the multi-language Legacy build has not been installed on the KYF31; both devices were unavailable during verification.
 
 ---
@@ -277,7 +278,7 @@ cd Android5.0/Main
 cd .. && ./package-release.sh --offline --console=plain
 ```
 
-The release helper writes `Android5.0/dist/35Garaho-Android5.0-release.apk`. The current public source reports **1656 unit tests, 0 failed, 1 skipped** on the Android 5.0+ edition.
+The release helper writes `Android5.0/dist/35Garaho-Android5.0-release.apk`. The current public source reports **1658 unit tests, 0 failed, 1 skipped** on the Android 5.0+ edition.
 
 ### Android 4.x and Android 2.x (Legacy)
 

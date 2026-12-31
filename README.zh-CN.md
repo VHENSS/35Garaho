@@ -74,11 +74,11 @@
 
 | 版本 | 适配系统 | minSdk / targetSdk | 实现方式 | 发布文件 | 大小 | SHA-256 |
 |---|---|---:|---|---|---:|---|
-| **Android 5.0+（主线）** | Android 5.0 及以上 | 21 / 35 | Kotlin、AndroidX、Gradle | `35Garaho-Android5.0-release.apk` | 7,827,153 B | `5a9a1e35f8171afdfd4f531c047cb23a1ba84d8eeaca64c9f73cbb76d4c0f3b1` |
-| **Android 4.x（Legacy）** | Android 4.0–4.4 | 14 / 19 | 纯 Java，SDK 构建工具 | `35Garaho-Android4.x-release.apk` | 2,964,822 B | `6b244e8a124ebecc253d487c8174604d934a1436fd189fd9a89e2c217df8eafe` |
-| **Android 2.x（Ultra-Legacy）** | Android 2.2–2.3 | 8 / 10 | 纯 Java，SDK 构建工具 | `35Garaho-Android2.x-release.apk` | 2,956,684 B | `6a258395d5f5dbeb2745d87cd96bd7b89828d57bd446104ae797665fc49b279b` |
+| **Android 5.0+（主线）** | Android 5.0 及以上 | 21 / 35 | Kotlin、AndroidX、Gradle | `35Garaho-Android5.0-release.apk` | 7,827,664 B | `3eb92fac815459135cc217d87f27a17ecb24eff4e01c8e946a351529b91bdfad` |
+| **Android 4.x（Legacy）** | Android 4.0–4.4 | 14 / 19 | 纯 Java，SDK 构建工具 | `35Garaho-Android4.x-release.apk` | 2,964,822 B | `0f913f7f84e4607126bb7ca1a750be0421f814ca93de83e1f8407520350f083b` |
+| **Android 2.x（Ultra-Legacy）** | Android 2.2–2.3 | 8 / 10 | 纯 Java，SDK 构建工具 | `35Garaho-Android2.x-release.apk` | 2,956,686 B | `4e987dd506d32ffd62f311cd91a07126aff56b6c907b9989d80ae52a1ec89525` |
 
-- Android 5.0+ 是功能完整的主线版本（versionName `0.1.1`）。Android 4.x / 2.x 是兼容版本，在旧系统允许的范围内保留同样的桌面、按键、设置、天气、备份和多语言模型（versionName 分别为 `0.1.1-android4` / `0.1.1-android2`）。
+- Android 5.0+ 是功能完整的主线版本（versionName `0.1.2`）。Android 4.x / 2.x 是兼容版本，在旧系统允许的范围内保留同样的桌面、按键、设置、天气、备份和多语言模型（versionName 分别为 `0.1.2-android4` / `0.1.2-android2`）。
 - 三个版本的包名都是 `zes.grh`，同一台手机同一时间只能安装一个。换档位前请先卸载旧档位；同档升级可用 `adb install -r -d`。
 - 最新 Release 附带的三个 APK 就是当前正式发布集，`SHA256SUMS.txt` 只列出翻盖机这三个文件。5.0+ 使用 v1 + v2 + v3 签名，4.x 使用 v1 + v2，2.x 仅 v1。
 - 安装前可先校验：
@@ -201,6 +201,7 @@ shasum -a 256 -c SHA256SUMS.txt
 - **长按行为：** 实体长按的判定时间和部分专用键依赖厂商固件；桌面自身的长按时间可以在按键设置里调整。
 - **Legacy 设备验证：** Android 4.x / 2.x 版本通过 KYF31（API 22）和策略/单元测试验证；真正的 Android 2.x/4.x 硬件与 ROM 没有实测。旧 ROM 的 TLS 1.0/1.1 限制和 Dalvik 堆内存边界在代码中做了防御处理，但没有真机验证。
 - **天气数据源条款：** Open-Meteo 免费 API 面向非商业用途并采用 CC BY 4.0；BYOK 数据源（QWeather、OpenWeatherMap、Seniverse）和自定义端点的使用需要遵守你自己的密钥与对应条款，详见[数据来源与署名](#数据来源与署名)。
+- **KYF42 真沉浸式状态栏：** KYF42 的 SystemUI 即使应用请求深色图标也始终显示白色状态栏图标，因此真沉浸式模式下状态栏透明且无阴影，但在很浅或纯白背景上图标可能不易看清。此类设备建议使用“状态栏阴影”“伪沉浸式”“自定义颜色”或较深的背景。
 - **F-03L / KYF31 覆盖：** 当前 5.0+ 版本尚未重新安装到 F-03L；多语言 Legacy 包也尚未安装到 KYF31；两台设备在验证期间均不可用。
 
 ---
@@ -277,7 +278,7 @@ cd Android5.0/Main
 cd .. && ./package-release.sh --offline --console=plain
 ```
 
-导出脚本会生成 `Android5.0/dist/35Garaho-Android5.0-release.apk`。当前公开源码在 Android 5.0+ 版本上报告 **1656 项单元测试、0 失败、1 跳过**。
+导出脚本会生成 `Android5.0/dist/35Garaho-Android5.0-release.apk`。当前公开源码在 Android 5.0+ 版本上报告 **1658 项单元测试、0 失败、1 跳过**。
 
 ### Android 4.x 与 Android 2.x（Legacy）
 

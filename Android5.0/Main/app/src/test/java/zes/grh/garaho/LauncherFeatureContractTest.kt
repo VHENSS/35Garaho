@@ -319,9 +319,9 @@ class LauncherFeatureContractTest {
         // Soft shadow is ON by default: light OEM dialogs stay transparent (native bar + gradient).
         assertTrue(SettingsModel.statusBarShadowEnabled(p))
         assertEquals(0, StatusBarIconPolicy.statusBarColor(p, autoLightSurface = true, oemLockedWhiteIcons = true, isDialogSurface = true, surfaceColor = 0xFFFFFFFF.toInt()))
-        // With the shadow switched off, readability falls back to the KYF42 slate bar.
+        // Switching shadow off enters True Immersive: dialogs also stay fully transparent (no slate block).
         SettingsModel.setStatusBarShadow(p, false)
-        assertEquals(StatusBarIconPolicy.OEM_LIGHT_SURFACE_BAR_COLOR,
+        assertEquals(0,
             StatusBarIconPolicy.statusBarColor(p, autoLightSurface = true, oemLockedWhiteIcons = true, isDialogSurface = true, surfaceColor = 0xFFFFFFFF.toInt()))
         SettingsModel.setStatusBarShadow(p, true)
 
@@ -330,7 +330,7 @@ class LauncherFeatureContractTest {
         assertFalse(StatusBarIconPolicy.darkIcons(p, autoLightSurface = true))
         assertEquals(0, StatusBarIconPolicy.statusBarColor(p, autoLightSurface = true, oemLockedWhiteIcons = true, isDialogSurface = true, surfaceColor = 0xFFFFFFFF.toInt()))
         SettingsModel.setStatusBarShadow(p, false)
-        assertEquals(0xFFFFFFFF.toInt(), StatusBarIconPolicy.statusBarColor(p, autoLightSurface = true, oemLockedWhiteIcons = true, isDialogSurface = true, surfaceColor = 0xFFFFFFFF.toInt()))
+        assertEquals(0, StatusBarIconPolicy.statusBarColor(p, autoLightSurface = true, oemLockedWhiteIcons = true, isDialogSurface = true, surfaceColor = 0xFFFFFFFF.toInt()))
         SettingsModel.setStatusBarShadow(p, true)
         assertEquals(0, StatusBarIconPolicy.statusBarColor(p, autoLightSurface = true, oemLockedWhiteIcons = true, isDialogSurface = false))
 

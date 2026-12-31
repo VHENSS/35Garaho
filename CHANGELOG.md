@@ -3,6 +3,50 @@
 All notable changes to 35Garaho are documented in this file.
 所有重要改动记录于此；主な変更点も以下のとおりです。
 
+## v0.1.2 — 2027-01-01
+
+### English
+
+#### Fixed
+- **True immersive status bar on light backgrounds:** no app-drawn top shadow/gradient band is rendered on Home, in the in-root app drawer, on the in-launcher lock screen, or in full-screen dialogs and editors. True immersive now stays fully transparent.
+- **Opaque fallback block removed:** true-immersive dialogs on OEM white-icon devices no longer show the opaque slate (`#5F686D`) status-bar block.
+- **Pseudo-immersive / follow-desktop wallpaper seam:** the extra shadow strip below the opaque status bar over wallpapers is gone, as is the unblurred strip behind the status bar in follow-desktop full-screen dialogs.
+- **Live switching:** changing status bar style, custom colour, theme or wallpaper now immediately refreshes already-open dialogs and Home; an explicit non-follow custom status-bar colour takes precedence over the follow-desktop backdrop.
+- **Light/dark surface detection:** non-Glass wallpapers are sampled from the rendered backdrop, and custom dark solid backgrounds no longer misclassify as light. The app drawer now re-syncs the status bar after asynchronous backdrop estimates and immediate dismissal.
+
+#### Compatibility notes
+- KYF42's SystemUI always renders white status icons even when dark icons are requested. True immersive over very light or white backgrounds is now fully transparent and free of shadow, but the icons can be low-contrast there. For such backgrounds on KYF42, use **Status Bar Shadow**, **Pseudo-Immersive**, **Custom colour**, or a darker background.
+- Android 4.x / 2.x do not contain the four-style status bar shadow code and are not affected; they were rebuilt with the release version bump for consistent release assets.
+- Versions: Android 5.0+ `0.1.2` (versionCode 3); Android 4.x / 2.x `0.1.2-android4` / `0.1.2-android2` (versionCode 4). Package name and signing key are unchanged.
+
+### 简体中文
+
+#### 修复
+- **浅色背景下的真沉浸式状态栏**：主屏、内嵌应用抽屉、应用内锁屏、全屏弹窗和编辑器中都不再绘制应用自绘的顶部阴影/渐变带；真沉浸式现在保持完全透明。
+- **移除不透明兜底条**：在 OEM 强制白图标设备上，真沉浸式弹窗不再显示不透明的深灰（`#5F686D`）状态栏色块。
+- **伪沉浸式 / 跟随桌面壁纸接缝**：壁纸上不透明状态栏下方多余的阴影条已去除；跟随桌面背景的全屏弹窗在状态栏区域露出的未模糊条带也已消除。
+- **实时切换**：切换状态栏样式、自定义颜色、主题或壁纸后，已打开的弹窗和主屏会立即刷新；显式非跟随自定义状态栏颜色优先于跟随桌面背景。
+- **明暗表面判定**：非 Glass 壁纸按实际渲染背景采样，自定义深色纯色背景不再误判为浅色；应用抽屉在异步背景估计更新和立即关闭时都会重新同步状态栏。
+
+#### 兼容说明
+- KYF42 的 SystemUI 即使应用请求深色图标也始终显示白色状态栏图标。真沉浸式在很浅或纯白背景上现在完全透明且无阴影，但图标可能对比度不足；在此类背景上建议使用**状态栏阴影**、**伪沉浸式**、**自定义颜色**或较深的背景。
+- Android 4.x / 2.x 不包含这套四档状态栏阴影逻辑，不受影响；为保持发布版本一致，已随版本号重新构建。
+- 版本：Android 5.0+ 为 `0.1.2`（versionCode 3）；Android 4.x / 2.x 为 `0.1.2-android4` / `0.1.2-android2`（versionCode 4）。包名和签名证书保持不变。
+
+### 日本語
+
+#### 修正
+- **明るい背景での真のイマーシブ状態バー**：ホーム、ホーム内アプリ一覧、ランチャー内ロック画面、全画面ダイアログ、エディターで、アプリが描く上部の影・グラデーション帯を表示しなくなりました。真のイマーシブは完全に透明のままです。
+- **不透明なフォールバック帯を削除**：OEM の白アイコン端末でも、真のイマーシブのダイアログに不透明なスレート色（`#5F686D`）の状態バー帯を表示しなくなりました。
+- **疑似イマーシブ／ホーム背景連動の壁紙の継ぎ目**：壁紙上の不透明な状態バーの下に出ていた余分な影の帯と、ホーム背景連動の全画面ダイアログの状態バー領域に露出していた未ぼかし帯を解消しました。
+- **リアルタイム切替**：状態バーのスタイル、カスタム色、テーマ、壁紙を切り替えると、開いているダイアログとホームが即座に更新されます。明示的な非連動カスタム色はホーム背景連動より優先されます。
+- **明暗サーフェスの判定**：非 Glass 壁紙は実際の描画背景からサンプリングし、カスタムの暗い単色背景を明るいと誤判定しなくなりました。アプリ一覧は非同期の背景推定更新時と即時クローズ時に状態バーを再同期します。
+
+#### 互換性の注意
+- KYF42 の SystemUI はダークアイコンを要求しても常に白いアイコンを描画します。真のイマーシブは非常に明るい背景や白背景で完全に透明・影なしになりますが、アイコンのコントラストは低くなります。その場合は**ステータスバーの影**、**疑似イマーシブ**、**カスタム色**、または暗めの背景を使用してください。
+- Android 4.x / 2.x にはこの 4 段階の状態バー影ロジックはなく影響ありません。リリース資産の統一のためバージョン更新のみ行っています。
+- バージョン：Android 5.0+ は `0.1.2`（versionCode 3）、Android 4.x / 2.x は `0.1.2-android4` / `0.1.2-android2`（versionCode 4）。パッケージ名と署名鍵は変更ありません。
+
 ## v0.1.1 — 2027-01-01
 
 ### English

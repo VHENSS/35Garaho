@@ -127,7 +127,7 @@ The public gallery in `docs/screenshots/` contains 18 PNG screenshots (480 × 85
 
 1. **BYOK attribution:** add visible attribution for QWeather (`和风天气` / `QWeather` + `metadata.attributions`) and OpenWeatherMap (`Weather data provided by OpenWeather` + link/logo) in the weather detail/UI, or clearly mark those providers as bring-your-own-key/experimental and do not promote them until compliant. Review Seniverse caching and redistribution terms.
 2. **Open-Meteo:** keep the free API non-commercial. If the project later adds ads, paid distribution or commercial promotion, switch to a paid Open-Meteo plan or remove the free provider. Re-check the terms at release time.
-3. **In-app text and repository URL (resolved):** `BuildConfig.REPOSITORY_URL` is set to `https://github.com/VHENSS/35Garaho`, and stale local-test-build / wrong-license strings in About/Guide resources have been updated across all 14 locales. The rebuilt `v0.1.0` release artifacts included these changes, and they are carried forward in `v0.1.1`.
+3. **In-app text and repository URL (resolved):** `BuildConfig.REPOSITORY_URL` is set to `https://github.com/VHENSS/35Garaho`, and stale local-test-build / wrong-license strings in About/Guide resources have been updated across all 14 locales. The rebuilt `v0.1.0` release artifacts included these changes, and they are carried forward in `v0.1.1` and `v0.1.2`.
 4. **Inventory maintenance:** regenerate `modules.txt` / `LICENSE-SUMMARY.txt` from the actual release dependency tree (add `viewbinding:9.1.0`; remove or correctly describe the excluded `profileinstaller`). Confirm whether the Legacy `Apache-2.0.txt` maps to a component or is a leftover template.
 5. **Legacy icon:** replace the reused ZTab/tablet icon with 35Garaho artwork for clear branding.
 6. **Screenshot freshness:** the READMEs disclose that some captures are from earlier 0.1.0 builds. The Modern settings/appearance screens (10–11) in particular can be recaptured from the final build if exact current UI is required. Permission for the three apps and the author's ocean-photo wallpaper has been confirmed and recorded in §8.
@@ -136,11 +136,11 @@ The public gallery in `docs/screenshots/` contains 18 PNG screenshots (480 × 85
 ## 11. Verification performed
 
 - Full source inspection of all three tiers: Gradle/build files, manifests, dependency declarations and resolved runtime classpath, source imports, URL scan, font/image/asset inventory, brand scan and privacy scan.
-- Public Android 5.0+ sources built and unit-tested offline: **1656 tests, 0 failed, 1 skipped**.
+- Public Android 5.0+ sources built and unit-tested offline: **1658 tests, 0 failed, 1 skipped**.
 - Android 4.x and Android 2.x builds succeeded with the public signing lookup and new output names: `35Garaho-Android4.x-release.apk` and `35Garaho-Android2.x-release.apk` (signature verification passed: Android 5.0+ v1 + v2 + v3; Android 4.x v1 + v2; Android 2.x v1 only).
 - Release assets were rebuilt from the public source tree with the project signing key after adding the PolyForm Noncommercial license to the font assets; each APK contains `assets/fonts/LICENSE.txt` and all six VHENSSans weights. SHA-256 values are in the README download tables and `release_assets/SHA256SUMS.txt`. The earlier pre-rebuild copies are archived outside the repository and are not part of this release.
 - License audit: `LICENSE` contains the PolyForm Noncommercial License 1.0.0 with the Required Notice line; `NOTICE` and all three `assets/fonts/LICENSE.txt` copies match the project terms. READMEs state this is source-available/noncommercial and not OSI-approved open source; third-party components keep their own licenses.
-- Repository audit (v0.1.1 tree): 3068 files, 22.9 MiB, 0 privacy hits, 0 forbidden files, 0 brand hits in source/resources, and valid Gradle/manifest/build-script checks.
+- Repository audit (v0.1.2 tree): 3068 files, 23.0 MiB, 0 privacy hits, 0 forbidden files, 0 brand hits in source/resources, and valid Gradle/manifest/build-script checks.
 - Screenshot audit: 18 selected images, 480 × 854, visible UI checked, source metadata removed and pixel data preserved on PNG re-encoding.
 
 ## Appendix A — Shipped runtime module inventory (Android 5.0+)

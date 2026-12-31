@@ -22,9 +22,9 @@ class StatusBarAndSettingsNotesTest {
         val autoCount = Regex("val autoLightSurface\\s*=\\s*visuals\\.homeSurfaceIsLight")
             .findAll(home).count()
         assertEquals("shadow sync and applyBars both use the resolved surface", 2, autoCount)
-        assertTrue("a resolved light Home forces the OEM white-icon shadow",
-            home.contains("else if(visuals.homeSurfaceIsLight)") &&
-                home.contains("actualLight"))
+        assertTrue("Home passes resolved surface into OemStatusBarPolicy.homeShadowActive",
+            home.contains("OemStatusBarPolicy.homeShadowActive(") &&
+                home.contains("homeSurfaceIsLight = autoLightSurface"))
     }
 
     @Test fun localizedSettingNotesAreAllowedFiveLinesAndStayShort() {

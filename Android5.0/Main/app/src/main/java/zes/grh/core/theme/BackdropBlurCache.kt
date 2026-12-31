@@ -18,6 +18,7 @@ import android.os.Looper
 import android.view.View
 import android.view.Window
 import android.view.WindowManager
+import androidx.core.graphics.ColorUtils
 import zes.grh.core.icon.sampled
 import java.io.File
 import java.util.LinkedHashMap
@@ -562,33 +563,51 @@ internal object BackdropBlurCache {
         if (window != null) {
             if (resolved.useLiveSystemWallpaper) {
                 window.addFlags(WindowManager.LayoutParams.FLAG_SHOW_WALLPAPER)
-                window.setBackgroundDrawable(ColorDrawable(Color.TRANSPARENT))
+                window.setBackgroundDrawable(
+                    if (cornerRadiusPx <= 0f) ColorDrawable(resolved.scrimColor)
+                    else ColorDrawable(Color.TRANSPARENT)
+                )
             } else {
                 window.clearFlags(WindowManager.LayoutParams.FLAG_SHOW_WALLPAPER)
             }
         }
-        val bg: Drawable = when {
+        when {
             resolved.bitmap != null && !resolved.bitmap.isRecycled -> {
-                val bmpDrawable = CenterCropBitmapDrawable(resolved.bitmap)
-                if (resolved.scrimColor != Color.TRANSPARENT) {
-                    LayerDrawable(arrayOf(bmpDrawable, ColorDrawable(resolved.scrimColor)))
-                } else bmpDrawable
+                fun makeBitmapLayer(): Drawable {
+                    val bmpDrawable = CenterCropBitmapDrawable(resolved.bitmap)
+                    return if (resolved.scrimColor != Color.TRANSPARENT) {
+                        LayerDrawable(arrayOf(bmpDrawable, ColorDrawable(resolved.scrimColor)))
+                    } else bmpDrawable
+                }
+                if (window != null && cornerRadiusPx <= 0f) {
+                    // Paint on the Window itself so the status-bar area above decorFitsSystemWindows
+                    // content matches the dialog body seamlessly with zero horizontal seam.
+                    window.setBackgroundDrawable(makeBitmapLayer())
+                    root.background = ColorDrawable(Color.TRANSPARENT)
+                } else {
+                    root.background = makeBitmapLayer()
+                    window?.setBackgroundDrawable(makeBitmapLayer())
+                }
             }
             resolved.useLiveSystemWallpaper -> {
-                ColorDrawable(resolved.scrimColor)
-            }
-            resolved.scrimColor != Color.TRANSPARENT -> {
-                LayerDrawable(arrayOf(ColorDrawable(resolved.solidColor), ColorDrawable(resolved.scrimColor)))
+                // Avoid double-compositing the translucent scrim when the Window already draws it.
+                root.background = if (window != null && cornerRadiusPx <= 0f) {
+                    ColorDrawable(Color.TRANSPARENT)
+                } else {
+                    ColorDrawable(resolved.scrimColor)
+                }
             }
             else -> {
-                zes.grh.ui.settings.DialogCorners.roundedBackground(resolved.solidColor, cornerRadiusPx)
+                val composed = if (resolved.scrimColor != Color.TRANSPARENT) {
+                    ColorUtils.compositeColors(resolved.scrimColor, resolved.solidColor or 0xFF000000.toInt())
+                } else {
+                    resolved.solidColor
+                }
+                root.background = zes.grh.ui.settings.DialogCorners.roundedBackground(composed, cornerRadiusPx)
+                window?.setBackgroundDrawable(
+                    zes.grh.ui.settings.DialogCorners.roundedBackground(composed, cornerRadiusPx)
+                )
             }
-        }
-        root.background = bg
-        if (!resolved.useLiveSystemWallpaper && resolved.bitmap == null && resolved.scrimColor == Color.TRANSPARENT) {
-            window?.setBackgroundDrawable(
-                zes.grh.ui.settings.DialogCorners.roundedBackground(resolved.solidColor, cornerRadiusPx)
-            )
         }
         root.invalidate()
     }

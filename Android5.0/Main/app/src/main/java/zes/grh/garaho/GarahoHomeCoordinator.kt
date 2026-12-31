@@ -383,11 +383,19 @@ internal class GarahoHomeCoordinator(
      */
     fun dismissGarahoDrawerNow() {
         val drawer = garahoDrawer ?: return
+        val prevDrawerLight = drawer.resolvedStatusBarBackdrop().second
         drawer.closeNow()
         garahoDrawer = null
         keyController.barrier()
         home.ensureDesktopVisible()
         syncSoftkeys()
+        if (prevDrawerLight != home.visuals.homeSurfaceIsLight ||
+            SettingsModel.statusBarStyle(home.p) != SettingsModel.STATUS_BAR_IMMERSIVE
+        ) {
+            home.bars()
+        } else {
+            home.syncStatusBarShadow()
+        }
     }
 
     private var hangupTopGuardUntil: Long = 0L

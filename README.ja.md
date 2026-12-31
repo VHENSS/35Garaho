@@ -74,11 +74,11 @@
 
 | エディション | 対応 Android | minSdk / targetSdk | 実装 | リリースファイル | サイズ | SHA-256 |
 |---|---|---:|---|---|---:|---|
-| **Android 5.0+（メイン）** | Android 5.0 以降 | 21 / 35 | Kotlin、AndroidX、Gradle | `35Garaho-Android5.0-release.apk` | 7,827,153 B | `5a9a1e35f8171afdfd4f531c047cb23a1ba84d8eeaca64c9f73cbb76d4c0f3b1` |
-| **Android 4.x（Legacy）** | Android 4.0–4.4 | 14 / 19 | Java のみ、SDK ビルドツール | `35Garaho-Android4.x-release.apk` | 2,964,822 B | `6b244e8a124ebecc253d487c8174604d934a1436fd189fd9a89e2c217df8eafe` |
-| **Android 2.x（Ultra-Legacy）** | Android 2.2–2.3 | 8 / 10 | Java のみ、SDK ビルドツール | `35Garaho-Android2.x-release.apk` | 2,956,684 B | `6a258395d5f5dbeb2745d87cd96bd7b89828d57bd446104ae797665fc49b279b` |
+| **Android 5.0+（メイン）** | Android 5.0 以降 | 21 / 35 | Kotlin、AndroidX、Gradle | `35Garaho-Android5.0-release.apk` | 7,827,664 B | `3eb92fac815459135cc217d87f27a17ecb24eff4e01c8e946a351529b91bdfad` |
+| **Android 4.x（Legacy）** | Android 4.0–4.4 | 14 / 19 | Java のみ、SDK ビルドツール | `35Garaho-Android4.x-release.apk` | 2,964,822 B | `0f913f7f84e4607126bb7ca1a750be0421f814ca93de83e1f8407520350f083b` |
+| **Android 2.x（Ultra-Legacy）** | Android 2.2–2.3 | 8 / 10 | Java のみ、SDK ビルドツール | `35Garaho-Android2.x-release.apk` | 2,956,686 B | `4e987dd506d32ffd62f311cd91a07126aff56b6c907b9989d80ae52a1ec89525` |
 
-- Android 5.0+ が全機能を備えたメインのエディションです（versionName `0.1.1`）。Android 4.x / 2.x は互換エディションで、古い OS の範囲内で同じホーム画面・キー操作・設定・天気・バックアップ・多言語の仕組みを実装しています（versionName は `0.1.1-android4` / `0.1.1-android2`）。
+- Android 5.0+ が全機能を備えたメインのエディションです（versionName `0.1.2`）。Android 4.x / 2.x は互換エディションで、古い OS の範囲内で同じホーム画面・キー操作・設定・天気・バックアップ・多言語の仕組みを実装しています（versionName は `0.1.2-android4` / `0.1.2-android2`）。
 - 3 エディションともパッケージ名は `zes.grh` なので、1 台の端末に同時にインストールできるのは 1 つだけです。別のエディションに切り替えるときは、先に現在のエディションをアンインストールしてください。同じエディションの更新には `adb install -r -d` が使えます。
 - 最新の Release に添付した 3 つの APK が現在の正式リリースで、`SHA256SUMS.txt` にはガラホ用の 3 件だけを記載しています。Android 5.0+ は v1 + v2 + v3、Android 4.x は v1 + v2、Android 2.x は v1 のみで署名しています。
 - インストール前にチェックサムを確認できます。
@@ -201,6 +201,7 @@ shasum -a 256 -c SHA256SUMS.txt
 - **長押しの動作：** 物理キーの長押し判定時間や一部の専用キーは、ベンダーのファームウェアに依存します。アプリ側の長押し時間はキー設定で変更できます。
 - **Legacy 端末での確認：** Android 4.x / 2.x は KYF31（API 22）とポリシー／ユニットテストで確認しています。実際の Android 2.x / 4.x のハードウェアや ROM での確認はしていません。古い ROM の TLS 1.0/1.1 の制限や Dalvik のヒープ境界はコード側で防御していますが、実機確認はしていません。
 - **天気データの利用条件：** Open-Meteo の無料 API は非商用向けで CC BY 4.0 です。BYOK のデータソース（QWeather、OpenWeatherMap、Seniverse）とカスタムエンドポイントは、ご自身のキーと各サービスの条件に従ってください。[データソースと出典](#データソースと出典)もご覧ください。
+- **KYF42 の真のイマーシブ状態バー：** KYF42 の SystemUI はダークアイコンを要求しても常に白い状態バーアイコンを描画するため、真のイマーシブモードではバーが透明・影なしになる一方、非常に明るい背景や白背景ではアイコンが見えにくくなります。そのような端末では「ステータスバーの影」「疑似イマーシブ」「カスタム色」または暗めの背景を使ってください。
 - **F-03L / KYF31 の確認範囲：** 現在の 5.0+ ビルドは F-03L に入れ直していません。多言語 Legacy パッケージも KYF31 にはインストールできていません。確認時に 2 台とも利用できませんでした。
 
 ---
@@ -277,7 +278,7 @@ cd Android5.0/Main
 cd .. && ./package-release.sh --offline --console=plain
 ```
 
-書き出しスクリプトは `Android5.0/dist/35Garaho-Android5.0-release.apk` を作ります。この公開ソースの Android 5.0+ エディションでは、**ユニットテスト 1656 件、失敗 0、スキップ 1** を確認しています。
+書き出しスクリプトは `Android5.0/dist/35Garaho-Android5.0-release.apk` を作ります。この公開ソースの Android 5.0+ エディションでは、**ユニットテスト 1658 件、失敗 0、スキップ 1** を確認しています。
 
 ### Android 4.x と Android 2.x（Legacy）
 

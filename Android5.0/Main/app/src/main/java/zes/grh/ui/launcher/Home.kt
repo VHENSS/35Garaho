@@ -1296,11 +1296,15 @@ class Home:AppCompatActivity() {
         val lockLightSurface = androidx.core.graphics.ColorUtils.calculateLuminance(lockInk) < .4
         val light=zes.grh.garaho.StatusBarIconPolicy.darkIcons(p, lockLightSurface)
         val oem=zes.grh.core.keypad.OemSoftkeyBridge.hasOemLockedWhiteStatusIcons(this,window)
-        val actualLight=oem || !light
         val showStatus=p.getBoolean("lockscreen.showStatus", false)
-        // On the OEM's white-only status icons a light lock surface needs the same soft top
-        // shadow Home uses; without it the newly-working showStatus toggle was white-on-light.
-        statusBarShadow?.setActive(showStatus && actualLight && lockLightSurface)
+        val style=zes.grh.garaho.SettingsModel.statusBarStyle(p)
+        statusBarShadow?.setActive(zes.grh.garaho.OemStatusBarPolicy.lockShadowActive(
+            style = style,
+            showStatus = showStatus,
+            oemWhiteOnly = oem,
+            requestedDarkIcons = light,
+            lockLightSurface = lockLightSurface
+        ))
         SystemBarsHelper.apply(window, SystemBarsHelper.edgeToEdgeSpec(
             lightIcons = light,
             statusBarColor = Color.TRANSPARENT,
@@ -2035,39 +2039,35 @@ class Home:AppCompatActivity() {
     }
 
     /** True when the native transparent bar needs a soft gradient for light glyphs on a light page. */
-    private fun syncStatusBarShadow() {
+    internal fun syncStatusBarShadow() {
         val shadow=statusBarShadow ?: return
         val statusHidden=p.getBoolean("status",false)
-        if(statusHidden || lockScreen!=null) { shadow.setActive(false); return }
         val style=zes.grh.garaho.SettingsModel.statusBarStyle(p)
-        // Keep the transparent bar in true immersive mode, while applying the light-surface
-        // readability shadow whenever status icons are light glyphs over a light backdrop.
-        // AUTO polarity follows the actual resolved surface (including non-dark Glass solid/custom
-        // Home, which resolves light via glassLightAutoDark even when lightGrey is true).
-        val customNonFollow=style==zes.grh.garaho.SettingsModel.STATUS_BAR_CUSTOM && !zes.grh.garaho.SettingsModel.statusBarFollowDesktop(p)
+        val followDesktop=zes.grh.garaho.SettingsModel.statusBarFollowDesktop(p)
+        val customColor=zes.grh.garaho.SettingsModel.statusBarCustomColor(p)
+        val customNonFollow=style==zes.grh.garaho.SettingsModel.STATUS_BAR_CUSTOM && !followDesktop
         val drawerSurface=if(garahoLazy.isInitialized()) garaho.activeDrawerStatusSurface() else null
         val autoLightSurface=visuals.homeSurfaceIsLight
         val resolvedAutoLight=when {
-            customNonFollow -> zes.grh.garaho.OemStatusBarPolicy.autoDarkIcons(zes.grh.garaho.SettingsModel.statusBarCustomColor(p))
+            customNonFollow -> zes.grh.garaho.OemStatusBarPolicy.autoDarkIcons(customColor)
             drawerSurface!=null -> drawerSurface.second
             else -> autoLightSurface
         }
         val lightBars=zes.grh.garaho.StatusBarIconPolicy.darkIcons(p,resolvedAutoLight)
         val oem=zes.grh.core.keypad.OemSoftkeyBridge.hasOemLockedWhiteStatusIcons(this,window)
-        val actualLight=oem || !lightBars
-        val need=if(customNonFollow) {
-            val c=zes.grh.garaho.SettingsModel.statusBarCustomColor(p)
-            actualLight && zes.grh.garaho.OemStatusBarPolicy.luminance(c)>0.5
-        } else if(drawerSurface!=null) {
-            actualLight && drawerSurface.second
-        } else if(visuals.homeSurfaceIsLight) {
-            // A light resolved Home surface always needs the white-icon shadow on OEM panels,
-            // including Glass lightgrey solid whose flatBackground colour is the legacy grey.
-            actualLight
-        } else {
-            val wallpaper=visuals.hasWallpaperBackdrop
-            zes.grh.garaho.OemStatusBarPolicy.homeShadowNeeded(oem,lightBars,wallpaper,visuals.flatBackground)
-        }
+        val need=zes.grh.garaho.OemStatusBarPolicy.homeShadowActive(
+            style = style,
+            followDesktop = followDesktop,
+            customColor = customColor,
+            statusHidden = statusHidden,
+            lockShowing = lockScreen != null,
+            oemWhiteOnly = oem,
+            requestedDarkIcons = lightBars,
+            drawerLightSurface = drawerSurface?.second,
+            homeSurfaceIsLight = autoLightSurface,
+            hasWallpaperBackdrop = visuals.hasWallpaperBackdrop,
+            flatBackground = visuals.flatBackground
+        )
         if(need) { shadow.setActive(true); shadow.bringToFront() } else shadow.setActive(false)
     }
 
@@ -2122,7 +2122,7 @@ class Home:AppCompatActivity() {
             )
         }
         val sig = (if(hideStatus) 1 else 0) or (if(hideNav) 2 else 0) or (if(lightBars) 4 else 0) or
-            (effEngine.id shl 4) xor (targetStatusColor * 31)
+            (barStyle shl 3) or (effEngine.id shl 6) xor (targetStatusColor * 31)
         if(effEngine==zes.grh.core.keypad.SoftkeyBarEngine.OEM_NATIVE) {
             if(homeBarHidden) zes.grh.core.keypad.OemSoftkeyBridge.hideSystemGuide(this, w)
             else zes.grh.core.keypad.OemSoftkeyBridge.showSystemGuide(this, w)

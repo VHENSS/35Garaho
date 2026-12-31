@@ -184,20 +184,24 @@ class Visuals(
      * though [lightGrey]/[flatBackground] carry the dark-grey fallback values.
      */
     val homeSurfaceIsLight: Boolean get() {
-        if (material.homeTextMode == TextColorPolicy.MODE_AUTO && material.source != 0) {
-            // Opaque Flat tiles use tile ink for labels, whereas the status bar sits directly
-            // over the wallpaper behind them; evaluate the sampled backdrop polarity for the
-            // status bar while Glass, Modern, and translucent Flat keep textInk.
-            val m = material
-            if (m.theme == ThemePolicy.FLAT && prefs.getInt("visual.alpha", 100) >= 100 &&
-                flatTilesAreOpaque()) {
-                val bg = sampledBackdropColor()
-                if (bg != null) {
-                    val statusInk = LockScreenInkPolicy.chooseInk(bg, 0) { backgroundScrimForInk(it) }
-                    return ColorUtils.calculateLuminance(statusInk) < 0.4
-                }
+        val m = material
+        if (m.source != 0) {
+            if (m.glass) {
+                return m.glassLightAutoDark || (!m.dark && !m.lightGrey)
             }
-            return ColorUtils.calculateLuminance(textInk) < .4
+            // For Flat, Modern, and any non-Glass wallpaper Home, the status bar sits directly
+            // over the wallpaper (plus any scrim), independent of tile label ink mode.
+            val bg = sampledBackdropColor()
+            if (bg != null) {
+                val statusInk = LockScreenInkPolicy.chooseInk(bg, 0) { backgroundScrimForInk(it) }
+                return ColorUtils.calculateLuminance(statusInk) < 0.4
+            }
+            if (m.homeTextMode == TextColorPolicy.MODE_AUTO) {
+                return ColorUtils.calculateLuminance(textInk) < .4
+            }
+        }
+        if (!m.glass && (m.flat || m.modern) && !m.dark && !m.lightGrey) {
+            return ColorUtils.calculateLuminance(m.flatBackground) > 0.35
         }
         return material.glassLightAutoDark ||
             (!material.dark && !material.lightGrey &&

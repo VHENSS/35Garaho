@@ -114,6 +114,9 @@ open class KeypadDialog(
             applyChrome()
         }
         if (key == "status" || key == "statusBarIconMode" ||
+            key == zes.grh.garaho.SettingsModel.KEY_STATUS_BAR_STYLE ||
+            key == zes.grh.garaho.SettingsModel.KEY_STATUS_BAR_FOLLOW_DESKTOP ||
+            key == zes.grh.garaho.SettingsModel.KEY_STATUS_BAR_CUSTOM_COLOR ||
             key == zes.grh.garaho.SettingsModel.KEY_PSEUDO_IMMERSIVE_BAR ||
             key == zes.grh.garaho.SettingsModel.KEY_STATUS_BAR_SHADOW) applyChrome()
     }
@@ -335,9 +338,9 @@ open class KeypadDialog(
             prefs, followBackdrop, followTextBlack, windowBgColor
         )
         val lightSurface = when {
-            followBackdrop -> followTextBlack
             zes.grh.garaho.OemStatusBarPolicy.customMode(prefs) ->
                 zes.grh.garaho.OemStatusBarPolicy.autoDarkIcons(effectiveSurface)
+            followBackdrop -> followTextBlack
             else -> ColorUtils.calculateLuminance(windowBgColor) > 0.5
         }
         val requestedDark = zes.grh.garaho.StatusBarIconPolicy.darkIcons(prefs, lightSurface)
@@ -516,10 +519,11 @@ open class KeypadDialog(
         val sc = SoftkeyConfig(prefs)
         val hideStatus = prefs.getBoolean("status", false)
         val followBackdrop = fullscreenWindow && followInternalBackdrop && InternalBackdropPolicy.isFollowHome(prefs)
+        val customNonFollow = zes.grh.garaho.OemStatusBarPolicy.customMode(prefs)
         val lightSurface = when {
-            followBackdrop -> InternalBackdropPolicy.isTextBlack(prefs)
-            zes.grh.garaho.OemStatusBarPolicy.customMode(prefs) ->
+            customNonFollow ->
                 zes.grh.garaho.OemStatusBarPolicy.autoDarkIcons(zes.grh.garaho.OemStatusBarPolicy.customColor(prefs))
+            followBackdrop -> InternalBackdropPolicy.isTextBlack(prefs)
             else -> ColorUtils.calculateLuminance(windowBgColor) > 0.5
         }
         val darkIcons = zes.grh.garaho.StatusBarIconPolicy.darkIcons(prefs, lightSurface)
@@ -528,6 +532,13 @@ open class KeypadDialog(
                 val oemLockedWhite = OemSoftkeyBridge.hasOemLockedWhiteStatusIcons(hostActivity, win)
                 val statusBarColor = when {
                     !fullscreenWindow || hideStatus -> null
+                    customNonFollow -> zes.grh.garaho.StatusBarIconPolicy.statusBarColor(
+                        prefs = prefs,
+                        autoLightSurface = lightSurface,
+                        oemLockedWhiteIcons = oemLockedWhite,
+                        isDialogSurface = true,
+                        surfaceColor = windowBgColor
+                    )
                     followBackdrop -> Color.TRANSPARENT
                     else -> zes.grh.garaho.StatusBarIconPolicy.statusBarColor(
                         prefs = prefs,

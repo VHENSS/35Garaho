@@ -33,13 +33,17 @@ class UiPolishAndPanelChromeTest {
             v.contains("ModernWallpaperTone.invalidate()\n        autoInkCacheValid = false"))
     }
 
-    @Test fun trueImmersiveNoLongerSuppressesReadabilityShadow() {
+    @Test fun trueImmersiveSuppressesAppShadowWhileShadowStylePreservesIt() {
         val h = read("src/main/java/zes/grh/ui/launcher/Home.kt")
-        assertFalse(h.contains("if(style==zes.grh.garaho.SettingsModel.STATUS_BAR_IMMERSIVE) { shadow.setActive(false); return }"))
-        val shadowFn = h.substringAfter("private fun syncStatusBarShadow()").substringBefore("fun applyBarsTo(")
-        assertTrue("true immersive keeps readability shadow evaluation active for light surfaces",
-            shadowFn.contains("val actualLight=oem || !lightBars") && shadowFn.contains("if(need) { shadow.setActive(true)"))
-        assertTrue(h.contains("statusBarShadow?.setActive(showStatus && actualLight && lockLightSurface)"))
+        val shadowFn = h.substringAfter("internal fun syncStatusBarShadow()").substringBefore("fun applyBarsTo(")
+        assertTrue("Home status-bar shadow delegates to OemStatusBarPolicy.homeShadowActive",
+            shadowFn.contains("OemStatusBarPolicy.homeShadowActive(") &&
+                shadowFn.contains("if(need) { shadow.setActive(true)"))
+        assertTrue("LockScreen shadow delegates to OemStatusBarPolicy.lockShadowActive",
+            h.contains("OemStatusBarPolicy.lockShadowActive("))
+        val policy = read("src/main/java/zes/grh/garaho/OemStatusBarFallback.kt")
+        assertTrue("True Immersive returns false from homeShadowActive and lockShadowActive",
+            policy.contains("if (style == SettingsModel.STATUS_BAR_IMMERSIVE) return false"))
     }
 
     @Test fun lockScreenHidesHomeSoftkeysAndRestoresOnUnlock() {

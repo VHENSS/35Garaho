@@ -86,6 +86,9 @@ internal object StatusBarIconPolicy {
         val requestedDark = darkIcons(prefs, autoLightSurface)
         val actualLightIcons = if (oemLockedWhiteIcons) true else !requestedDark
         val style = SettingsModel.statusBarStyle(prefs)
+        // True Immersive (style 0): completely transparent native status bar on dialogs as well;
+        // never substitute an opaque fallback slate block or solid colour band.
+        if (style == SettingsModel.STATUS_BAR_IMMERSIVE) return Color.TRANSPARENT
         val shadowOn = SettingsModel.statusBarShadowEnabled(prefs)
         if (style == SettingsModel.STATUS_BAR_CUSTOM && !SettingsModel.statusBarFollowDesktop(prefs)) {
             val custom = SettingsModel.statusBarCustomColor(prefs)

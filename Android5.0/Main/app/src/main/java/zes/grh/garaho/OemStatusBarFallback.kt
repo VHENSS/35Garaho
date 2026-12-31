@@ -61,8 +61,69 @@ internal object OemStatusBarPolicy {
         nativeShadowNeeded(oemWhiteOnly, requestedDarkIcons, solid) || (wallpaper && (oemWhiteOnly || !requestedDarkIcons))
 
     /**
+     * Pure-JVM decision for whether Home (or an attached in-root App Drawer) should activate
+     * [StatusBarShadowView].
+     *
+     * True Immersive ([SettingsModel.STATUS_BAR_IMMERSIVE]) never renders an app-drawn shadow or
+     * gradient band on any surface. Shadow mode ([SettingsModel.STATUS_BAR_SHADOW]) renders the
+     * top readability gradient only when actual glyphs are light over a light or wallpaper surface.
+     * Pseudo / Follow-Desktop skips the shadow over wallpapers (where the bar is opaque black)
+     * and Custom non-follow enables it only for bright custom colours with light glyphs.
+     */
+    fun homeShadowActive(
+        style: Int,
+        followDesktop: Boolean,
+        customColor: Int,
+        statusHidden: Boolean,
+        lockShowing: Boolean,
+        oemWhiteOnly: Boolean,
+        requestedDarkIcons: Boolean,
+        drawerLightSurface: Boolean?,
+        homeSurfaceIsLight: Boolean,
+        hasWallpaperBackdrop: Boolean,
+        flatBackground: Int
+    ): Boolean {
+        if (statusHidden || lockShowing) return false
+        if (style == SettingsModel.STATUS_BAR_IMMERSIVE) return false
+        val actualLight = oemWhiteOnly || !requestedDarkIcons
+        if (!actualLight) return false
+        val customNonFollow = style == SettingsModel.STATUS_BAR_CUSTOM && !followDesktop
+        if (customNonFollow) {
+            return luminance(customColor) > 0.5
+        }
+        val pseudoBlock = style == SettingsModel.STATUS_BAR_PSEUDO ||
+            (style == SettingsModel.STATUS_BAR_CUSTOM && followDesktop)
+        if (drawerLightSurface != null) {
+            return drawerLightSurface
+        }
+        if (pseudoBlock) {
+            if (hasWallpaperBackdrop) return false
+            return homeSurfaceIsLight || nativeShadowNeeded(oemWhiteOnly, requestedDarkIcons, flatBackground)
+        }
+        if (homeSurfaceIsLight) return true
+        return homeShadowNeeded(oemWhiteOnly, requestedDarkIcons, hasWallpaperBackdrop, flatBackground)
+    }
+
+    /**
+     * Pure-JVM decision for whether the in-launcher LockScreen should activate [StatusBarShadowView].
+     * True Immersive never draws a top shadow; other styles keep readability shadow for light glyphs
+     * over a light lock surface when the lock status bar is shown.
+     */
+    fun lockShadowActive(
+        style: Int,
+        showStatus: Boolean,
+        oemWhiteOnly: Boolean,
+        requestedDarkIcons: Boolean,
+        lockLightSurface: Boolean
+    ): Boolean {
+        if (!showStatus || style == SettingsModel.STATUS_BAR_IMMERSIVE) return false
+        val actualLight = oemWhiteOnly || !requestedDarkIcons
+        return actualLight && lockLightSurface
+    }
+
+    /**
      * Resolves the effective backdrop colour behind a full-screen dialog's status bar,
-     * accounting for Follow-Home frosted backdrops and explicit non-follow custom colours.
+     * accounting for explicit non-follow custom colours and Follow-Home frosted backdrops.
      */
     fun dialogEffectiveSurface(
         prefs: SharedPreferences,
@@ -70,15 +131,15 @@ internal object OemStatusBarPolicy {
         followTextIsBlack: Boolean,
         windowBgColor: Int
     ): Int = when {
-        followBackdrop -> if (followTextIsBlack) Color.WHITE else 0xFF121212.toInt()
         customMode(prefs) -> customColor(prefs)
+        followBackdrop -> if (followTextIsBlack) Color.WHITE else 0xFF121212.toInt()
         else -> windowBgColor
     }
 
     /**
      * Pure-JVM decision for whether a full-screen dialog needs the top status-bar shadow.
-     * Matches [StatusBarIconPolicy.statusBarColor] so dark Follow-Home backdrops and dark custom
-     * status-bar colours never receive a redundant shadow band.
+     * True Immersive never draws a shadow; other styles match [StatusBarIconPolicy.statusBarColor]
+     * so dark Follow-Home backdrops and dark custom colours never receive a redundant shadow band.
      */
     fun dialogShadowNeeded(
         prefs: SharedPreferences,
@@ -91,6 +152,7 @@ internal object OemStatusBarPolicy {
         windowBgColor: Int
     ): Boolean {
         if (!fullscreenWindow || statusHidden) return false
+        if (style(prefs) == SettingsModel.STATUS_BAR_IMMERSIVE) return false
         if (!shadowEnabled(prefs) && !pseudoEnabled(prefs)) return false
         val surface = dialogEffectiveSurface(prefs, followBackdrop, followTextIsBlack, windowBgColor)
         return luminance(surface) > 0.5 && nativeShadowNeeded(oemWhiteOnly, requestedDarkIcons, surface)

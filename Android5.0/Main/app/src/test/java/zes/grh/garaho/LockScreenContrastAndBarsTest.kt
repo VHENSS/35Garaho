@@ -22,9 +22,9 @@ class LockScreenContrastAndBarsTest {
         assertTrue("resolved lock ink is published for the status-bar polarity",
             lock.contains("var currentBarInk: Int?") &&
                 lock.contains("post { home.applyLockBars() }"))
-        assertTrue("lock status shadow follows the resolved lock ink",
+        assertTrue("lock status shadow follows the resolved lock ink and status-bar style",
             home.contains("val lockInk = lockScreen?.currentBarInk ?: ink") &&
-                home.contains("statusBarShadow?.setActive(showStatus && actualLight && lockLightSurface)"))
+                home.contains("OemStatusBarPolicy.lockShadowActive("))
     }
 
     @Test fun homeBarsCannotOverrideLockBarContract() {

@@ -1226,6 +1226,7 @@ class GarahoDrawerView(
                 blurActive = blurOn,
                 snapshotAverage = blurredAverage
             )
+        val prevBackdropEst = backdropColorEstimate
         backdropColorEstimate = backdropEst
         val themeRaw = p.getInt("visual.theme", 0)
         val faceAlphaPct = when {
@@ -1249,6 +1250,9 @@ class GarahoDrawerView(
         labelInk = resolved.color
         backdropInk = labelInk
         labelAutoShadow = resolved.autoOverWallpaper
+        if (prevBackdropEst != backdropEst && parent != null && !closing) {
+            home.bars()
+        }
     }
 
     /** Estimated drawer backdrop colour & light-surface flag for Home's status-bar sync. */
